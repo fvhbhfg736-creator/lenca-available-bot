@@ -1,0 +1,676 @@
+{
+  "reports": {
+    "Bao_Cao_Profile_Chrome": {
+      "id": "1PUR7mNC07mpRBh7DJMbBI14G_MSODjVZ8AzrqT7EOMM",
+      "url": "https://docs.google.com/spreadsheets/d/1PUR7mNC07mpRBh7DJMbBI14G_MSODjVZ8AzrqT7EOMM/edit?usp=drivesdk",
+      "name": "Bao_Cao_Profile_Chrome",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:57:11",
+      "source": "Bao_Cao_Profile_Chrome.xlsx",
+      "source_mtime": 1796912334.320567
+    },
+    "Bao_Cao_DeepSeek_Gmail": {
+      "id": "1r5TDTkifrvaHg3euVDmsEvd4NzeEA5j5xx5t9wkVIvQ",
+      "url": "https://docs.google.com/spreadsheets/d/1r5TDTkifrvaHg3euVDmsEvd4NzeEA5j5xx5t9wkVIvQ/edit?usp=drivesdk",
+      "name": "Bao_Cao_DeepSeek_Gmail_20261211_153138",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:58:10",
+      "source": "Bao_Cao_DeepSeek_Gmail_20261211_153138.xlsx",
+      "source_mtime": 1796974298.3947508
+    },
+    "Bao_Cao_Drive_OAuth": {
+      "id": "1CjaP_D6gekF_sgqZmziZ5CKzuefRN2Kgjm1AGk_hO7Y",
+      "url": "https://docs.google.com/spreadsheets/d/1CjaP_D6gekF_sgqZmziZ5CKzuefRN2Kgjm1AGk_hO7Y/edit?usp=drivesdk",
+      "name": "Bao_Cao_Drive_OAuth",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:58:24",
+      "source": "Bao_Cao_Drive_OAuth.xlsx",
+      "source_mtime": 1796838804.3552666
+    },
+    "Bao_Cao_GitHub_Repositories": {
+      "id": "14PSURZ28rlUiGxjwZsQlrumuVFf62wk1jWY57-K-_so",
+      "url": "https://docs.google.com/spreadsheets/d/14PSURZ28rlUiGxjwZsQlrumuVFf62wk1jWY57-K-_so/edit?usp=drivesdk",
+      "name": "Bao_Cao_GitHub_Repositories",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:58:35",
+      "source": "Bao_Cao_GitHub_Repositories.xlsx",
+      "source_mtime": 1796816244.4321349,
+      "updated": "11/12/2026 16:13:28"
+    },
+    "Bao_Cao_Gmail_16_Tai_Khoan": {
+      "id": "1H9dpJa9WbFnjQg07N7sWD6er5aIXtorVVo_JSmVJKXU",
+      "url": "https://docs.google.com/spreadsheets/d/1H9dpJa9WbFnjQg07N7sWD6er5aIXtorVVo_JSmVJKXU/edit?usp=drivesdk",
+      "name": "Bao_Cao_Gmail_16_Tai_Khoan",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:58:45",
+      "source": "Bao_Cao_Gmail_16_Tai_Khoan.xlsx",
+      "source_mtime": 1796841670.42647
+    },
+    "Bao_Cao_Session_Telegram": {
+      "id": "14dEU5cuHBzGmjTeplnTMIP7FLnJZY_MmwdYOVdHMO7k",
+      "url": "https://docs.google.com/spreadsheets/d/14dEU5cuHBzGmjTeplnTMIP7FLnJZY_MmwdYOVdHMO7k/edit?usp=drivesdk",
+      "name": "Bao_Cao_Session_Telegram_20261211_100448",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:00:22",
+      "source": "Bao_Cao_Session_Telegram_20261211_100448.xlsx",
+      "source_mtime": 1796954689.003742
+    },
+    "Bao_Cao_Sheet_Telegram": {
+      "id": "15fNa9aOvzK6eqfv9p9YqCUSbqKs9RVJDdmfgskPKE4E",
+      "url": "https://docs.google.com/spreadsheets/d/15fNa9aOvzK6eqfv9p9YqCUSbqKs9RVJDdmfgskPKE4E/edit?usp=drivesdk",
+      "name": "Bao_Cao_Sheet_Telegram_20261210_035013",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:00:48",
+      "source": "Bao_Cao_Sheet_Telegram_20261210_035013.xlsx",
+      "source_mtime": 1796845813.1826835
+    },
+    "Bao_Cao_Sheet_Telegram_2": {
+      "id": "144etK-gVLq4cWzAh54BT6_rdng2535PwuVYKNQ1zHhc",
+      "url": "https://docs.google.com/spreadsheets/d/144etK-gVLq4cWzAh54BT6_rdng2535PwuVYKNQ1zHhc/edit?usp=drivesdk",
+      "name": "Bao_Cao_Sheet_Telegram_2",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:00:40",
+      "source": "Bao_Cao_Sheet_Telegram_2.xlsx",
+      "source_mtime": 1796844546.9186406
+    },
+    "Bao_Cao_Telegram_Accounts": {
+      "id": "12pumStoDNsgPfgpUSd0vRJPuxn2mY736HNfPj_4rQXw",
+      "url": "https://docs.google.com/spreadsheets/d/12pumStoDNsgPfgpUSd0vRJPuxn2mY736HNfPj_4rQXw/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Accounts",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:00:56",
+      "source": "Bao_Cao_Telegram_Accounts.xlsx",
+      "source_mtime": 1796926751.011
+    },
+    "Bao_Cao_Telegram_Alive": {
+      "id": "1nQg9A_3uLhVsB14KDhzU0vszfNRHOmTLPvdfsC4HCgM",
+      "url": "https://docs.google.com/spreadsheets/d/1nQg9A_3uLhVsB14KDhzU0vszfNRHOmTLPvdfsC4HCgM/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_094355",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:02:59",
+      "source": "Bao_Cao_Telegram_Alive_20261211_094355.xlsx",
+      "source_mtime": 1796953435.912966
+    },
+    "Bao_Cao_Telegram_Session": {
+      "id": "1OrwiTqCkuVP6P8_tTrJWU0GVdjjBBJlkBogspujZWf4",
+      "url": "https://docs.google.com/spreadsheets/d/1OrwiTqCkuVP6P8_tTrJWU0GVdjjBBJlkBogspujZWf4/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Session",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:03:09",
+      "source": "Bao_Cao_Telegram_Session.xlsx",
+      "source_mtime": 1796926049.4181058
+    },
+    "Bao_Cao_Tong_Hop_Session": {
+      "id": "1Yx6LEwcZX7eFsS-cfpmoRnLnGLKbhhxveUnBbQ_P9W0",
+      "url": "https://docs.google.com/spreadsheets/d/1Yx6LEwcZX7eFsS-cfpmoRnLnGLKbhhxveUnBbQ_P9W0/edit?usp=drivesdk",
+      "name": "Bao_Cao_Tong_Hop_Session_20261211_153128",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:05:11",
+      "source": "Bao_Cao_Tong_Hop_Session_20261211_153128.xlsx",
+      "source_mtime": 1796974288.8044078
+    },
+    "Bao_Cao_YouTube_Login": {
+      "id": "1WqQP2yuf_UBJjLLKLpcoLDGcFVQDdwGEdH4qUtbfcZo",
+      "url": "https://docs.google.com/spreadsheets/d/1WqQP2yuf_UBJjLLKLpcoLDGcFVQDdwGEdH4qUtbfcZo/edit?usp=drivesdk",
+      "name": "Bao_Cao_YouTube_Login",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:05:45",
+      "source": "Bao_Cao_YouTube_Login_20261211_154856.xlsx",
+      "source_mtime": 1796975336.1889055,
+      "updated": "11/12/2026 16:52:42"
+    },
+    "BI_Dashboard_Google_Drive": {
+      "id": "1rmq8qMQZo0X866kDpVT86W3tnOki4Z30LQmbZyUkxxs",
+      "url": "https://docs.google.com/spreadsheets/d/1rmq8qMQZo0X866kDpVT86W3tnOki4Z30LQmbZyUkxxs/edit?usp=drivesdk",
+      "name": "BI_Dashboard_Google_Drive",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:06:03",
+      "source": "BI_Dashboard_Google_Drive.xlsx",
+      "source_mtime": 1796839221.6463394
+    },
+    "Danh_Sach_Nhom_Va_Bot_Telegram": {
+      "id": "1UFLZA6i2s1EhLiPJ2S4w5Q6cdCZ6LL7k5eH040K9VTw",
+      "url": "https://docs.google.com/spreadsheets/d/1UFLZA6i2s1EhLiPJ2S4w5Q6cdCZ6LL7k5eH040K9VTw/edit?usp=drivesdk",
+      "name": "Danh_Sach_Nhom_Va_Bot_Telegram",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:06:17",
+      "source": "Danh_Sach_Nhom_Va_Bot_Telegram.xlsx",
+      "source_mtime": 1796926230.852085
+    },
+    "Dashboard_Tong_Hop": {
+      "id": "1ORugchLktybHXPX_s916Jni0S7VrhxXZepytXL-0W1A",
+      "url": "https://docs.google.com/spreadsheets/d/1ORugchLktybHXPX_s916Jni0S7VrhxXZepytXL-0W1A/edit?usp=drivesdk",
+      "name": "Dashboard_Tong_Hop",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:06:25",
+      "source": "Dashboard_Tong_Hop.xlsx",
+      "source_mtime": 1796975141.2582514,
+      "updated": "11/12/2026 16:53:17"
+    },
+    "Phan_Loai_Email_50_Chu_De": {
+      "id": "16PZUV076_e2UCFKRGkvldIwRowj9L9qYne7I7mJJ9Fk",
+      "url": "https://docs.google.com/spreadsheets/d/16PZUV076_e2UCFKRGkvldIwRowj9L9qYne7I7mJJ9Fk/edit?usp=drivesdk",
+      "name": "Phan_Loai_Email_50_Chu_De",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:06:41",
+      "source": "Phan_Loai_Email_50_Chu_De.xlsx",
+      "source_mtime": 1796842163.061475
+    },
+    "Phan_Loai_IT_50_Chu_De_Con": {
+      "id": "1_tOttUUQ2q0on25vPXcyjN6RgNIkN84jAPT_lMPQqFk",
+      "url": "https://docs.google.com/spreadsheets/d/1_tOttUUQ2q0on25vPXcyjN6RgNIkN84jAPT_lMPQqFk/edit?usp=drivesdk",
+      "name": "Phan_Loai_IT_50_Chu_De_Con",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:06:57",
+      "source": "Phan_Loai_IT_50_Chu_De_Con.xlsx",
+      "source_mtime": 1796842580.6775336
+    },
+    "Tong_Quan_Bao_Cao": {
+      "id": "1PSR0DXpdrrjEjkpmG9YN8cXZpebKtmjo-_x3WM6inno",
+      "url": "https://docs.google.com/spreadsheets/d/1PSR0DXpdrrjEjkpmG9YN8cXZpebKtmjo-_x3WM6inno/edit?usp=drivesdk",
+      "name": "Tong_Quan_Bao_Cao",
+      "owner": "ady992540@gmail.com",
+      "updated": "11/12/2026 17:23:26"
+    },
+    "Bao_Cao_Doi_Mau_Kinh_Doanh": {
+      "id": "1DosR5ZG7TUCOIzLQVyISd0FRuIUbyhD2eO0-oYmocFY",
+      "url": "https://docs.google.com/spreadsheets/d/1DosR5ZG7TUCOIzLQVyISd0FRuIUbyhD2eO0-oYmocFY/edit?usp=drivesdk",
+      "name": "Bao_Cao_Doi_Mau_Kinh_Doanh",
+      "owner": "ady992540@gmail.com",
+      "updated": "11/12/2026 16:51:11"
+    },
+    "Bao_Cao_Phan_Tich_Delta": {
+      "id": "198ITQJMILg4EQVjfbOmfnibqoaoLczlZ-6s5COTxJxE",
+      "url": "https://docs.google.com/spreadsheets/d/198ITQJMILg4EQVjfbOmfnibqoaoLczlZ-6s5COTxJxE/edit?usp=drivesdk",
+      "name": "Bao_Cao_Phan_Tich_Delta",
+      "owner": "ady992540@gmail.com",
+      "updated": "11/12/2026 17:13:43"
+    },
+    "Huong_Dan_Dong_Bo_GitHub": {
+      "id": "13IfzJuYk1jwmmQ80QhnSF9bp1iZR5_ENwYSmW7iX_og",
+      "url": "https://docs.google.com/spreadsheets/d/13IfzJuYk1jwmmQ80QhnSF9bp1iZR5_ENwYSmW7iX_og/edit?usp=drivesdk",
+      "name": "Huong_Dan_Dong_Bo_GitHub",
+      "owner": "ady992540@gmail.com",
+      "updated": "11/12/2026 17:22:37"
+    }
+  },
+  "files": {
+    "Bao_Cao_Profile_Chrome.xlsx": {
+      "id": "1PUR7mNC07mpRBh7DJMbBI14G_MSODjVZ8AzrqT7EOMM",
+      "url": "https://docs.google.com/spreadsheets/d/1PUR7mNC07mpRBh7DJMbBI14G_MSODjVZ8AzrqT7EOMM/edit?usp=drivesdk",
+      "name": "Bao_Cao_Profile_Chrome",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:57:11",
+      "source": "Bao_Cao_Profile_Chrome.xlsx",
+      "source_mtime": 1796912334.320567
+    },
+    "Bao_Cao_DeepSeek_Gmail_20261211_150610.xlsx": {
+      "id": "1JGWAn-MGtR6VsaIVQGzMacN-Rur4XsubUTZtF4oxLuw",
+      "url": "https://docs.google.com/spreadsheets/d/1JGWAn-MGtR6VsaIVQGzMacN-Rur4XsubUTZtF4oxLuw/edit?usp=drivesdk",
+      "name": "Bao_Cao_DeepSeek_Gmail_20261211_150610",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:57:58",
+      "source": "Bao_Cao_DeepSeek_Gmail_20261211_150610.xlsx",
+      "source_mtime": 1796972770.975451
+    },
+    "Bao_Cao_DeepSeek_Gmail_20261211_153138.xlsx": {
+      "id": "1r5TDTkifrvaHg3euVDmsEvd4NzeEA5j5xx5t9wkVIvQ",
+      "url": "https://docs.google.com/spreadsheets/d/1r5TDTkifrvaHg3euVDmsEvd4NzeEA5j5xx5t9wkVIvQ/edit?usp=drivesdk",
+      "name": "Bao_Cao_DeepSeek_Gmail_20261211_153138",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:58:10",
+      "source": "Bao_Cao_DeepSeek_Gmail_20261211_153138.xlsx",
+      "source_mtime": 1796974298.3947508
+    },
+    "Bao_Cao_Drive_OAuth.xlsx": {
+      "id": "1CjaP_D6gekF_sgqZmziZ5CKzuefRN2Kgjm1AGk_hO7Y",
+      "url": "https://docs.google.com/spreadsheets/d/1CjaP_D6gekF_sgqZmziZ5CKzuefRN2Kgjm1AGk_hO7Y/edit?usp=drivesdk",
+      "name": "Bao_Cao_Drive_OAuth",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:58:24",
+      "source": "Bao_Cao_Drive_OAuth.xlsx",
+      "source_mtime": 1796838804.3552666
+    },
+    "Bao_Cao_GitHub_Repositories.xlsx": {
+      "id": "14PSURZ28rlUiGxjwZsQlrumuVFf62wk1jWY57-K-_so",
+      "url": "https://docs.google.com/spreadsheets/d/14PSURZ28rlUiGxjwZsQlrumuVFf62wk1jWY57-K-_so/edit?usp=drivesdk",
+      "name": "Bao_Cao_GitHub_Repositories",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:58:35",
+      "source": "Bao_Cao_GitHub_Repositories.xlsx",
+      "source_mtime": 1796816244.4321349
+    },
+    "Bao_Cao_Gmail_16_Tai_Khoan.xlsx": {
+      "id": "1H9dpJa9WbFnjQg07N7sWD6er5aIXtorVVo_JSmVJKXU",
+      "url": "https://docs.google.com/spreadsheets/d/1H9dpJa9WbFnjQg07N7sWD6er5aIXtorVVo_JSmVJKXU/edit?usp=drivesdk",
+      "name": "Bao_Cao_Gmail_16_Tai_Khoan",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:58:45",
+      "source": "Bao_Cao_Gmail_16_Tai_Khoan.xlsx",
+      "source_mtime": 1796841670.42647
+    },
+    "Bao_Cao_Session_Telegram_20261211_054014.xlsx": {
+      "id": "1gLhQPTPTfAWQtmSgy3vBhE-niIgjwxSbi0hk2EHWjcw",
+      "url": "https://docs.google.com/spreadsheets/d/1gLhQPTPTfAWQtmSgy3vBhE-niIgjwxSbi0hk2EHWjcw/edit?usp=drivesdk",
+      "name": "Bao_Cao_Session_Telegram_20261211_054014",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:59:01",
+      "source": "Bao_Cao_Session_Telegram_20261211_054014.xlsx",
+      "source_mtime": 1796938814.5696523
+    },
+    "Bao_Cao_Session_Telegram_20261211_054151.xlsx": {
+      "id": "14lIGxvtx1QEH-xSVKH_-prUuxwk2pjD40ymoIURdIV4",
+      "url": "https://docs.google.com/spreadsheets/d/14lIGxvtx1QEH-xSVKH_-prUuxwk2pjD40ymoIURdIV4/edit?usp=drivesdk",
+      "name": "Bao_Cao_Session_Telegram_20261211_054151",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:59:08",
+      "source": "Bao_Cao_Session_Telegram_20261211_054151.xlsx",
+      "source_mtime": 1796938911.4874148
+    },
+    "Bao_Cao_Session_Telegram_20261211_060155.xlsx": {
+      "id": "1ue5-nGDHtc6WhRk9HYG2Rdvhib4o9KrPEDBgiOnGeyI",
+      "url": "https://docs.google.com/spreadsheets/d/1ue5-nGDHtc6WhRk9HYG2Rdvhib4o9KrPEDBgiOnGeyI/edit?usp=drivesdk",
+      "name": "Bao_Cao_Session_Telegram_20261211_060155",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:59:17",
+      "source": "Bao_Cao_Session_Telegram_20261211_060155.xlsx",
+      "source_mtime": 1796940115.0870745
+    },
+    "Bao_Cao_Session_Telegram_20261211_060321.xlsx": {
+      "id": "1v3c7KltsOeFQzaNG2nglnFlSysAEbIJX9aZFHjFn8Dc",
+      "url": "https://docs.google.com/spreadsheets/d/1v3c7KltsOeFQzaNG2nglnFlSysAEbIJX9aZFHjFn8Dc/edit?usp=drivesdk",
+      "name": "Bao_Cao_Session_Telegram_20261211_060321",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:59:25",
+      "source": "Bao_Cao_Session_Telegram_20261211_060321.xlsx",
+      "source_mtime": 1796940201.2915454
+    },
+    "Bao_Cao_Session_Telegram_20261211_083949.xlsx": {
+      "id": "1lgZM5Ss0JrdfKST89EWrkP5G05DvpjU4vSwvoFOjim4",
+      "url": "https://docs.google.com/spreadsheets/d/1lgZM5Ss0JrdfKST89EWrkP5G05DvpjU4vSwvoFOjim4/edit?usp=drivesdk",
+      "name": "Bao_Cao_Session_Telegram_20261211_083949",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:59:33",
+      "source": "Bao_Cao_Session_Telegram_20261211_083949.xlsx",
+      "source_mtime": 1796949589.760111
+    },
+    "Bao_Cao_Session_Telegram_20261211_084234.xlsx": {
+      "id": "1TLnzSGwhaoPo0dwMB0Epk6SGimnkcNO8DqFrO-lw_bY",
+      "url": "https://docs.google.com/spreadsheets/d/1TLnzSGwhaoPo0dwMB0Epk6SGimnkcNO8DqFrO-lw_bY/edit?usp=drivesdk",
+      "name": "Bao_Cao_Session_Telegram_20261211_084234",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:59:41",
+      "source": "Bao_Cao_Session_Telegram_20261211_084234.xlsx",
+      "source_mtime": 1796949754.7920136
+    },
+    "Bao_Cao_Session_Telegram_20261211_084954.xlsx": {
+      "id": "1be6P_UunvsgU7dGPQLwcA-luDFhxJYCl5FEJwnYdhLg",
+      "url": "https://docs.google.com/spreadsheets/d/1be6P_UunvsgU7dGPQLwcA-luDFhxJYCl5FEJwnYdhLg/edit?usp=drivesdk",
+      "name": "Bao_Cao_Session_Telegram_20261211_084954",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:59:50",
+      "source": "Bao_Cao_Session_Telegram_20261211_084954.xlsx",
+      "source_mtime": 1796950194.7737787
+    },
+    "Bao_Cao_Session_Telegram_20261211_085814.xlsx": {
+      "id": "1TJhFDwj_ZepvMmFSHEfes_42mK-rS_d1QAG1_nt6iA0",
+      "url": "https://docs.google.com/spreadsheets/d/1TJhFDwj_ZepvMmFSHEfes_42mK-rS_d1QAG1_nt6iA0/edit?usp=drivesdk",
+      "name": "Bao_Cao_Session_Telegram_20261211_085814",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 15:59:58",
+      "source": "Bao_Cao_Session_Telegram_20261211_085814.xlsx",
+      "source_mtime": 1796950694.5445464
+    },
+    "Bao_Cao_Session_Telegram_20261211_090045.xlsx": {
+      "id": "11r46j_1VOkcuw4bFMyLHkk-6UIqAzUJjdeid8g55pH8",
+      "url": "https://docs.google.com/spreadsheets/d/11r46j_1VOkcuw4bFMyLHkk-6UIqAzUJjdeid8g55pH8/edit?usp=drivesdk",
+      "name": "Bao_Cao_Session_Telegram_20261211_090045",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:00:06",
+      "source": "Bao_Cao_Session_Telegram_20261211_090045.xlsx",
+      "source_mtime": 1796950845.272517
+    },
+    "Bao_Cao_Session_Telegram_20261211_094523.xlsx": {
+      "id": "1Qv_ck0TDk9M-Id0I8ryz_tzA6lnmcieH9WuPPWgN0b0",
+      "url": "https://docs.google.com/spreadsheets/d/1Qv_ck0TDk9M-Id0I8ryz_tzA6lnmcieH9WuPPWgN0b0/edit?usp=drivesdk",
+      "name": "Bao_Cao_Session_Telegram_20261211_094523",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:00:14",
+      "source": "Bao_Cao_Session_Telegram_20261211_094523.xlsx",
+      "source_mtime": 1796953523.3218699
+    },
+    "Bao_Cao_Session_Telegram_20261211_100448.xlsx": {
+      "id": "14dEU5cuHBzGmjTeplnTMIP7FLnJZY_MmwdYOVdHMO7k",
+      "url": "https://docs.google.com/spreadsheets/d/14dEU5cuHBzGmjTeplnTMIP7FLnJZY_MmwdYOVdHMO7k/edit?usp=drivesdk",
+      "name": "Bao_Cao_Session_Telegram_20261211_100448",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:00:22",
+      "source": "Bao_Cao_Session_Telegram_20261211_100448.xlsx",
+      "source_mtime": 1796954689.003742
+    },
+    "Bao_Cao_Sheet_Telegram.xlsx": {
+      "id": "1Ymlm-Ld0pp3sXqV62SLw1M_4l7I_0v5LG49WCWDbf_M",
+      "url": "https://docs.google.com/spreadsheets/d/1Ymlm-Ld0pp3sXqV62SLw1M_4l7I_0v5LG49WCWDbf_M/edit?usp=drivesdk",
+      "name": "Bao_Cao_Sheet_Telegram",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:00:31",
+      "source": "Bao_Cao_Sheet_Telegram.xlsx",
+      "source_mtime": 1796843677.8230112
+    },
+    "Bao_Cao_Sheet_Telegram_2.xlsx": {
+      "id": "144etK-gVLq4cWzAh54BT6_rdng2535PwuVYKNQ1zHhc",
+      "url": "https://docs.google.com/spreadsheets/d/144etK-gVLq4cWzAh54BT6_rdng2535PwuVYKNQ1zHhc/edit?usp=drivesdk",
+      "name": "Bao_Cao_Sheet_Telegram_2",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:00:40",
+      "source": "Bao_Cao_Sheet_Telegram_2.xlsx",
+      "source_mtime": 1796844546.9186406
+    },
+    "Bao_Cao_Sheet_Telegram_20261210_035013.xlsx": {
+      "id": "15fNa9aOvzK6eqfv9p9YqCUSbqKs9RVJDdmfgskPKE4E",
+      "url": "https://docs.google.com/spreadsheets/d/15fNa9aOvzK6eqfv9p9YqCUSbqKs9RVJDdmfgskPKE4E/edit?usp=drivesdk",
+      "name": "Bao_Cao_Sheet_Telegram_20261210_035013",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:00:48",
+      "source": "Bao_Cao_Sheet_Telegram_20261210_035013.xlsx",
+      "source_mtime": 1796845813.1826835
+    },
+    "Bao_Cao_Telegram_Accounts.xlsx": {
+      "id": "12pumStoDNsgPfgpUSd0vRJPuxn2mY736HNfPj_4rQXw",
+      "url": "https://docs.google.com/spreadsheets/d/12pumStoDNsgPfgpUSd0vRJPuxn2mY736HNfPj_4rQXw/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Accounts",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:00:56",
+      "source": "Bao_Cao_Telegram_Accounts.xlsx",
+      "source_mtime": 1796926751.011
+    },
+    "Bao_Cao_Telegram_Alive_20261211_041523.xlsx": {
+      "id": "1-Z3gbiEn0rlb_f9ODBXSD_CFv3Qu8ggjkzbCpRy6lqI",
+      "url": "https://docs.google.com/spreadsheets/d/1-Z3gbiEn0rlb_f9ODBXSD_CFv3Qu8ggjkzbCpRy6lqI/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_041523",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:01:06",
+      "source": "Bao_Cao_Telegram_Alive_20261211_041523.xlsx",
+      "source_mtime": 1796933723.6417816
+    },
+    "Bao_Cao_Telegram_Alive_20261211_042453.xlsx": {
+      "id": "1TE2eOEL0aSOptSGy1OLu2P0MbbrAYlOPatWa-6-KNLM",
+      "url": "https://docs.google.com/spreadsheets/d/1TE2eOEL0aSOptSGy1OLu2P0MbbrAYlOPatWa-6-KNLM/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_042453",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:01:16",
+      "source": "Bao_Cao_Telegram_Alive_20261211_042453.xlsx",
+      "source_mtime": 1796934293.0547476
+    },
+    "Bao_Cao_Telegram_Alive_20261211_042759.xlsx": {
+      "id": "1DrbRlSqdcCGRHxhDLndTHXfwf8MXzTUkks_FF5T6_Vs",
+      "url": "https://docs.google.com/spreadsheets/d/1DrbRlSqdcCGRHxhDLndTHXfwf8MXzTUkks_FF5T6_Vs/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_042759",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:01:29",
+      "source": "Bao_Cao_Telegram_Alive_20261211_042759.xlsx",
+      "source_mtime": 1796934479.2889977
+    },
+    "Bao_Cao_Telegram_Alive_20261211_045647.xlsx": {
+      "id": "1C9UP0oYjLny-MLgrzR9R7Ogldqjca5Wg4EGmKDvk-EY",
+      "url": "https://docs.google.com/spreadsheets/d/1C9UP0oYjLny-MLgrzR9R7Ogldqjca5Wg4EGmKDvk-EY/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_045647",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:01:38",
+      "source": "Bao_Cao_Telegram_Alive_20261211_045647.xlsx",
+      "source_mtime": 1796936207.587504
+    },
+    "Bao_Cao_Telegram_Alive_20261211_060031.xlsx": {
+      "id": "1wOJnc4mIpN9TMKJ3al65O-0suyJVFXGi2q53noOIwus",
+      "url": "https://docs.google.com/spreadsheets/d/1wOJnc4mIpN9TMKJ3al65O-0suyJVFXGi2q53noOIwus/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_060031",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:01:48",
+      "source": "Bao_Cao_Telegram_Alive_20261211_060031.xlsx",
+      "source_mtime": 1796940031.7102115
+    },
+    "Bao_Cao_Telegram_Alive_20261211_060102.xlsx": {
+      "id": "1sTrYatHbdTGErD7TvLdCg079SWXFx2xHYrhU-5AyLF0",
+      "url": "https://docs.google.com/spreadsheets/d/1sTrYatHbdTGErD7TvLdCg079SWXFx2xHYrhU-5AyLF0/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_060102",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:01:58",
+      "source": "Bao_Cao_Telegram_Alive_20261211_060102.xlsx",
+      "source_mtime": 1796940062.9129684
+    },
+    "Bao_Cao_Telegram_Alive_20261211_083858.xlsx": {
+      "id": "14rr_3pklIvAPY6L0yZu0sTypipxOX-I1gKWD83WlX9k",
+      "url": "https://docs.google.com/spreadsheets/d/14rr_3pklIvAPY6L0yZu0sTypipxOX-I1gKWD83WlX9k/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_083858",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:02:07",
+      "source": "Bao_Cao_Telegram_Alive_20261211_083858.xlsx",
+      "source_mtime": 1796949538.3722777
+    },
+    "Bao_Cao_Telegram_Alive_20261211_084902.xlsx": {
+      "id": "1QsQWSDNInWaG6mR4DztTzf4akh2TFN5spvZ2FRBiyCk",
+      "url": "https://docs.google.com/spreadsheets/d/1QsQWSDNInWaG6mR4DztTzf4akh2TFN5spvZ2FRBiyCk/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_084902",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:02:16",
+      "source": "Bao_Cao_Telegram_Alive_20261211_084902.xlsx",
+      "source_mtime": 1796950142.7058895
+    },
+    "Bao_Cao_Telegram_Alive_20261211_085320.xlsx": {
+      "id": "1NEFoE35B1Y4IYFDvMJDaZriM4Y4fdH9JR3QbZaTyagI",
+      "url": "https://docs.google.com/spreadsheets/d/1NEFoE35B1Y4IYFDvMJDaZriM4Y4fdH9JR3QbZaTyagI/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_085320",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:02:26",
+      "source": "Bao_Cao_Telegram_Alive_20261211_085320.xlsx",
+      "source_mtime": 1796950400.618153
+    },
+    "Bao_Cao_Telegram_Alive_20261211_085725.xlsx": {
+      "id": "1-56g--VG_gUpdch-oATWJlMaHd5jM477XpbAHlg75T0",
+      "url": "https://docs.google.com/spreadsheets/d/1-56g--VG_gUpdch-oATWJlMaHd5jM477XpbAHlg75T0/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_085725",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:02:40",
+      "source": "Bao_Cao_Telegram_Alive_20261211_085725.xlsx",
+      "source_mtime": 1796950645.226974
+    },
+    "Bao_Cao_Telegram_Alive_20261211_085954.xlsx": {
+      "id": "1xTyuvPIQViJDC9xF0qOqyRiWQ2eTrl3GvmER1nIsjSE",
+      "url": "https://docs.google.com/spreadsheets/d/1xTyuvPIQViJDC9xF0qOqyRiWQ2eTrl3GvmER1nIsjSE/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_085954",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:02:50",
+      "source": "Bao_Cao_Telegram_Alive_20261211_085954.xlsx",
+      "source_mtime": 1796950794.7800453
+    },
+    "Bao_Cao_Telegram_Alive_20261211_094355.xlsx": {
+      "id": "1nQg9A_3uLhVsB14KDhzU0vszfNRHOmTLPvdfsC4HCgM",
+      "url": "https://docs.google.com/spreadsheets/d/1nQg9A_3uLhVsB14KDhzU0vszfNRHOmTLPvdfsC4HCgM/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Alive_20261211_094355",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:02:59",
+      "source": "Bao_Cao_Telegram_Alive_20261211_094355.xlsx",
+      "source_mtime": 1796953435.912966
+    },
+    "Bao_Cao_Telegram_Session.xlsx": {
+      "id": "1OrwiTqCkuVP6P8_tTrJWU0GVdjjBBJlkBogspujZWf4",
+      "url": "https://docs.google.com/spreadsheets/d/1OrwiTqCkuVP6P8_tTrJWU0GVdjjBBJlkBogspujZWf4/edit?usp=drivesdk",
+      "name": "Bao_Cao_Telegram_Session",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:03:09",
+      "source": "Bao_Cao_Telegram_Session.xlsx",
+      "source_mtime": 1796926049.4181058
+    },
+    "Bao_Cao_Tong_Hop_Session_20261211_083311.xlsx": {
+      "id": "1-JvGwlZvASySfBaHI8U9R7N_VKbLZ4i76Zd36_3cVCM",
+      "url": "https://docs.google.com/spreadsheets/d/1-JvGwlZvASySfBaHI8U9R7N_VKbLZ4i76Zd36_3cVCM/edit?usp=drivesdk",
+      "name": "Bao_Cao_Tong_Hop_Session_20261211_083311",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:03:21",
+      "source": "Bao_Cao_Tong_Hop_Session_20261211_083311.xlsx",
+      "source_mtime": 1796949191.153353
+    },
+    "Bao_Cao_Tong_Hop_Session_20261211_083818.xlsx": {
+      "id": "19dGjfne59LjWGT0Z_4XXcvM4U3K2HV1Xo43HuqCX-uo",
+      "url": "https://docs.google.com/spreadsheets/d/19dGjfne59LjWGT0Z_4XXcvM4U3K2HV1Xo43HuqCX-uo/edit?usp=drivesdk",
+      "name": "Bao_Cao_Tong_Hop_Session_20261211_083818",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:03:30",
+      "source": "Bao_Cao_Tong_Hop_Session_20261211_083818.xlsx",
+      "source_mtime": 1796949498.4511
+    },
+    "Bao_Cao_Tong_Hop_Session_20261211_084003.xlsx": {
+      "id": "1NVnDYjR_9muFGzTqAC6snYvtvPb-cIoJqv1aTTf2E0M",
+      "url": "https://docs.google.com/spreadsheets/d/1NVnDYjR_9muFGzTqAC6snYvtvPb-cIoJqv1aTTf2E0M/edit?usp=drivesdk",
+      "name": "Bao_Cao_Tong_Hop_Session_20261211_084003",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:03:41",
+      "source": "Bao_Cao_Tong_Hop_Session_20261211_084003.xlsx",
+      "source_mtime": 1796949603.9761405
+    },
+    "Bao_Cao_Tong_Hop_Session_20261211_084248.xlsx": {
+      "id": "1WRW7sUuJ6FeEDzvvdN2RqJ3xQm7U3f3dgNoZKQ3tNS0",
+      "url": "https://docs.google.com/spreadsheets/d/1WRW7sUuJ6FeEDzvvdN2RqJ3xQm7U3f3dgNoZKQ3tNS0/edit?usp=drivesdk",
+      "name": "Bao_Cao_Tong_Hop_Session_20261211_084248",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:03:53",
+      "source": "Bao_Cao_Tong_Hop_Session_20261211_084248.xlsx",
+      "source_mtime": 1796949768.5557752
+    },
+    "Bao_Cao_Tong_Hop_Session_20261211_085009.xlsx": {
+      "id": "1eu8x1T0GxICZQGDiqeEI8EEkikhiSJdIm35d_SHc2t4",
+      "url": "https://docs.google.com/spreadsheets/d/1eu8x1T0GxICZQGDiqeEI8EEkikhiSJdIm35d_SHc2t4/edit?usp=drivesdk",
+      "name": "Bao_Cao_Tong_Hop_Session_20261211_085009",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:04:11",
+      "source": "Bao_Cao_Tong_Hop_Session_20261211_085009.xlsx",
+      "source_mtime": 1796950209.071882
+    },
+    "Bao_Cao_Tong_Hop_Session_20261211_085827.xlsx": {
+      "id": "1Stl5O3UXhYGQVf1aSEw2bWYahv-fo9iyqyjIGG1RE-k",
+      "url": "https://docs.google.com/spreadsheets/d/1Stl5O3UXhYGQVf1aSEw2bWYahv-fo9iyqyjIGG1RE-k/edit?usp=drivesdk",
+      "name": "Bao_Cao_Tong_Hop_Session_20261211_085827",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:04:22",
+      "source": "Bao_Cao_Tong_Hop_Session_20261211_085827.xlsx",
+      "source_mtime": 1796950707.7071245
+    },
+    "Bao_Cao_Tong_Hop_Session_20261211_090100.xlsx": {
+      "id": "1t3ZB-sl0i7DAKb8HgjteC4GgC_66jZVJmVDb09ga1io",
+      "url": "https://docs.google.com/spreadsheets/d/1t3ZB-sl0i7DAKb8HgjteC4GgC_66jZVJmVDb09ga1io/edit?usp=drivesdk",
+      "name": "Bao_Cao_Tong_Hop_Session_20261211_090100",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:04:31",
+      "source": "Bao_Cao_Tong_Hop_Session_20261211_090100.xlsx",
+      "source_mtime": 1796950860.7776322
+    },
+    "Bao_Cao_Tong_Hop_Session_20261211_094535.xlsx": {
+      "id": "1c9w5oQeFvHN7DvnMecdrY9hmVeQ00dpGbmLv4CR4H1g",
+      "url": "https://docs.google.com/spreadsheets/d/1c9w5oQeFvHN7DvnMecdrY9hmVeQ00dpGbmLv4CR4H1g/edit?usp=drivesdk",
+      "name": "Bao_Cao_Tong_Hop_Session_20261211_094535",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:04:41",
+      "source": "Bao_Cao_Tong_Hop_Session_20261211_094535.xlsx",
+      "source_mtime": 1796953535.6810968
+    },
+    "Bao_Cao_Tong_Hop_Session_20261211_100329.xlsx": {
+      "id": "1ZVfc9U989-uEG2dsAt5E7hr5SxVVvcVp-VjDhHIL6ds",
+      "url": "https://docs.google.com/spreadsheets/d/1ZVfc9U989-uEG2dsAt5E7hr5SxVVvcVp-VjDhHIL6ds/edit?usp=drivesdk",
+      "name": "Bao_Cao_Tong_Hop_Session_20261211_100329",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:04:51",
+      "source": "Bao_Cao_Tong_Hop_Session_20261211_100329.xlsx",
+      "source_mtime": 1796954609.528127
+    },
+    "Bao_Cao_Tong_Hop_Session_20261211_100514.xlsx": {
+      "id": "10Latotd7aXLd-1kwwYPMwbyhiZ5eDiAsx5a-6kAWt0U",
+      "url": "https://docs.google.com/spreadsheets/d/10Latotd7aXLd-1kwwYPMwbyhiZ5eDiAsx5a-6kAWt0U/edit?usp=drivesdk",
+      "name": "Bao_Cao_Tong_Hop_Session_20261211_100514",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:05:01",
+      "source": "Bao_Cao_Tong_Hop_Session_20261211_100514.xlsx",
+      "source_mtime": 1796954714.4634855
+    },
+    "Bao_Cao_Tong_Hop_Session_20261211_153128.xlsx": {
+      "id": "1Yx6LEwcZX7eFsS-cfpmoRnLnGLKbhhxveUnBbQ_P9W0",
+      "url": "https://docs.google.com/spreadsheets/d/1Yx6LEwcZX7eFsS-cfpmoRnLnGLKbhhxveUnBbQ_P9W0/edit?usp=drivesdk",
+      "name": "Bao_Cao_Tong_Hop_Session_20261211_153128",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:05:11",
+      "source": "Bao_Cao_Tong_Hop_Session_20261211_153128.xlsx",
+      "source_mtime": 1796974288.8044078
+    },
+    "Bao_Cao_YouTube_Login_20261211_154613.xlsx": {
+      "id": "1pYIBMfChkFvoMQdlegnEIODobJUYr3BycbQ_lBOY9PM",
+      "url": "https://docs.google.com/spreadsheets/d/1pYIBMfChkFvoMQdlegnEIODobJUYr3BycbQ_lBOY9PM/edit?usp=drivesdk",
+      "name": "Bao_Cao_YouTube_Login_20261211_154613",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:05:21",
+      "source": "Bao_Cao_YouTube_Login_20261211_154613.xlsx",
+      "source_mtime": 1796975173.4999273
+    },
+    "Bao_Cao_YouTube_Login_20261211_154715.xlsx": {
+      "id": "1IFA-BThYtRotUiwq0NNaHTILsh3SviRjzgQEVA9Pl54",
+      "url": "https://docs.google.com/spreadsheets/d/1IFA-BThYtRotUiwq0NNaHTILsh3SviRjzgQEVA9Pl54/edit?usp=drivesdk",
+      "name": "Bao_Cao_YouTube_Login_20261211_154715",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:05:32",
+      "source": "Bao_Cao_YouTube_Login_20261211_154715.xlsx",
+      "source_mtime": 1796975235.9274642
+    },
+    "Bao_Cao_YouTube_Login_20261211_154856.xlsx": {
+      "id": "1WqQP2yuf_UBJjLLKLpcoLDGcFVQDdwGEdH4qUtbfcZo",
+      "url": "https://docs.google.com/spreadsheets/d/1WqQP2yuf_UBJjLLKLpcoLDGcFVQDdwGEdH4qUtbfcZo/edit?usp=drivesdk",
+      "name": "Bao_Cao_YouTube_Login_20261211_154856",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:05:45",
+      "source": "Bao_Cao_YouTube_Login_20261211_154856.xlsx",
+      "source_mtime": 1796975336.1889055
+    },
+    "BI_Dashboard_Google_Drive.xlsx": {
+      "id": "1rmq8qMQZo0X866kDpVT86W3tnOki4Z30LQmbZyUkxxs",
+      "url": "https://docs.google.com/spreadsheets/d/1rmq8qMQZo0X866kDpVT86W3tnOki4Z30LQmbZyUkxxs/edit?usp=drivesdk",
+      "name": "BI_Dashboard_Google_Drive",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:06:03",
+      "source": "BI_Dashboard_Google_Drive.xlsx",
+      "source_mtime": 1796839221.6463394
+    },
+    "Danh_Sach_Nhom_Va_Bot_Telegram.xlsx": {
+      "id": "1UFLZA6i2s1EhLiPJ2S4w5Q6cdCZ6LL7k5eH040K9VTw",
+      "url": "https://docs.google.com/spreadsheets/d/1UFLZA6i2s1EhLiPJ2S4w5Q6cdCZ6LL7k5eH040K9VTw/edit?usp=drivesdk",
+      "name": "Danh_Sach_Nhom_Va_Bot_Telegram",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:06:17",
+      "source": "Danh_Sach_Nhom_Va_Bot_Telegram.xlsx",
+      "source_mtime": 1796926230.852085
+    },
+    "Dashboard_Tong_Hop.xlsx": {
+      "id": "1ORugchLktybHXPX_s916Jni0S7VrhxXZepytXL-0W1A",
+      "url": "https://docs.google.com/spreadsheets/d/1ORugchLktybHXPX_s916Jni0S7VrhxXZepytXL-0W1A/edit?usp=drivesdk",
+      "name": "Dashboard_Tong_Hop",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:06:25",
+      "source": "Dashboard_Tong_Hop.xlsx",
+      "source_mtime": 1796975141.2582514
+    },
+    "Phan_Loai_Email_50_Chu_De.xlsx": {
+      "id": "16PZUV076_e2UCFKRGkvldIwRowj9L9qYne7I7mJJ9Fk",
+      "url": "https://docs.google.com/spreadsheets/d/16PZUV076_e2UCFKRGkvldIwRowj9L9qYne7I7mJJ9Fk/edit?usp=drivesdk",
+      "name": "Phan_Loai_Email_50_Chu_De",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:06:41",
+      "source": "Phan_Loai_Email_50_Chu_De.xlsx",
+      "source_mtime": 1796842163.061475
+    },
+    "Phan_Loai_IT_50_Chu_De_Con.xlsx": {
+      "id": "1_tOttUUQ2q0on25vPXcyjN6RgNIkN84jAPT_lMPQqFk",
+      "url": "https://docs.google.com/spreadsheets/d/1_tOttUUQ2q0on25vPXcyjN6RgNIkN84jAPT_lMPQqFk/edit?usp=drivesdk",
+      "name": "Phan_Loai_IT_50_Chu_De_Con",
+      "owner": "ady992540@gmail.com",
+      "migrated_at": "11/12/2026 16:06:57",
+      "source": "Phan_Loai_IT_50_Chu_De_Con.xlsx",
+      "source_mtime": 1796842580.6775336
+    }
+  }
+}

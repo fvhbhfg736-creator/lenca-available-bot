@@ -1,0 +1,28 @@
+{
+  "spreadsheet_id": "103uW3heFVkI04ZztceLELQHSRqXJZhX85mkPg6oiIyA",
+  "attendance_tab": "update_attendance",
+  "staff_tab": "Nhân viên",
+  "audit_tab": "Lich_Su_Chinh_Sua",
+  "statuses": [
+    "Available",
+    "Not Available",
+    "Rest 1 hour",
+    "Rest 3 hour",
+    "Off duty",
+    "Menstruation"
+  ],
+  "statuses_cap_nhat": [
+    "Available",
+    "Not Available",
+    "Rest 1 hour",
+    "Rest 3 hour",
+    "Off duty"
+  ],
+  "dia_diem_them": [],
+  "cache_seconds": 60,
+  "cooldown_seconds": 10,
+  "page_size": 18,
+  "timezone": "Asia/Manila",
+  "language_mac_dinh": "vi",
+  "admin_chat_ids": []
+}
