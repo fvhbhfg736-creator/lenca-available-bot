@@ -9,7 +9,7 @@ DỮ LIỆU:
     /bao-cao                 -> trang nhập mã
     /bao-cao/<mã>?lang=vi    -> báo cáo 1 trang
     /api/bao-cao/<mã>?lang=en-> dữ liệu JSON
-    /nhac/<tên>.mp3          -> phát nhạc nền chủ đề (bài 15)
+    /nhac/<tên>.mp3          -> phát nhạc nền chủ đề (tắt mặc định, bật bằng BAT_NHAC_NEN=1)
     /health                  -> do bot Render xử lý
 
 CHẠY RIÊNG:
@@ -48,6 +48,10 @@ _CACHE: dict[str, tuple[float, tuple[int, list[str]]]] = {}
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 NHAC_DIR = os.path.join(BASE_DIR, "nhac_nen")
 NHAC_PLAYLIST = [f"{i:02d}.mp3" for i in range(1, 20)]
+# Tắt nhạc nền tự động mặc định để tiết kiệm 5 GB băng thông/tháng của Render.
+# Bật lại khi cần: đặt biến môi trường BAT_NHAC_NEN=1 trên Render.
+BAT_NHAC_NEN = os.getenv("BAT_NHAC_NEN", "0").strip().lower() in (
+    "1", "true", "yes", "on")
 
 NGON_NGU = {
     "vi": "🇻🇳 Tiếng Việt",
@@ -902,7 +906,7 @@ NHAC_HTML = """
   <button type="button" id="nhac-nen-btn" aria-label="Bật hoặc tắt nhạc nền">🎵</button>
   <span class="nhac-so" id="nhac-nen-so">01</span>
 </div>
-<audio id="nhac-nen-audio" src="/nhac/01.mp3" preload="auto"></audio>
+<audio id="nhac-nen-audio" preload="none"></audio>
 """
 
 NHAC_JS = """
@@ -914,7 +918,7 @@ NHAC_JS = """
   var so=document.getElementById('nhac-nen-so');
   if(!audio||!btn)return;
   var BAI=__BAI__;
-  var AM_LUONG=0.22, TRE_MS=1200, FADE_MS=5000, BUOC_MS=200, MOI_BAI_GIAY=45;
+  var AM_LUONG=0.22, TRE_MS=1200, FADE_MS=5000, BUOC_MS=200;
   var KEY_TAT='nhac_nen_tat';
   var KEY_TU='nhac_nen_thu_tu', KEY_VI='nhac_nen_vi_tri';
   var hienTai=0, viTri=0, tat=false, henGio=null, dangFade=null;
@@ -938,19 +942,7 @@ NHAC_JS = """
   function luuGiay(){
     try{sessionStorage.setItem(keyGiay(hienTai),String(audio.currentTime||0));}catch(e){}
   }
-  var dangChuyen=false;
-  audio.addEventListener('timeupdate',function(){
-    luuGiay();
-    if(!dangChuyen && audio.currentTime>=MOI_BAI_GIAY){
-      dangChuyen=true;
-      fadeRa(400,function(){
-        dangChuyen=false;
-        try{sessionStorage.removeItem(keyGiay(hienTai));}catch(e){}
-        datBai(viTri+1);
-        if(!tat)phatCoTre(200,1500);
-      });
-    }
-  });
+  audio.addEventListener('timeupdate',luuGiay);
   function hienSo(){
     var k=String(hienTai+1);
     if(k.length<2)k='0'+k;
@@ -1040,13 +1032,6 @@ NHAC_JS = """
     }
     capNhat();
   });
-  function batDau(ev){
-    if(tat||!audio.paused)return;
-    phatCoTre(TRE_MS,FADE_MS);
-  }
-  ['pointerdown','touchstart','keydown','scroll'].forEach(function(t){
-    document.addEventListener(t,batDau,{once:true,passive:true});
-  });
   function doiBai(){
     viTri=(viTri+1)%thuTu.length;
     try{sessionStorage.removeItem(keyGiay(thuTu[viTri]));}catch(e){}
@@ -1067,7 +1052,6 @@ NHAC_JS = """
     if(f&&f.querySelector&&f.querySelector('#ma'))doiBai();
   },true);
   datBai(viTri);
-  if(!tat){phatCoTre(TRE_MS,FADE_MS);}
   hienSo();
   capNhat();
 })();
@@ -1110,7 +1094,7 @@ def _gui_nhac(handler, ten: str) -> bool:
     handler.send_header("Content-Type", "audio/mpeg")
     handler.send_header("Accept-Ranges", "bytes")
     handler.send_header("Content-Length", str(length))
-    handler.send_header("Cache-Control", "public, max-age=86400")
+    handler.send_header("Cache-Control", "public, max-age=604800")
     if status == 206:
         handler.send_header("Content-Range", f"bytes {start}-{end}/{size}")
     handler.end_headers()
@@ -2151,7 +2135,7 @@ def _gui_anh(handler, code: str, n: str) -> bool:
     handler.send_response(200)
     handler.send_header("Content-Type", ctype)
     handler.send_header("Content-Length", str(len(data)))
-    handler.send_header("Cache-Control", "public, max-age=21600")
+    handler.send_header("Cache-Control", "public, max-age=604800")
     handler.send_header("X-Content-Type-Options", "nosniff")
     handler.end_headers()
     if getattr(handler, "command", "GET") != "HEAD":
@@ -2171,7 +2155,7 @@ def _gui_anh_tg(handler, kenh: str, msg_id: str) -> bool:
     handler.send_response(200)
     handler.send_header("Content-Type", ctype)
     handler.send_header("Content-Length", str(len(data)))
-    handler.send_header("Cache-Control", "public, max-age=21600")
+    handler.send_header("Cache-Control", "public, max-age=604800")
     handler.send_header("X-Content-Type-Options", "nosniff")
     handler.end_headers()
     if getattr(handler, "command", "GET") != "HEAD":
@@ -2943,7 +2927,8 @@ def _gui(handler, status: int, body: str, content_type: str,
         if bar:
             body = body.replace('<main class="page">',
                                 '<main class="page">\n' + bar, 1)
-    if (content_type.startswith("text/html")
+    if (BAT_NHAC_NEN
+            and content_type.startswith("text/html")
             and "</body>" in body
             and 'id="nhac-nen-audio"' not in body):
         body = body.replace("</body>", _nhac_nen_html() + "\n</body>", 1)
@@ -3031,6 +3016,9 @@ def xu_ly(handler, parsed) -> bool:
         return _gui_anh(handler, code, n)
 
     if path.startswith("/nhac/"):
+        if not BAT_NHAC_NEN:
+            return _gui(handler, 404, "not found",
+                        "text/plain; charset=utf-8")
         return _gui_nhac(handler, unquote(path[len("/nhac/"):]))
 
     if path == "/bao-cao":
