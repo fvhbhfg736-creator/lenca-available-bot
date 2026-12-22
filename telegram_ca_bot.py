@@ -842,9 +842,12 @@ class HealthHandler(BaseHTTPRequestHandler):
                     "/album", "/co-anh", "/available",
                     "/len-ca-available", "/available.csv",
                     "/xuat-available.csv")
-                or path == "/bao-cao"
+                or path in ("/bao-cao", "/cham-diem-quy-trinh",
+                             "/api/cham-diem-quy-trinh")
                 or path.startswith(("/bao-cao/", "/api/bao-cao/",
-                                    "/anh/", "/anh-tg/", "/nhac/"))):
+                                    "/anh/", "/anh-tg/", "/nhac/",
+                                    "/cham-diem-quy-trinh/",
+                                    "/api/cham-diem-quy-trinh/"))):
             try:
                 from web_bao_cao import xu_ly
                 if xu_ly(self, parsed):
@@ -860,6 +863,7 @@ class HealthHandler(BaseHTTPRequestHandler):
             "status": "ok",
             "bot": BOT_USERNAME,
             "report": "/bao-cao",
+            "cham_diem": "/cham-diem-quy-trinh",
             "uptime_seconds": int(time.monotonic() - THOI_DIEM_BAT_DAU),
             "started_at": KHOI_TAO_LUC.isoformat(timespec="seconds"),
         }, ensure_ascii=False).encode("utf-8")
