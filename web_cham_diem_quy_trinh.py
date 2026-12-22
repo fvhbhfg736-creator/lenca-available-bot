@@ -225,13 +225,13 @@ PHIEU = [
         "transcript_tab": "1. Hội thoại gốc",
         "batch": ("Hội thoại 09/01 → 18/12/2026 — 2 ca có khách "
                   "(13/11, 13/12) + phản hồi khách 04/12"),
-        "customer": ("Điều phối @xiuche_gaigoi2025 / @manila_xiuche2026 · "
+        "customer": ("Điều phối @manila_xiuche2026 · "
                      "nhân viên @yumiii0823 (ID 6569091672)"),
         "customer_rating": "— khách khen dịch vụ ngày 04/12",
         "source_label": ("Chấm điểm quy trình - nhân viên 440 "
                          "(@yumiii0823) - 23/12/2026"),
-        "transcript_title": ("Hội thoại gốc với điều phối @xiuche_gaigoi2025 "
-                             "và @manila_xiuche2026 (09/01–18/12/2026)"),
+        "transcript_title": ("Hội thoại gốc với điều phối @manila_xiuche2026 "
+                             "(09/01–18/12/2026)"),
         "transcript_col": "Tiếng Anh gốc",
     },
     {
