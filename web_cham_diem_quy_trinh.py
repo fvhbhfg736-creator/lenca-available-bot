@@ -43,12 +43,27 @@ LEXI_SID = os.getenv("LEXI_SHEET_ID",
                       "1mQXXCq8Eqp_MW6u8YyBGjhlwVCgl2l4YT0oNN27dr6Q")
 HARII_SID = os.getenv("HARII_SHEET_ID",
                        "19c1JVtsFxmDynd7tOyIoETP_vLNJ1PUk5u31L6Wb97I")
+ROSIE_SID = os.getenv("ROSIE_SHEET_ID",
+                       "1RMjCOZlQG_PMyWqmMo2UOxsM6U53fszmoUYJ0h4DMoE")
+LUNA_SID = os.getenv("LUNA_SHEET_ID",
+                      "1Kdcsj2EcvtlFqh-Y5aXQegAbBypJx34BxKA7smJFwMU")
+YUMI_SID = os.getenv("YUMI_SHEET_ID",
+                      "1tx8XpQo409zxS4PTKJvUv-l-tRSP_1GBoXYZRatVpgk")
+ELY_SID = os.getenv("ELY_SHEET_ID",
+                     "12XQ9H7EBa6p0u0znNQh3r5IpnXC3wuBO45ujq_o5GxQ")
+IZELL_SID = os.getenv("IZELL_SHEET_ID",
+                       "1Qk2vNV2UoXFLeuOXapsQ7WWOB6KyY1Ey3wqw6PBmNeo")
 JJDALY_CODE = "029"
 AYUMI_CODE = "291"
 LIIIM_CODE = "805"
 IXEKIAL_CODE = "486"
 LEXI_CODE = "289"
 HARII_CODE = "802"
+ROSIE_CODE = "196"
+LUNA_CODE = "633"
+YUMI_CODE = "440"
+ELY_CODE = "034"
+IZELL_CODE = "002"
 CACHE_SECONDS = int(os.getenv("CHAM_DIEM_CACHE_SECONDS", "120"))
 TZ_NOW = datetime.now
 
@@ -59,6 +74,11 @@ LIIIM_URL = f"https://docs.google.com/spreadsheets/d/{LIIIM_SID}/edit"
 IXEKIAL_URL = f"https://docs.google.com/spreadsheets/d/{IXEKIAL_SID}/edit"
 LEXI_URL = f"https://docs.google.com/spreadsheets/d/{LEXI_SID}/edit"
 HARII_URL = f"https://docs.google.com/spreadsheets/d/{HARII_SID}/edit"
+ROSIE_URL = f"https://docs.google.com/spreadsheets/d/{ROSIE_SID}/edit"
+LUNA_URL = f"https://docs.google.com/spreadsheets/d/{LUNA_SID}/edit"
+YUMI_URL = f"https://docs.google.com/spreadsheets/d/{YUMI_SID}/edit"
+ELY_URL = f"https://docs.google.com/spreadsheets/d/{ELY_SID}/edit"
+IZELL_URL = f"https://docs.google.com/spreadsheets/d/{IZELL_SID}/edit"
 KHACH_URL = f"https://docs.google.com/spreadsheets/d/{KHACH_SID}/edit"
 
 # Mỗi phiếu chấm điểm = 1 Google Sheet 4 tab (hội thoại gốc, chấm điểm,
@@ -160,6 +180,92 @@ PHIEU = [
                          "(@Harii0109) - 23/12/2026"),
         "transcript_title": ("Hội thoại gốc với điều phối @xiuche_gaigoi2025 "
                              "(21/09–20/12/2026)"),
+        "transcript_col": "Tiếng Anh gốc",
+    },
+    {
+        "code": ROSIE_CODE,
+        "sid": ROSIE_SID,
+        "url": ROSIE_URL,
+        "diem_tab": "2. Chấm điểm 196",
+        "transcript_tab": "1. Hội thoại gốc",
+        "batch": ("Hội thoại 14/02 → 23/12/2026 — 9 ca có khách "
+                  "(16/05, 10/06, 23/06, 24/07, 05/08, 01/09, 29/10, 03/11, 04/12)"),
+        "customer": ("Điều phối @xiuche_gaigoi2025 · "
+                     "nhân viên @dnd_88888 (ID 8575817401)"),
+        "customer_rating": "— nhiều lần được nhắc, có lúc bị đe chặn",
+        "source_label": ("Chấm điểm quy trình - nhân viên 196 "
+                         "(@dnd_88888) - 23/12/2026"),
+        "transcript_title": ("Hội thoại gốc với điều phối @xiuche_gaigoi2025 "
+                             "(14/02–23/12/2026)"),
+        "transcript_col": "Tiếng Anh gốc",
+    },
+    {
+        "code": LUNA_CODE,
+        "sid": LUNA_SID,
+        "url": LUNA_URL,
+        "diem_tab": "2. Chấm điểm 633",
+        "transcript_tab": "1. Hội thoại gốc",
+        "batch": ("Hội thoại 22/06 → 19/12/2026 — 10 ca có khách "
+                  "(30/06, 09/07, 13/07, 25/07, 01/08, 08/08, 11/08, 30/08, "
+                  "28/09, 13/12)"),
+        "customer": ("Điều phối @xiuche_gaigoi2025 · "
+                     "nhân viên @Muning0720 (ID 5190092320)"),
+        "customer_rating": "— có sự cố bỏ khách ngày 07/07",
+        "source_label": ("Chấm điểm quy trình - nhân viên 633 "
+                         "(@Muning0720) - 23/12/2026"),
+        "transcript_title": ("Hội thoại gốc với điều phối @xiuche_gaigoi2025 "
+                             "(22/06–19/12/2026)"),
+        "transcript_col": "Tiếng Anh gốc",
+    },
+    {
+        "code": YUMI_CODE,
+        "sid": YUMI_SID,
+        "url": YUMI_URL,
+        "diem_tab": "2. Chấm điểm 440",
+        "transcript_tab": "1. Hội thoại gốc",
+        "batch": ("Hội thoại 09/01 → 18/12/2026 — 2 ca có khách "
+                  "(13/11, 13/12) + phản hồi khách 04/12"),
+        "customer": ("Điều phối @xiuche_gaigoi2025 / @manila_xiuche2026 · "
+                     "nhân viên @yumiii0823 (ID 6569091672)"),
+        "customer_rating": "— khách khen dịch vụ ngày 04/12",
+        "source_label": ("Chấm điểm quy trình - nhân viên 440 "
+                         "(@yumiii0823) - 23/12/2026"),
+        "transcript_title": ("Hội thoại gốc với điều phối @xiuche_gaigoi2025 "
+                             "và @manila_xiuche2026 (09/01–18/12/2026)"),
+        "transcript_col": "Tiếng Anh gốc",
+    },
+    {
+        "code": ELY_CODE,
+        "sid": ELY_SID,
+        "url": ELY_URL,
+        "diem_tab": "2. Chấm điểm 034",
+        "transcript_tab": "1. Hội thoại gốc",
+        "batch": ("Hội thoại 08/03 → 12/08/2026 — 9 ca có khách "
+                  "(12/03, 22/03, 30/03, 29/04, 30/04, 01/05, 23/05, 20/06, 11/08)"),
+        "customer": ("Điều phối @manila_xiuche2026 · "
+                     "nhân viên @fuck_u0029 (ID 8118600245)"),
+        "customer_rating": "— chưa có phản hồi khách",
+        "source_label": ("Chấm điểm quy trình - nhân viên 034 "
+                         "(@fuck_u0029) - 23/12/2026"),
+        "transcript_title": ("Hội thoại gốc với điều phối @manila_xiuche2026 "
+                             "(08/03–12/08/2026)"),
+        "transcript_col": "Tiếng Anh gốc",
+    },
+    {
+        "code": IZELL_CODE,
+        "sid": IZELL_SID,
+        "url": IZELL_URL,
+        "diem_tab": "2. Chấm điểm 002",
+        "transcript_tab": "1. Hội thoại gốc",
+        "batch": ("Hội thoại 28/05 → 14/07/2026 — 3 ca có khách "
+                  "(18/06, 18/06, 09/07) + 1 ca hủy (30/05)"),
+        "customer": ("Điều phối @manila_xiuche2026 · "
+                     "nhân viên @izell_13 (ID 2035057679)"),
+        "customer_rating": "— chưa có phản hồi khách",
+        "source_label": ("Chấm điểm quy trình - nhân viên 002 "
+                         "(@izell_13) - 23/12/2026"),
+        "transcript_title": ("Hội thoại gốc với điều phối @manila_xiuche2026 "
+                             "(28/05–14/07/2026)"),
         "transcript_col": "Tiếng Anh gốc",
     },
 ]
