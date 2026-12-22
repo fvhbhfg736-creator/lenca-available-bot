@@ -843,7 +843,10 @@ class HealthHandler(BaseHTTPRequestHandler):
                     "/len-ca-available", "/available.csv",
                     "/xuat-available.csv")
                 or path in ("/bao-cao", "/cham-diem-quy-trinh",
-                             "/api/cham-diem-quy-trinh")
+                             "/api/cham-diem-quy-trinh",
+                             "/phan-tich-kenh", "/kenh-telegram",
+                             "/phan-tich-kenh-telegram", "/kenh-daxiaolan1314",
+                             "/api/phan-tich-kenh")
                 or path.startswith(("/bao-cao/", "/api/bao-cao/",
                                     "/anh/", "/anh-tg/", "/nhac/",
                                     "/cham-diem-quy-trinh/",
@@ -864,6 +867,7 @@ class HealthHandler(BaseHTTPRequestHandler):
             "bot": BOT_USERNAME,
             "report": "/bao-cao",
             "cham_diem": "/cham-diem-quy-trinh",
+            "phan_tich_kenh": "/phan-tich-kenh",
             "uptime_seconds": int(time.monotonic() - THOI_DIEM_BAT_DAU),
             "started_at": KHOI_TAO_LUC.isoformat(timespec="seconds"),
         }, ensure_ascii=False).encode("utf-8")
