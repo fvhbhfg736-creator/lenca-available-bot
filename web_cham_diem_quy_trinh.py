@@ -37,9 +37,18 @@ AYUMI_SID = os.getenv("AYUMI_SHEET_ID",
                        "1ZljQG1gSe7sBRkIZwxcdbONkWXUxgf9SeXwuQfqUVQI")
 LIIIM_SID = os.getenv("LIIIM_SHEET_ID",
                       "19rp2t6uhhpnSEkQwA5zSpHpj-v-HSXw660IVRGbQ9W0")
+IXEKIAL_SID = os.getenv("IXEKIAL_SHEET_ID",
+                        "1R2Wb2KJ9TuVI9ERDiYzJRuD7nZJ93hTCWSavjr6jNus")
+LEXI_SID = os.getenv("LEXI_SHEET_ID",
+                      "1mQXXCq8Eqp_MW6u8YyBGjhlwVCgl2l4YT0oNN27dr6Q")
+HARII_SID = os.getenv("HARII_SHEET_ID",
+                       "19c1JVtsFxmDynd7tOyIoETP_vLNJ1PUk5u31L6Wb97I")
 JJDALY_CODE = "029"
 AYUMI_CODE = "291"
 LIIIM_CODE = "805"
+IXEKIAL_CODE = "486"
+LEXI_CODE = "289"
+HARII_CODE = "802"
 CACHE_SECONDS = int(os.getenv("CHAM_DIEM_CACHE_SECONDS", "120"))
 TZ_NOW = datetime.now
 
@@ -47,6 +56,9 @@ SOP_URL = f"https://docs.google.com/spreadsheets/d/{SOP_SID}/edit"
 JJDALY_URL = f"https://docs.google.com/spreadsheets/d/{JJDALY_SID}/edit"
 AYUMI_URL = f"https://docs.google.com/spreadsheets/d/{AYUMI_SID}/edit"
 LIIIM_URL = f"https://docs.google.com/spreadsheets/d/{LIIIM_SID}/edit"
+IXEKIAL_URL = f"https://docs.google.com/spreadsheets/d/{IXEKIAL_SID}/edit"
+LEXI_URL = f"https://docs.google.com/spreadsheets/d/{LEXI_SID}/edit"
+HARII_URL = f"https://docs.google.com/spreadsheets/d/{HARII_SID}/edit"
 KHACH_URL = f"https://docs.google.com/spreadsheets/d/{KHACH_SID}/edit"
 
 # Mỗi phiếu chấm điểm = 1 Google Sheet 4 tab (hội thoại gốc, chấm điểm,
@@ -97,6 +109,57 @@ PHIEU = [
                          "(@Liiim018) - 23/12/2026"),
         "transcript_title": ("Hội thoại gốc với điều phối @manila_xiuche2026 "
                              "(05/11–18/12/2026)"),
+        "transcript_col": "Tiếng Anh gốc",
+    },
+    {
+        "code": IXEKIAL_CODE,
+        "sid": IXEKIAL_SID,
+        "url": IXEKIAL_URL,
+        "diem_tab": "2. Chấm điểm 486",
+        "transcript_tab": "1. Hội thoại gốc",
+        "batch": ("Hội thoại 03/04 → 21/12/2026 — 2 ca có khách "
+                  "(09/04, 18/12)"),
+        "customer": ("Điều phối @xiuche_gaigoi2025 · "
+                     "nhân viên @ixekial (ID 6360408757)"),
+        "customer_rating": "— chưa có phản hồi khách",
+        "source_label": ("Chấm điểm quy trình - nhân viên 486 "
+                         "(@ixekial) - 23/12/2026"),
+        "transcript_title": ("Hội thoại gốc với điều phối @xiuche_gaigoi2025 "
+                             "(03/04–21/12/2026)"),
+        "transcript_col": "Tiếng Anh gốc",
+    },
+    {
+        "code": LEXI_CODE,
+        "sid": LEXI_SID,
+        "url": LEXI_URL,
+        "diem_tab": "2. Chấm điểm 289",
+        "transcript_tab": "1. Hội thoại gốc",
+        "batch": ("Hội thoại 19/03 → 21/12/2026 — 2 ca có khách "
+                  "(09/12, 21/12) và 1 ca VIP bị hủy (12/12)"),
+        "customer": ("Điều phối @xiuche_gaigoi2025 · "
+                     "nhân viên @lexi006 (ID 8086934189)"),
+        "customer_rating": "— chưa có phản hồi khách",
+        "source_label": ("Chấm điểm quy trình - nhân viên 289 "
+                         "(@lexi006) - 23/12/2026"),
+        "transcript_title": ("Hội thoại gốc với điều phối @xiuche_gaigoi2025 "
+                             "(19/03–21/12/2026)"),
+        "transcript_col": "Tiếng Anh gốc",
+    },
+    {
+        "code": HARII_CODE,
+        "sid": HARII_SID,
+        "url": HARII_URL,
+        "diem_tab": "2. Chấm điểm 802",
+        "transcript_tab": "1. Hội thoại gốc",
+        "batch": ("Hội thoại 21/09 → 20/12/2026 — 5 ca có khách "
+                  "(20/10, 04/11, 09/12, 13/12, 18/12)"),
+        "customer": ("Điều phối @xiuche_gaigoi2025 · "
+                     "nhân viên @Harii0109 (ID 8671806287)"),
+        "customer_rating": "— có 1 phản ánh của khách ngày 18/12",
+        "source_label": ("Chấm điểm quy trình - nhân viên 802 "
+                         "(@Harii0109) - 23/12/2026"),
+        "transcript_title": ("Hội thoại gốc với điều phối @xiuche_gaigoi2025 "
+                             "(21/09–20/12/2026)"),
         "transcript_col": "Tiếng Anh gốc",
     },
 ]
