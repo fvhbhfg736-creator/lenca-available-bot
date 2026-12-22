@@ -475,6 +475,7 @@ def _nav(lang: str) -> str:
       {link('/trang-chu-anh', '📸 Có ảnh')}
       {link('/bao-cao', '🔎 Tra cứu mã')}
       <a class="active" href="{_esc(_url('/cham-diem-quy-trinh', lang))}">📊 Chấm điểm quy trình</a>
+      {link('/phan-tich-kenh', '📡 Phân tích kênh Telegram')}
     </div>
     <div class="langs">
       {link('/cham-diem-quy-trinh', '↻ Làm mới')}
