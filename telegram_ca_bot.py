@@ -850,7 +850,9 @@ class HealthHandler(BaseHTTPRequestHandler):
                 or path.startswith(("/bao-cao/", "/api/bao-cao/",
                                     "/anh/", "/anh-tg/", "/nhac/",
                                     "/cham-diem-quy-trinh/",
-                                    "/api/cham-diem-quy-trinh/"))):
+                                    "/api/cham-diem-quy-trinh/",
+                                    "/phan-tich-kenh/",
+                                    "/api/phan-tich-kenh/"))):
             try:
                 from web_bao_cao import xu_ly
                 if xu_ly(self, parsed):
