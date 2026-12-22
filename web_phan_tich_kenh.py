@@ -22,9 +22,29 @@ from bao_cao_nhan_vien_806 import SCOPES, _SHEET_API_LOCK, _sheets_service
 
 SID = os.getenv("KENH_TELEGRAM_SHEET_ID",
                 "12aBYD_rz_b-sXClPNClWRg-JjSuALnnAsgDGb-HZfGo")
+SID_YUANCHENG = os.getenv("KENH_YUANCHENG_SHEET_ID",
+                         "1nLC-eZpvVK0DiezBpQvPckxFlcC1LayorqXZ0mWJHWk")
 CACHE_SECONDS = int(os.getenv("KENH_TELEGRAM_CACHE_SECONDS", "300"))
-SHEET_URL = f"https://docs.google.com/spreadsheets/d/{SID}/edit"
-KENH_URL = "https://t.me/DAxiaolan1314"
+
+KENH = {
+    "daxiaolan1314": {
+        "username": "DAxiaolan1314",
+        "ten": "总部集团招聘频道—Linda-hr",
+        "sid": SID,
+    },
+    "yuancheng266": {
+        "username": "yuancheng266",
+        "ten": "远程客服出款",
+        "sid": SID_YUANCHENG,
+    },
+}
+KENH_MAC_DINH = "daxiaolan1314"
+ALIAS_TRANG = {
+    "/phan-tich-kenh": KENH_MAC_DINH,
+    "/kenh-telegram": KENH_MAC_DINH,
+    "/phan-tich-kenh-telegram": KENH_MAC_DINH,
+    "/kenh-daxiaolan1314": "daxiaolan1314",
+}
 
 TABS = [
     "Tổng quan", "Nội dung & Media", "Theo ngày", "Theo giờ", "Theo thứ",
@@ -32,7 +52,17 @@ TABS = [
     "Bài trùng lặp", "Liên kết & Liên hệ", "Bài nổi bật", "Toàn bộ bài đăng",
 ]
 
-_CACHE = {"at": 0.0, "data": None}
+_CACHE = {"at": {}, "data": {}}
+
+def _slug_trong(slug: str) -> str:
+    s = (slug or "").strip().lower()
+    for k, v in KENH.items():
+        if s == k or s == v["username"].lower():
+            return k
+    return ""
+
+def _sheet_url(slug: str) -> str:
+    return f"https://docs.google.com/spreadsheets/d/{KENH[slug]['sid']}/edit"
 
 CSS = """
 :root{
@@ -153,12 +183,12 @@ def _link_tg(url: str) -> str:
     return ""
 
 
-def _doc_sheet() -> dict:
+def _doc_sheet(sid: str) -> dict:
     svc = _sheets_service(SCOPES)
     ranges = [f"'{ten}'!A1:Z2000" for ten in TABS]
     with _SHEET_API_LOCK:
         res = svc.spreadsheets().values().batchGet(
-            spreadsheetId=SID, ranges=ranges).execute()
+            spreadsheetId=sid, ranges=ranges).execute()
     out = {}
     for ten, vr in zip(TABS, res.get("valueRanges", [])):
         out[ten] = vr.get("values", [])
@@ -276,13 +306,15 @@ def _parse_bai_dang(rows: list) -> list:
     return ds
 
 
-def doc_du_lieu(force: bool = False) -> dict:
+def doc_du_lieu(force: bool = False, slug: str = KENH_MAC_DINH) -> dict:
     now = time.time()
-    if not force and _CACHE["data"] and now - _CACHE["at"] < CACHE_SECONDS:
-        return _CACHE["data"]
-    raw = _doc_sheet()
+    da_co = _CACHE["data"].get(slug)
+    if not force and da_co and now - _CACHE["at"].get(slug, 0.0) < CACHE_SECONDS:
+        return da_co
+    raw = _doc_sheet(KENH[slug]["sid"])
     kv, thang = _parse_tong_quan(raw.get("Tổng quan", []))
     data = {
+        "slug": slug,
         "at": time.strftime("%d/%m/%Y %H:%M"),
         "tong_quan": kv,
         "theo_thang": thang,
@@ -299,25 +331,33 @@ def doc_du_lieu(force: bool = False) -> dict:
         "bai_noi_bat": _parse_bai_noi_bat(raw.get("Bài nổi bật", [])),
         "bai_dang": _parse_bai_dang(raw.get("Toàn bộ bài đăng", [])),
     }
-    _CACHE.update({"at": now, "data": data})
+    _CACHE["data"][slug] = data
+    _CACHE["at"][slug] = now
     return data
 
 
 # ----------------------------- HTML -----------------------------
-def _nav() -> str:
-    return """  <div class="top">
+def _nav(slug: str) -> str:
+    tab_kenh = []
+    for key, info in KENH.items():
+        cls = ' class="active"' if key == slug else ""
+        tab_kenh.append(
+            f'<a{cls} href="/phan-tich-kenh/{_esc(key)}">'
+            f'@{_esc(info["username"])}</a>')
+    return f'''  <div class="top">
     <div class="langs">
       <a href="/">🏠 Trang chủ</a>
       <a href="/available">🟢 Available</a>
       <a href="/trang-chu-anh">📸 Có ảnh</a>
       <a href="/bao-cao">🔎 Tra cứu mã</a>
       <a href="/cham-diem-quy-trinh">📊 Chấm điểm quy trình</a>
-      <a class="active" href="/phan-tich-kenh">📡 Phân tích kênh Telegram</a>
+      <a href="/phan-tich-kenh">📡 Phân tích kênh Telegram</a>
     </div>
     <div class="langs">
-      <a href="/phan-tich-kenh">↻ Làm mới</a>
+      <a href="/phan-tich-kenh/{_esc(slug)}">↻ Làm mới</a>
     </div>
-  </div>"""
+  </div>
+  <div class="langs" style="margin-bottom:12px">{''.join(tab_kenh)}</div>'''
 
 
 def _the_bai(b: dict) -> str:
@@ -445,6 +485,10 @@ def _trang(data: dict) -> str:
         f'<tr><td>{_esc(k)}</td><td><b>{_esc(v)}</b></td></tr>'
         for k, v in kv.items() if k not in bo_qua)
 
+    slug = data.get("slug") or KENH_MAC_DINH
+    kenh_url = kv.get("Liên kết") or f"https://t.me/{username.lstrip('@')}"
+    sheet_url = _sheet_url(slug)
+
     return f"""<!doctype html>
 <html lang="vi">
 <head>
@@ -455,7 +499,7 @@ def _trang(data: dict) -> str:
 </head>
 <body>
 <main class="page">
-{_nav()}
+{_nav(slug)}
   <header class="head">
     <h1>📡 Phân tích kênh Telegram {_esc(ten_kenh)}</h1>
     <p>{_esc(username)} · {_esc(kv.get("Số bài phân tích", "100"))} bài gần nhất ·
@@ -561,8 +605,8 @@ def _trang(data: dict) -> str:
   </details>
 
   <div class="pagebar">
-    <a class="btn" href="{_esc(KENH_URL)}" target="_blank" rel="noopener">📡 Mở kênh trên Telegram</a>
-    <a class="btn" href="{_esc(SHEET_URL)}" target="_blank" rel="noopener">📊 Mở báo cáo Google Sheet</a>
+    <a class="btn" href="{_esc(kenh_url)}" target="_blank" rel="noopener">📡 Mở kênh trên Telegram</a>
+    <a class="btn" href="{_esc(sheet_url)}" target="_blank" rel="noopener">📊 Mở báo cáo Google Sheet</a>
   </div>
 
   <p class="foot">
@@ -590,6 +634,7 @@ def _gui(handler, status: int, body: str, content_type: str) -> bool:
 
 def _json_api(data: dict) -> dict:
     return {
+        "kenh": data.get("slug"),
         "generated_at": data["at"],
         "tong_quan": data["tong_quan"],
         "theo_thang": data["theo_thang"],
@@ -603,14 +648,22 @@ def _json_api(data: dict) -> dict:
 def xu_ly(handler, parsed) -> bool:
     """Gắn vào web_bao_cao.xu_ly. Trả True nếu đã xử lý đường dẫn."""
     path = (parsed.path or "/").rstrip("/") or "/"
-    la_trang = path in ("/phan-tich-kenh", "/kenh-telegram",
-                        "/phan-tich-kenh-telegram", "/kenh-daxiaolan1314")
-    la_api = path == "/api/phan-tich-kenh"
+    la_api = path in ("/api/phan-tich-kenh",) or path.startswith("/api/phan-tich-kenh/")
+    la_trang = path in ALIAS_TRANG or path.startswith("/phan-tich-kenh/")
     if not (la_trang or la_api):
         return False
 
+    if la_api:
+        slug_txt = path[len("/api/phan-tich-kenh"):].strip("/")
+    else:
+        slug_txt = ALIAS_TRANG.get(path) or path[len("/phan-tich-kenh/"):].strip("/")
+    slug = _slug_trong(slug_txt) if slug_txt not in ALIAS_TRANG.values() else slug_txt
+    if not slug:
+        # Đường dẫn lạ: về kênh mặc định để người dùng không gặp trang trắng.
+        slug = KENH_MAC_DINH
+
     try:
-        data = doc_du_lieu()
+        data = doc_du_lieu(slug=slug)
         if la_api:
             return _gui(handler, 200, json.dumps(_json_api(data), ensure_ascii=False),
                         "application/json; charset=utf-8")
