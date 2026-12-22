@@ -33,13 +33,52 @@ JJDALY_SID = os.getenv("JJDALY_SHEET_ID",
                        "1hXbu4yqSljWlPV_NVeYkh5AUgtgSv29TBKXxgRfMtwE")
 KHACH_SID = os.getenv("KHACH_FEEDBACK_SHEET_ID",
                       "1MC5qdafoLLF29NYqo1JGlU8vQYp8UscprXHWq6x1Uwo")
+AYUMI_SID = os.getenv("AYUMI_SHEET_ID",
+                       "1ZljQG1gSe7sBRkIZwxcdbONkWXUxgf9SeXwuQfqUVQI")
 JJDALY_CODE = "029"
+AYUMI_CODE = "291"
 CACHE_SECONDS = int(os.getenv("CHAM_DIEM_CACHE_SECONDS", "120"))
 TZ_NOW = datetime.now
 
 SOP_URL = f"https://docs.google.com/spreadsheets/d/{SOP_SID}/edit"
 JJDALY_URL = f"https://docs.google.com/spreadsheets/d/{JJDALY_SID}/edit"
+AYUMI_URL = f"https://docs.google.com/spreadsheets/d/{AYUMI_SID}/edit"
 KHACH_URL = f"https://docs.google.com/spreadsheets/d/{KHACH_SID}/edit"
+
+# Mỗi phiếu chấm điểm = 1 Google Sheet 4 tab (hội thoại gốc, chấm điểm,
+# nguyên nhân và hành động, quy tắc mới cho SOP).
+PHIEU = [
+    {
+        "code": JJDALY_CODE,
+        "sid": JJDALY_SID,
+        "url": JJDALY_URL,
+        "diem_tab": "2. Chấm điểm 029",
+        "transcript_tab": "1. Phản hồi gốc",
+        "batch": "Ca 22/12/2026 — 18C, East Tower, One Serendra, BGC",
+        "customer": "@jjdaly (Telegram ID 7556629746)",
+        "customer_rating": "≈ 2/5",
+        "source_label": "Phản hồi khách @jjdaly - nhân viên 029",
+        "transcript_title": "Phản hồi gốc của khách @jjdaly ngày 22/12/2026",
+        "transcript_col": "Tiếng Trung gốc",
+    },
+    {
+        "code": AYUMI_CODE,
+        "sid": AYUMI_SID,
+        "url": AYUMI_URL,
+        "diem_tab": "2. Chấm điểm 291",
+        "transcript_tab": "1. Hội thoại gốc",
+        "batch": ("Hội thoại 10/08 → 20/12/2026 — 4 ca có khách "
+                  "(10/08, 13/08, 23/08, 16/12)"),
+        "customer": ("Điều phối @manila_xiuche2026 · "
+                     "nhân viên @Ayumi1444 (ID 6305987008)"),
+        "customer_rating": "— chưa có phản hồi khách",
+        "source_label": ("Chấm điểm quy trình - nhân viên 291 "
+                         "(@Ayumi1444) - 23/12/2026"),
+        "transcript_title": ("Hội thoại gốc với điều phối @manila_xiuche2026 "
+                             "(10/08–20/12/2026)"),
+        "transcript_col": "Tiếng Anh gốc",
+    },
+]
 
 _CACHE = {"at": 0.0, "data": None}
 
@@ -284,9 +323,12 @@ def _doc_khach() -> dict:
     return by_code
 
 
-def _doc_jjdaly() -> tuple[dict, dict]:
-    """Đọc báo cáo chấm điểm 029 + phản hồi gốc @jjdaly."""
-    diem_rows = _tab(JJDALY_SID, "2. Chấm điểm 029")
+def _doc_phieu(meta: dict) -> dict | None:
+    """Đọc 1 phiếu chấm điểm 4 tab (029, 291...)."""
+    code = meta["code"]
+    sid = meta["sid"]
+    url = meta["url"]
+    diem_rows = _tab(sid, meta.get("diem_tab") or f"2. Chấm điểm {code}")
     criteria = []
     total_score = total_max = 0
     summary = ""
@@ -311,6 +353,8 @@ def _doc_jjdaly() -> tuple[dict, dict]:
                 "name": name, "max": pmax, "score": pscore,
                 "evidence": evidence, "note": note,
             })
+    if not criteria:
+        return None
     if not total_max:
         total_max = sum(c["max"] for c in criteria) or 100
     if not total_score:
@@ -320,22 +364,25 @@ def _doc_jjdaly() -> tuple[dict, dict]:
     if grade_override and ("D" in grade_override or "không đạt" in grade_override.lower()):
         grade, grade_label, tone = "D", "Chưa đạt", "bad"
     score = {
-        "code": JJDALY_CODE,
+        "code": code,
         "total": total_score,
         "max": total_max,
         "grade": grade,
         "grade_label": grade_label,
         "tone": tone,
         "criteria": criteria,
-        "batch": "Ca 22/12/2026 — 18C, East Tower, One Serendra, BGC",
-        "customer": "@jjdaly (Telegram ID 7556629746)",
-        "customer_rating": "≈ 2/5",
-        "summary": grade_override or "Khách khiếu nại do bỏ bước massage làm nóng.",
-        "url": JJDALY_URL,
+        "batch": meta.get("batch", ""),
+        "customer": meta.get("customer", ""),
+        "customer_rating": meta.get("customer_rating", "—"),
+        "summary": grade_override or meta.get("summary", ""),
+        "url": url,
+        "source_label": meta.get("source_label", ""),
+        "transcript_title": meta.get("transcript_title", ""),
+        "transcript_col": meta.get("transcript_col", "Tiếng Trung gốc"),
     }
 
     # Hành động sửa
-    hd_rows = _tab(JJDALY_SID, "3. Nguyên nhân và hành động")
+    hd_rows = _tab(sid, "3. Nguyên nhân và hành động")
     actions = []
     for r in hd_rows[1:]:
         if not r or not "".join(str(x) for x in r).strip():
@@ -351,7 +398,7 @@ def _doc_jjdaly() -> tuple[dict, dict]:
     score["actions"] = actions
 
     # Quy tắc mới
-    qt_rows = _tab(JJDALY_SID, "4. Quy tắc mới cho SOP")
+    qt_rows = _tab(sid, "4. Quy tắc mới cho SOP")
     rules = []
     for r in qt_rows[1:]:
         if not r or not "".join(str(x) for x in r).strip():
@@ -363,8 +410,8 @@ def _doc_jjdaly() -> tuple[dict, dict]:
         })
     score["rules"] = rules
 
-    # Phản hồi gốc
-    ph_rows = _tab(JJDALY_SID, "1. Phản hồi gốc")
+    # Hội thoại / phản hồi gốc
+    ph_rows = _tab(sid, meta.get("transcript_tab", "1. Phản hồi gốc"))
     transcript = []
     for r in ph_rows[1:]:
         if not r or not "".join(str(x) for x in r).strip():
@@ -377,7 +424,17 @@ def _doc_jjdaly() -> tuple[dict, dict]:
             "note": str(r[4] if len(r) > 4 else "").strip(),
         })
     score["transcript"] = transcript
-    return {JJDALY_CODE: score}, score
+    return score
+
+
+def _doc_jjdaly() -> tuple[dict, dict]:
+    """Đọc toàn bộ các phiếu chấm điểm."""
+    scores: dict[str, dict] = {}
+    for meta in PHIEU:
+        sc = _doc_phieu(meta)
+        if sc:
+            scores[meta["code"]] = sc
+    return scores, scores.get(JJDALY_CODE, {})
 
 
 def doc_du_lieu(force: bool = False) -> dict:
@@ -756,6 +813,8 @@ def _trang_chi_tiet(data: dict, code: str, lang: str) -> str:
         photo = ('<div class="big-photo"><span class="cd-ph" style="display:flex" '
                  'aria-hidden="true">👤</span></div>')
 
+    source_url = (sc or {}).get("url") or JJDALY_URL
+    source_label = (sc or {}).get("source_label") or "Phiếu chấm điểm quy trình"
     score_html = ""
     if sc:
         tone = sc["tone"]
@@ -775,7 +834,7 @@ def _trang_chi_tiet(data: dict, code: str, lang: str) -> str:
     {_hanh_dong_html(sc.get('actions', []))}
     {_quy_tac_html(sc.get('rules', []))}
     <p class="muted" style="margin-top:10px">Nguồn điểm:
-      <a href="{_esc(JJDALY_URL)}" target="_blank" rel="noopener">Phản hồi khách @jjdaly - nhân viên 029</a>
+      <a href="{_esc(source_url)}" target="_blank" rel="noopener">{_esc(source_label)}</a>
     </p>
   </section>"""
     else:
@@ -788,8 +847,10 @@ def _trang_chi_tiet(data: dict, code: str, lang: str) -> str:
   </section>"""
 
     transcript_html = ""
-    if code == JJDALY_CODE and sc and sc.get("transcript"):
+    if sc and sc.get("transcript"):
         tr = sc["transcript"]
+        cot_goc = sc.get("transcript_col") or "Nội dung gốc"
+        tieu_de = sc.get("transcript_title") or "Hội thoại gốc"
         rows_html = []
         for t in tr:
             rows_html.append(
@@ -802,13 +863,13 @@ def _trang_chi_tiet(data: dict, code: str, lang: str) -> str:
                 '</tr>')
         transcript_html = f"""
   <details class="card sec">
-    <summary>📨 Phản hồi gốc của khách @jjdaly ngày 22/12/2026</summary>
+    <summary>📨 {_esc(tieu_de)}</summary>
     <div class="cd-table-wrap"><table class="cd-table">
-      <thead><tr><th>Giờ</th><th>Người nói</th><th>Tiếng Trung gốc</th><th>Tiếng Việt</th><th>Điểm cần lưu</th></tr></thead>
+      <thead><tr><th>Giờ</th><th>Người nói</th><th>{_esc(cot_goc)}</th><th>Tiếng Việt</th><th>Điểm cần lưu</th></tr></thead>
       <tbody>{''.join(rows_html)}</tbody>
     </table></div>
     <p class="muted" style="margin-top:8px">
-      Nguồn: <a href="{_esc(JJDALY_URL)}" target="_blank" rel="noopener">Google Sheet báo cáo phản hồi</a>
+      Nguồn: <a href="{_esc(source_url)}" target="_blank" rel="noopener">Google Sheet báo cáo gốc</a>
     </p>
   </details>"""
 
