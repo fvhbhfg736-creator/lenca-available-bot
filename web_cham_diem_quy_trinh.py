@@ -35,14 +35,18 @@ KHACH_SID = os.getenv("KHACH_FEEDBACK_SHEET_ID",
                       "1MC5qdafoLLF29NYqo1JGlU8vQYp8UscprXHWq6x1Uwo")
 AYUMI_SID = os.getenv("AYUMI_SHEET_ID",
                        "1ZljQG1gSe7sBRkIZwxcdbONkWXUxgf9SeXwuQfqUVQI")
+LIIIM_SID = os.getenv("LIIIM_SHEET_ID",
+                      "19rp2t6uhhpnSEkQwA5zSpHpj-v-HSXw660IVRGbQ9W0")
 JJDALY_CODE = "029"
 AYUMI_CODE = "291"
+LIIIM_CODE = "805"
 CACHE_SECONDS = int(os.getenv("CHAM_DIEM_CACHE_SECONDS", "120"))
 TZ_NOW = datetime.now
 
 SOP_URL = f"https://docs.google.com/spreadsheets/d/{SOP_SID}/edit"
 JJDALY_URL = f"https://docs.google.com/spreadsheets/d/{JJDALY_SID}/edit"
 AYUMI_URL = f"https://docs.google.com/spreadsheets/d/{AYUMI_SID}/edit"
+LIIIM_URL = f"https://docs.google.com/spreadsheets/d/{LIIIM_SID}/edit"
 KHACH_URL = f"https://docs.google.com/spreadsheets/d/{KHACH_SID}/edit"
 
 # Mỗi phiếu chấm điểm = 1 Google Sheet 4 tab (hội thoại gốc, chấm điểm,
@@ -76,6 +80,23 @@ PHIEU = [
                          "(@Ayumi1444) - 23/12/2026"),
         "transcript_title": ("Hội thoại gốc với điều phối @manila_xiuche2026 "
                              "(10/08–20/12/2026)"),
+        "transcript_col": "Tiếng Anh gốc",
+    },
+    {
+        "code": LIIIM_CODE,
+        "sid": LIIIM_SID,
+        "url": LIIIM_URL,
+        "diem_tab": "2. Chấm điểm 805",
+        "transcript_tab": "1. Hội thoại gốc",
+        "batch": ("Hội thoại 05/11 → 18/12/2026 — 4 ca có khách "
+                  "(04/12, 12/12, 14/12, 18/12)"),
+        "customer": ("Điều phối @manila_xiuche2026 · "
+                     "nhân viên @Liiim018 (ID 8602912621)"),
+        "customer_rating": "— có 1 khiếu nại khách ngày 04/12",
+        "source_label": ("Chấm điểm quy trình - nhân viên 805 "
+                         "(@Liiim018) - 23/12/2026"),
+        "transcript_title": ("Hội thoại gốc với điều phối @manila_xiuche2026 "
+                             "(05/11–18/12/2026)"),
         "transcript_col": "Tiếng Anh gốc",
     },
 ]
