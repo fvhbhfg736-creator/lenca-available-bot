@@ -846,13 +846,18 @@ class HealthHandler(BaseHTTPRequestHandler):
                              "/api/cham-diem-quy-trinh",
                              "/phan-tich-kenh", "/kenh-telegram",
                              "/phan-tich-kenh-telegram", "/kenh-daxiaolan1314",
-                             "/api/phan-tich-kenh")
+                             "/api/phan-tich-kenh",
+                             "/meta-thanh-toan", "/meta",
+                             "/thanh-toan-meta", "/hoa-don-meta",
+                             "/api/meta-thanh-toan")
                 or path.startswith(("/bao-cao/", "/api/bao-cao/",
                                     "/anh/", "/anh-tg/", "/nhac/",
                                     "/cham-diem-quy-trinh/",
                                     "/api/cham-diem-quy-trinh/",
                                     "/phan-tich-kenh/",
-                                    "/api/phan-tich-kenh/"))):
+                                    "/api/phan-tich-kenh/",
+                                    "/meta-thanh-toan/",
+                                    "/api/meta-thanh-toan/"))):
             try:
                 from web_bao_cao import xu_ly
                 if xu_ly(self, parsed):
@@ -870,6 +875,7 @@ class HealthHandler(BaseHTTPRequestHandler):
             "report": "/bao-cao",
             "cham_diem": "/cham-diem-quy-trinh",
             "phan_tich_kenh": "/phan-tich-kenh",
+            "meta_thanh_toan": "/meta-thanh-toan",
             "uptime_seconds": int(time.monotonic() - THOI_DIEM_BAT_DAU),
             "started_at": KHOI_TAO_LUC.isoformat(timespec="seconds"),
         }, ensure_ascii=False).encode("utf-8")
