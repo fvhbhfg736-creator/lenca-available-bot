@@ -72,6 +72,7 @@ WEB_T = {
         "nav_meta_video": "📹 Meta video",
         "nav_meta_bai_viet": "📝 Meta bài viết",
         "nav_meta_trang": "📈 Meta trang",
+        "nav_meta_quang_cao": "📣 Meta quảng cáo",
         "refresh": "↻ Làm mới",
         "foot": "🔒 Liên kết riêng tư — vui lòng không chia sẻ công khai.",
         "cskh": "💬 Liên hệ CSKH",
@@ -193,6 +194,7 @@ WEB_T = {
         "nav_meta_video": "📹 Meta videos",
         "nav_meta_bai_viet": "📝 Meta posts",
         "nav_meta_trang": "📈 Meta page",
+        "nav_meta_quang_cao": "📣 Meta ads",
         "refresh": "↻ Refresh",
         "foot": "🔒 Private link — please do not share publicly.",
         "cskh": "💬 Contact support",
@@ -314,6 +316,7 @@ WEB_T = {
         "nav_meta_video": "📹 Meta 视频",
         "nav_meta_bai_viet": "📝 Meta 帖子",
         "nav_meta_trang": "📈 Meta 主页",
+        "nav_meta_quang_cao": "📣 Meta 广告",
         "refresh": "↻ 刷新",
         "foot": "🔒 私人链接 — 请勿公开分享。",
         "cskh": "💬 联系客服",
@@ -435,6 +438,7 @@ WEB_T = {
         "nav_meta_video": "📹 Meta 동영상",
         "nav_meta_bai_viet": "📝 Meta 게시물",
         "nav_meta_trang": "📈 Meta 페이지",
+        "nav_meta_quang_cao": "📣 Meta 광고",
         "refresh": "↻ 새로고침",
         "foot": "🔒 비공개 링크 — 공개적으로 공유하지 마세요.",
         "cskh": "💬 고객센터",
@@ -585,6 +589,7 @@ def _thanh_tren(active: str, lang: str, url_fn, refresh_url: str) -> str:
         ("meta_video", "/meta-video", "nav_meta_video"),
         ("meta_bai_viet", "/meta-bai-viet", "nav_meta_bai_viet"),
         ("meta_trang", "/meta-trang", "nav_meta_trang"),
+        ("meta_quang_cao", "/meta-quang-cao", "nav_meta_quang_cao"),
         ("saved", "/bao-cao/da-luu", "nav_saved"),
     ]
     links = []
@@ -3032,6 +3037,13 @@ def xu_ly(handler, parsed) -> bool:
     try:
         import web_meta_noi_dung
         if web_meta_noi_dung.xu_ly(handler, parsed):
+            return True
+    except Exception:  # noqa: BLE001
+        traceback.print_exc()
+
+    try:
+        import web_meta_quang_cao
+        if web_meta_quang_cao.xu_ly(handler, parsed):
             return True
     except Exception:  # noqa: BLE001
         traceback.print_exc()
