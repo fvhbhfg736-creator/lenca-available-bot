@@ -1,8 +1,8 @@
 {
- "tao_luc": "24/12/2026 03:56:15",
+ "tao_luc": "24/12/2026 04:43:37",
  "so_gio": 24,
- "tu_luc": "23/12/2026 03:56",
- "den_luc": "24/12/2026 03:56",
+ "tu_luc": "23/12/2026 04:43",
+ "den_luc": "24/12/2026 04:43",
  "nguon": {
   "json": "tmp_tin_nhan_24h_full.json",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1TOpYPI9bUYPpNJbmY_KVXhE4D1Ci4Di_uOv_uw9B_h4/edit?usp=drivesdk",
@@ -10,17 +10,17 @@
  },
  "tong_quan": {
   "so_tai_khoan": 2,
-  "so_tin_rieng": 222,
-  "so_tin_nhom": 872,
+  "so_tin_rieng": 223,
+  "so_tin_nhom": 883,
   "so_bai_kenh": 817,
-  "so_nguoi_nhan": 17,
+  "so_nguoi_nhan": 18,
   "theo_tai_khoan": [
    {
     "username": "xiuche_gaigoi2025",
-    "tin_rieng": 200,
-    "tin_nhom": 872,
+    "tin_rieng": 201,
+    "tin_nhom": 883,
     "bai_kenh": 771,
-    "so_nguoi_nhan": 14,
+    "so_nguoi_nhan": 15,
     "loi": 0
    },
    {
@@ -98,11 +98,11 @@
    "nguoi_gui": "196-rosie",
    "username": "dnd_88888",
    "tai_khoan": "@xiuche_gaigoi2025",
-   "so_tin": 29,
-   "tu": "23/12/2026 04:19:40",
+   "so_tin": 28,
+   "tu": "23/12/2026 05:57:16",
    "den": "23/12/2026 21:25:33",
    "noi_dung_chinh": "Báo thức dậy, available, di chuyển, hoàn thành, hỏi thanh toán và phản ánh khách.",
-   "link": "https://t.me/dnd_88888/485559"
+   "link": "https://t.me/dnd_88888/485562"
   },
   {
    "khoa": "Liiim018",
@@ -271,6 +271,20 @@
    "den": "24/12/2026 01:48:55",
    "noi_dung_chinh": "Trao đổi nhiều về điện thoại, giá và visa; chưa thấy yêu cầu dịch vụ rõ ràng.",
    "link": "https://t.me/marklorre/485560"
+  },
+  {
+   "khoa": "jeanvvvv",
+   "muc_do": "🔵",
+   "nhom_muc_do": "Thông tin",
+   "mo_ta": "Chưa phân loại",
+   "nguoi_gui": "322-shore pasay",
+   "username": "jeanvvvv",
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "so_tin": 2,
+   "tu": "24/12/2026 04:31:59",
+   "den": "24/12/2026 04:32:02",
+   "noi_dung_chinh": "",
+   "link": "https://t.me/jeanvvvv/485969"
   }
  ],
  "tin_dang_chu_y": [
@@ -357,11 +371,6 @@
  ],
  "theo_gio": [
   {
-   "gio": "03:00",
-   "nhan": "23/12 03:00",
-   "so_tin": 1
-  },
-  {
    "gio": "04:00",
    "nhan": "23/12 04:00",
    "so_tin": 0
@@ -389,12 +398,12 @@
   {
    "gio": "09:00",
    "nhan": "23/12 09:00",
-   "so_tin": 32
+   "so_tin": 18
   },
   {
    "gio": "10:00",
    "nhan": "23/12 10:00",
-   "so_tin": 9
+   "so_tin": 23
   },
   {
    "gio": "11:00",
@@ -409,12 +418,12 @@
   {
    "gio": "13:00",
    "nhan": "23/12 13:00",
-   "so_tin": 32
+   "so_tin": 7
   },
   {
    "gio": "14:00",
    "nhan": "23/12 14:00",
-   "so_tin": 50
+   "so_tin": 75
   },
   {
    "gio": "15:00",
@@ -429,17 +438,17 @@
   {
    "gio": "17:00",
    "nhan": "23/12 17:00",
-   "so_tin": 3
+   "so_tin": 1
   },
   {
    "gio": "18:00",
    "nhan": "23/12 18:00",
-   "so_tin": 34
+   "so_tin": 28
   },
   {
    "gio": "19:00",
    "nhan": "23/12 19:00",
-   "so_tin": 12
+   "so_tin": 20
   },
   {
    "gio": "20:00",
@@ -449,12 +458,12 @@
   {
    "gio": "21:00",
    "nhan": "23/12 21:00",
-   "so_tin": 1
+   "so_tin": 0
   },
   {
    "gio": "22:00",
    "nhan": "23/12 22:00",
-   "so_tin": 0
+   "so_tin": 1
   },
   {
    "gio": "23:00",
@@ -464,31 +473,25 @@
   {
    "gio": "00:00",
    "nhan": "24/12 00:00",
-   "so_tin": 2
+   "so_tin": 1
   },
   {
    "gio": "01:00",
    "nhan": "24/12 01:00",
-   "so_tin": 3
+   "so_tin": 4
   },
   {
    "gio": "02:00",
    "nhan": "24/12 02:00",
    "so_tin": 0
+  },
+  {
+   "gio": "03:00",
+   "nhan": "24/12 03:00",
+   "so_tin": 2
   }
  ],
  "tin_nhan": [
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "23/12/2026 04:19:40",
-   "nguoi_gui": "196-rosie",
-   "username": "dnd_88888",
-   "noi_dung": "i just woke up boss",
-   "media": "",
-   "link": "https://t.me/dnd_88888/485559",
-   "bot": false,
-   "_khoa": "dnd_88888"
-  },
   {
    "tai_khoan": "@xiuche_gaigoi2025",
    "thoi_gian": "23/12/2026 05:57:02",
@@ -2919,6 +2922,28 @@
    "link": "https://t.me/mayyyyyyex/485966",
    "bot": false,
    "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "24/12/2026 04:31:59",
+   "nguoi_gui": "322-shore pasay",
+   "username": "jeanvvvv",
+   "noi_dung": "Boss",
+   "media": "",
+   "link": "https://t.me/jeanvvvv/485969",
+   "bot": false,
+   "_khoa": "jeanvvvv"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "24/12/2026 04:32:02",
+   "nguoi_gui": "322-shore pasay",
+   "username": "jeanvvvv",
+   "noi_dung": "merry christmas!",
+   "media": "",
+   "link": "https://t.me/jeanvvvv/485970",
+   "bot": false,
+   "_khoa": "jeanvvvv"
   }
  ]
 }
