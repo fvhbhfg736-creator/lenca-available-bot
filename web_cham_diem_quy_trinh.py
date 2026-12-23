@@ -120,15 +120,15 @@ PHIEU = [
         "url": LIIIM_URL,
         "diem_tab": "2. Chấm điểm 805",
         "transcript_tab": "1. Hội thoại gốc",
-        "batch": ("Hội thoại 05/11 → 18/12/2026 — 4 ca có khách "
-                  "(04/12, 12/12, 14/12, 18/12)"),
+        "batch": ("Hội thoại 05/11 → 23/12/2026 — 5 ca có khách "
+                  "(04/12, 12/12, 14/12, 18/12, 23/12)"),
         "customer": ("Điều phối @manila_xiuche2026 · "
                      "nhân viên @Liiim018 (ID 8602912621)"),
         "customer_rating": "— có 1 khiếu nại khách ngày 04/12",
         "source_label": ("Chấm điểm quy trình - nhân viên 805 "
                          "(@Liiim018) - 23/12/2026"),
         "transcript_title": ("Hội thoại gốc với điều phối @manila_xiuche2026 "
-                             "(05/11–18/12/2026)"),
+                             "(05/11–23/12/2026)"),
         "transcript_col": "Tiếng Anh gốc",
     },
     {
