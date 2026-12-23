@@ -1,0 +1,2168 @@
+{
+ "nguon": {
+  "ten": "Bao_Cao_100_Nhom_Cong_Cu",
+  "tieu_de": "Báo cáo 100 nhóm công cụ và ví dụ thực tế",
+  "sheet_url": "https://docs.google.com/spreadsheets/d/168rTehJu0DbTRR28e7S847cCWZs1KbJuqXgIIc0HO7g/edit",
+  "mo_tab": "D_Agent_Ghi_Nho_Tai_Chinh"
+ },
+ "cap_nhat": "24/12/2026 05:16:12",
+ "xuat_luc": "24/12/2026 05:27:05",
+ "tong_so_nhom": 100,
+ "theo_muc_do": [
+  {
+   "muc_do": "🟢 Đã dùng",
+   "so_nhom": 90
+  },
+  {
+   "muc_do": "🟡 Cần kiểm tra",
+   "so_nhom": 5
+  },
+  {
+   "muc_do": "🟣 Gợi ý",
+   "so_nhom": 4
+  },
+  {
+   "muc_do": "🔴 Cảnh báo",
+   "so_nhom": 1
+  }
+ ],
+ "nhom": [
+  {
+   "stt": "1",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Đọc tệp",
+   "viec": "Đọc nội dung một tệp văn bản, đọc theo dòng nếu tệp dài",
+   "vi_du": "`read_file`; đọc `TU_KHOA_TRA_CUU.md` trước khi làm",
+   "ghi_chu": "Trả về cả nội dung và số dòng",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "2",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Ghi tệp mới",
+   "viec": "Tạo tệp mới hoặc ghi đè toàn bộ nội dung",
+   "vi_du": "`write_file`; tạo `bao_cao_100_nhom_cong_cu.py`",
+   "ghi_chu": "Dùng khi tạo script mới",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "3",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Sửa tệp theo đoạn",
+   "viec": "Thay đúng một đoạn nhỏ, giữ nguyên phần khác",
+   "vi_du": "`edit_file`; thêm màu trạng thái vào `sheet_reports.py`",
+   "ghi_chu": "Chính xác hơn ghi đè cả tệp",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "4",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Tìm tệp theo tên",
+   "viec": "Tìm nhanh đường dẫn theo mẫu tên tệp",
+   "vi_du": "`find_path` với `**/*.py`; tìm `TU_KHOA_TRA_CUU.md`",
+   "ghi_chu": "Không quét nội dung bên trong",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "5",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Tìm nội dung trong tệp",
+   "viec": "Tìm hàm, biến, chuỗi tiếng Việt trong mã nguồn",
+   "vi_du": "`grep` tìm `STATUS_COLORS` trong `sheet_reports.py`",
+   "ghi_chu": "Nhanh hơn đọc cả tệp lớn",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "6",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Liệt kê thư mục",
+   "viec": "Xem các tệp và thư mục con của một thư mục",
+   "vi_du": "`list_directory`; `ls` ở thư mục gốc dự án",
+   "ghi_chu": "Dùng để khảo sát dự án",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "7",
+   "muc_do": "🟡 Cần kiểm tra",
+   "nhom": "Sao chép tệp và thư mục",
+   "viec": "Nhân bản tệp hoặc cả thư mục mà không sửa bản gốc",
+   "vi_du": "`copy_path`; sao lưu `checklist_backup.json` trước khi sửa",
+   "ghi_chu": "Có sẵn trong bộ dụng cụ",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "8",
+   "muc_do": "🟡 Cần kiểm tra",
+   "nhom": "Di chuyển và đổi tên",
+   "viec": "Đổi tên tệp hoặc chuyển sang thư mục khác",
+   "vi_du": "`move_path`; đổi tên báo cáo trước khi xuất bản",
+   "ghi_chu": "Không làm mất nội dung",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "9",
+   "muc_do": "🔴 Cảnh báo",
+   "nhom": "Xóa tệp và thư mục",
+   "viec": "Xóa tệp hoặc cả thư mục, không khôi phục được",
+   "vi_du": "`delete_path`; chỉ xóa tệp tạm `_probe_*.json`",
+   "ghi_chu": "Hỏi trước khi xóa dữ liệu thật",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "10",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Tạo thư mục",
+   "viec": "Tạo thư mục mới kèm thư mục cha còn thiếu",
+   "vi_du": "`create_directory`; tạo `deploy_bao_cao_100_nhom_cong_cu`",
+   "ghi_chu": "Có sẵn khi cần triển khai web",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "11",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Chạy lệnh terminal",
+   "viec": "Chạy lệnh shell, script Python, xem kết quả tức thì",
+   "vi_du": "`terminal`; `python checklist_manager.py list`",
+   "ghi_chu": "Đặt `timeout_ms` khi lệnh lâu",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "12",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Chạy Python",
+   "viec": "Chạy script báo cáo, kiểm tra, di trú dữ liệu",
+   "vi_du": "`python bao_cao_100_google_api.py`; `python overview_reports.py`",
+   "ghi_chu": "Không ghi tệp `.xlsx` xuống máy",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "13",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Git",
+   "viec": "Xem thay đổi, lịch sử, trạng thái tệp",
+   "vi_du": "`git --no-pager log`; `git status`",
+   "ghi_chu": "Không tự commit nếu chưa được yêu cầu",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "14",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "GitHub và đồng bộ mã nguồn",
+   "viec": "Đẩy mã nguồn, đồng bộ báo cáo lên GitHub",
+   "vi_du": "`auto_github.py`, `bao_cao_dong_bo_github.py`",
+   "ghi_chu": "Kiểm tra token trước khi đẩy",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "15",
+   "muc_do": "🟡 Cần kiểm tra",
+   "nhom": "Kiểm tra lỗi mã nguồn",
+   "viec": "Phát hiện lỗi cú pháp, cảnh báo ngay trong IDE",
+   "vi_du": "`diagnostics`; kiểm tra `bao_cao_100_nhom_cong_cu.py` sau khi viết",
+   "ghi_chu": "Cần bật máy chủ ngôn ngữ",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "16",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Quản lý gói Python",
+   "viec": "Cài đặt và theo dõi thư viện cần dùng",
+   "vi_du": "`pip install -r requirements.txt`; `requirements-bot.txt`",
+   "ghi_chu": "Cập nhật khi thêm thư viện",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "17",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Kiểm tra hợp lệ chỉ mục",
+   "viec": "Xác nhận cây chức năng thập phân đúng quy tắc",
+   "vi_du": "`python chuc_nang_index.py --kiem-tra`",
+   "ghi_chu": "Chạy sau khi thêm nhiệm vụ",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "18",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Hẹn giờ trên Windows",
+   "viec": "Chạy báo cáo tự động theo lịch mỗi ngày, mỗi tuần",
+   "vi_du": "`setup_daily_task.ps1`, `setup_weekly_task.ps1`, `run_*.bat`",
+   "ghi_chu": "Tắt máy thì không chạy",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "19",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Nén và giải nén ZIP",
+   "viec": "Đóng gói mã nguồn, sao lưu tệp bí mật",
+   "vi_du": "`backup_secrets.py`, `Backup_Secrets_20261211_1719.zip`",
+   "ghi_chu": "Có mã hóa cho tệp bí mật",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "20",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Biến môi trường và tệp cấu hình",
+   "viec": "Giữ token, API key, đường dẫn khỏi mã nguồn",
+   "vi_du": "`telegram_bot.env`, `telegram_ca_bot.env`, `secrets_manager.py`",
+   "ghi_chu": "Không commit tệp `.env`",
+   "tab": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "stt": "21",
+   "muc_do": "🟡 Cần kiểm tra",
+   "nhom": "Đọc trang web bằng fetch",
+   "viec": "Lấy nội dung trang web, tài liệu dạng văn bản",
+   "vi_du": "`fetch` trang tài liệu Google API; tra cứu công thức",
+   "ghi_chu": "Cần được cấp quyền tên miền",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "22",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Google Sheets API",
+   "viec": "Đọc, ghi, định dạng bảng tính, tab, màu",
+   "vi_du": "`sheet_reports.py`, `checklist_manager.py`, `sheet_tabs.py`",
+   "ghi_chu": "Nền tảng của mọi báo cáo",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "23",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Google Drive API",
+   "viec": "Tạo thư mục báo cáo, chia sẻ quyền, tìm tệp",
+   "vi_du": "`drive_manager.py`, `drive_reports.py`, `google_drive_explorer.py`",
+   "ghi_chu": "Thư mục `Bao_Cao_Quan_Ly`",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "24",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Gmail API",
+   "viec": "Thống kê mail, phân loại, kiểm tra tài khoản Gmail",
+   "vi_du": "`gmail_stats.py`, `gmail_classify_50.py`, `check_deepseek_gmail.py`",
+   "ghi_chu": "Cần token OAuth Gmail",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "25",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "YouTube API",
+   "viec": "Kiểm tra đăng nhập kênh YouTube, thống kê nội dung",
+   "vi_du": "`check_youtube_login.py`",
+   "ghi_chu": "Token trong `google_tokens_youtube`",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "26",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Google Form",
+   "viec": "Kiểm tra biểu mẫu nào chưa được nhân viên điền",
+   "vi_du": "`kiem_tra_form_chua_dien.py`",
+   "ghi_chu": "Đối chiếu với báo cáo lên ca",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "27",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Service Account Google",
+   "viec": "Chạy server bằng tài khoản dịch vụ, không phụ thuộc OAuth",
+   "vi_du": "`service_account.json`, `fb_sheet_sa.json`",
+   "ghi_chu": "Phải chia sẻ tệp cho email service account",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "28",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Render API",
+   "viec": "Tạo, theo dõi, cảnh báo dịch vụ web trên Render",
+   "vi_du": "`render_monitor.py`, `create_render_service.py`, `canh_bao_service_render.py`",
+   "ghi_chu": "Key lưu trong `render_api_key.txt`",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "29",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "UptimeRobot API",
+   "viec": "Canh dịch vụ và giờ hoạt động, báo lỗi khi sập",
+   "vi_du": "`uptime_report.py`, `uptimerobot_monitor.py`",
+   "ghi_chu": "Đặt chu kỳ 5 phút",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "30",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Website tra cứu",
+   "viec": "Mở trang tra cứu phân loại 24/24 trên điện thoại",
+   "vi_du": "`website_tra_cuu.json`, `trien_khai_website_tra_cuu.py`",
+   "ghi_chu": "https://tra-cuu-phan-loai.onrender.com",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "31",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Telegram Bot API",
+   "viec": "Gửi báo cáo, cảnh báo vào nhóm, người nhận",
+   "vi_du": "`telegram_bot_send.py`, `telegram_ca_bot.py`",
+   "ghi_chu": "Token trong `telegram_bot.env`",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "32",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Telegram session (Telethon)",
+   "viec": "Đọc tin nhắn, nhập tài khoản người dùng, tra lịch sử",
+   "vi_du": "`telegram_session.py`, `trich_xuat_tin_nhan_telegram.py`",
+   "ghi_chu": "Tệp `.session` không đưa lên GitHub",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "33",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Bot ca làm việc 24/7",
+   "viec": "Trả lời nhân viên ca trực, cập nhật trạng thái",
+   "vi_du": "`telegram_ca_bot.py`, `run_bot_ca.bat`",
+   "ghi_chu": "Chạy nền cùng máy chủ",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "34",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Telegram Cockpit",
+   "viec": "Xem tổng quan bot, tài khoản trên web",
+   "vi_du": "`telegram_cockpit.py`, `telegram_cockpit_web.py`",
+   "ghi_chu": "Có trang web riêng trên Render",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "35",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Facebook Graph API",
+   "viec": "Kiểm tra tài khoản, kênh Facebook còn sống hay chết",
+   "vi_du": "`check_fb_alive.py`, `tai_khoan_mang_xa_hoi.py`",
+   "ghi_chu": "Nhiều tài khoản trong `tai_khoan_mang_xa_hoi.json`",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "36",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Facebook Page và Reels",
+   "viec": "Tải video Reels, lấy bài viết và ảnh của Page",
+   "vi_du": "`download_fb_reels.py`, `tai_fb_page_media.py`",
+   "ghi_chu": "Dùng Chrome profile để đăng nhập",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "37",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Meta Ads",
+   "viec": "Lấy quảng cáo, chỉ số chi phí quảng cáo",
+   "vi_du": "`bao_cao_quang_cao_meta_ads.py`, `bao_cao_quang_cao_feeding_hope.py`",
+   "ghi_chu": "Cần quyền Business Suite",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "38",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Messenger",
+   "viec": "Tải ảnh, đọc tin nhắn khách trên Messenger",
+   "vi_du": "`tai_anh_messenger_console.js`, `QUY_TRINH_DOC_TIN_NHAN_KHACH_CSKH.md`",
+   "ghi_chu": "Đọc tin nhắn khách cần kiểm tra quyền",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "39",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Trình duyệt tự động",
+   "viec": "Mở Chrome profile thật, Playwright thao tác web",
+   "vi_du": "`mo_chrome_profile_server.py`, `_probe_fb_*.py`",
+   "ghi_chu": "Chạy quá nhanh dễ bị Facebook chặn",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "40",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Bot đa tài khoản",
+   "viec": "Chạy nhiều bot Telegram cùng lúc, gửi đúng nhóm",
+   "vi_du": "`telegram_multi_bot.py`, `run_multi_bot.bat`",
+   "ghi_chu": "Phân biệt theo tài khoản",
+   "tab": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "stt": "41",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Tạo ảnh và poster",
+   "viec": "Sinh ảnh chữ, poster, ảnh minh họa từ mẫu",
+   "vi_du": "`tao_poster_chu_to.py`, `tao_anh_theo_ma.py`, `tao_anh_kinh_thanh.py`",
+   "ghi_chu": "Có thư mục `fonts/` riêng",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "42",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Tạo video và GIF",
+   "viec": "Ghép ảnh thành video Reels, video ngắn",
+   "vi_du": "`brand_video.py`, `tao_video_dao_pasay.py`, `reel_banh_troi_nuoc.mp4`",
+   "ghi_chu": "Kiểm tra dung lượng trước khi đăng",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "43",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Viết chú thích Facebook",
+   "viec": "Sinh chữ, nội dung bài đăng nhiều mẫu",
+   "vi_du": "`tao_chu_fb.py`, `tao_chu_to_cau_4.py`",
+   "ghi_chu": "Lưu bản nháp trong `CHU_FACEBOOK_DEMO.txt`",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "44",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Số hóa ảnh chuyển khoản",
+   "viec": "Đọc ảnh chuyển khoản thành dữ liệu có mẫu HTML",
+   "vi_du": "`so_hoa_anh_chuyen_khoan.py`, `mau_chuyen_khoan*`",
+   "ghi_chu": "Có 4 ngân hàng, màu thương hiệu",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "45",
+   "muc_do": "🟡 Cần kiểm tra",
+   "nhom": "OCR đọc chữ trong ảnh",
+   "viec": "Bóc chữ từ ảnh bill, ảnh chụp màn hình",
+   "vi_du": "Gợi ý Cloud Vision API; hiện có ảnh `_deepseek_*.png`",
+   "ghi_chu": "Cần bật API key Vision",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "46",
+   "muc_do": "🟣 Gợi ý",
+   "nhom": "Chuyển giọng nói thành văn bản",
+   "viec": "Bóc lời video, ghi chú cuộc họp thành chữ",
+   "vi_du": "Google Speech-to-Text API (chưa dùng)",
+   "ghi_chu": "Hữu ích cho video Reels",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "47",
+   "muc_do": "🟣 Gợi ý",
+   "nhom": "Đọc văn bản thành giọng nói",
+   "viec": "Đọc cảnh báo đỏ bằng giọng tiếng Việt",
+   "vi_du": "Google Text-to-Speech API (chưa dùng)",
+   "ghi_chu": "Có thể dùng cho loa cảnh báo",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "48",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Dịch đa ngôn ngữ",
+   "viec": "Giữ bảng giá, truyện, tin nhắn ở 4 ngôn ngữ",
+   "vi_du": "`bang_gia_4_ngon_ngu.json`, `TRUYEN_TAGALOG_*.md`",
+   "ghi_chu": "Không dịch tên riêng, mã nhân viên",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "49",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Xuất PDF",
+   "viec": "Xuất quy trình, sơ đồ cây thành tệp PDF gửi sếp",
+   "vi_du": "`xuat_sop_pdf.py`, `xuat_ban_do_cay_co_ghi_chu_pdf.py`",
+   "ghi_chu": "Có tệp `SOP_Quy_Trinh_Chuan.pdf`",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "50",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Logo và nhận diện thương hiệu",
+   "viec": "Sinh biến thể logo, kiểm tra màu thương hiệu",
+   "vi_du": "`brand_variants.py`, `tao_logo_bowl4love.py`",
+   "ghi_chu": "Dùng `brand_preview.jpg` để duyệt",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "51",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Task Scheduler trên Windows",
+   "viec": "Đặt lịch chạy báo cáo hằng ngày, hằng tuần",
+   "vi_du": "`setup_daily_task.ps1`, `setup_weekly_task.ps1`",
+   "ghi_chu": "Máy phải bật thì mới chạy",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "52",
+   "muc_do": "🟣 Gợi ý",
+   "nhom": "Cron và Cloud Scheduler",
+   "viec": "Chạy báo cáo cả khi laptop tắt máy",
+   "vi_du": "Google Cloud Scheduler (chưa dùng)",
+   "ghi_chu": "Kaizen cho việc chạy hằng ngày",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "53",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Render service 24/7",
+   "viec": "Triển khai bot, web báo cáo chạy liên tục",
+   "vi_du": "`render.yaml`, `create_render_service.py`, `deploy_*`",
+   "ghi_chu": "Chú ý giờ miễn phí của gói",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "54",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "GitHub Pages",
+   "viec": "Đăng trang báo cáo tĩnh miễn phí",
+   "vi_du": "`website_reports.json` có site `github.io`; `bao-cao-chi-phi-deepseek`",
+   "ghi_chu": "Cập nhật sau mỗi lần báo cáo",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "55",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Backup mã hóa",
+   "viec": "Nén và mã hóa tệp bí mật, sao lưu định kỳ",
+   "vi_du": "`backup_secrets.py`, `Backup_Secrets_20261211_1719.zip`",
+   "ghi_chu": "Không lưu mật khẩu chung một chỗ",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "56",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Giám sát UptimeRobot",
+   "viec": "Theo dõi dịch vụ và thời gian hoạt động",
+   "vi_du": "`uptimerobot_monitor.py`, `setup_uptimerobot_monitor.py`",
+   "ghi_chu": "Báo khi dịch vụ ngừng hoạt động",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "57",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Cảnh báo đỏ",
+   "viec": "Báo gấp khi dịch vụ Render gặp lỗi",
+   "vi_du": "`canh_bao_service_render.py`, `run_canh_bao_service_render.bat`",
+   "ghi_chu": "Gửi Telegram theo nhóm nhận",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "58",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Bot chạy 24/7",
+   "viec": "Duy trì bot trả lời ca làm việc không nghỉ",
+   "vi_du": "`run_bot_ca.bat`, `telegram_ca_bot.py`",
+   "ghi_chu": "Cần máy hoặc Render chạy nền",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "59",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Kiểm tra phiên đăng nhập",
+   "viec": "Xem session Google, YouTube, Facebook còn sống",
+   "vi_du": "`check_sessions_alive.py`, `check_youtube_login.py`, `check_telegram_alive.py`",
+   "ghi_chu": "Chạy trước khi dùng token",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "60",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Quản lý API key",
+   "viec": "Cất, tìm, thu hồi key theo từng dịch vụ",
+   "vi_du": "`secrets_manager.py`, `SECRETS_INDEX.md`, `render_api_keys/`",
+   "ghi_chu": "Không để key trong mã nguồn",
+   "tab": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "stt": "61",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Agent chính trong Zed",
+   "viec": "Nhận yêu cầu, chọn dụng cụ, làm việc nhiều bước",
+   "vi_du": "Trò chuyện này; gọi `read_file`, `edit_file`, `terminal`",
+   "ghi_chu": "Có `AGENTS.md` để nhớ quy tắc",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "62",
+   "muc_do": "🟣 Gợi ý",
+   "nhom": "Agent phụ",
+   "viec": "Giao việc độc lập cho agent khác làm song song",
+   "vi_du": "`spawn_agent`; tách việc viết báo cáo và kiểm tra chéo",
+   "ghi_chu": "Hợp cho việc lớn, nhiều nhánh",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "63",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Skill chuyên môn",
+   "viec": "Gói hướng dẫn làm báo cáo bảng đẹp trong 1 bước",
+   "vi_du": "`skill` `bao-cao-bang-dep`; tệp `SKILL.md`",
+   "ghi_chu": "Dùng lại được ở mọi dự án",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "64",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Chỉ mục 10 từ khóa",
+   "viec": "Chọn đúng nhóm chức năng chỉ trong 1 lần đọc",
+   "vi_du": "`TU_KHOA_TRA_CUU.md`",
+   "ghi_chu": "Không đọc lại lịch sử chat",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "65",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Chỉ mục chức năng thập phân",
+   "viec": "Tra mã nhiệm vụ theo cây 1–12, con 1.1, cháu 1.1.1",
+   "vi_du": "`CHUC_NANG_INDEX.md`, `chuc_nang.json`, `chuc_nang_index.py`",
+   "ghi_chu": "Thêm bằng `--them Rxxx` rồi `--kiem-tra`",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "66",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Checklist Google Sheet",
+   "viec": "Lưu tiến độ, màu theo nhiệm vụ, chia sẻ nhiều Gmail",
+   "vi_du": "`checklist_manager.py`, `checklist_config.json`",
+   "ghi_chu": "Dùng chung cho mọi nhiệm vụ",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "67",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Báo cáo Google Sheet dùng chung",
+   "viec": "Xuất nhiều tab, tự định dạng màu, chia sẻ quyền Writer",
+   "vi_du": "`sheet_reports.py`, `sheet_reports_registry.json`",
+   "ghi_chu": "Không ghi tệp `.xlsx` xuống máy",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "68",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Website báo cáo",
+   "viec": "Mỗi Google Sheet có trang web xem nhanh",
+   "vi_du": "`website_reports.json`",
+   "ghi_chu": "Đặt nút mở Google Sheet",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "69",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Tổng quan báo cáo",
+   "viec": "Gom mọi báo cáo về một trang tổng quan",
+   "vi_du": "`overview_reports.py`",
+   "ghi_chu": "Cập nhật sau khi xuất báo cáo",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "70",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Bộ nhớ hội thoại",
+   "viec": "Lưu lại nội dung trao đổi dạng tệp gọn",
+   "vi_du": "`_chat_*.json`, `_chat_*.txt`",
+   "ghi_chu": "Tránh đọc lại để tiết kiệm token",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "71",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Chi phí DeepSeek",
+   "viec": "Theo dõi tiền gọi API theo ngày, token, request",
+   "vi_du": "`bao_cao_chi_phi_deepseek.py`, `bao_cao_tien_deepseek_web.py`",
+   "ghi_chu": "Có trang web riêng",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "72",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Hóa đơn và nạp tiền",
+   "viec": "Lưu ảnh hóa đơn, đối chiếu lần nạp tiền",
+   "vi_du": "`_deepseek_invoices.png`, `_deepseek_top_up.png`, `_deepseek_transactions.png`",
+   "ghi_chu": "Ảnh minh họa kiểm tra tay",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "73",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Giao dịch USDT",
+   "viec": "Tổng hợp giao dịch và số dư USDT",
+   "vi_du": "`bao_cao_giao_dich_usdt.py`, `_tao_usdt_10.py`",
+   "ghi_chu": "Cần kiểm tra tỷ giá trước khi báo cáo",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "74",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "GCash và chuyển khoản",
+   "viec": "Tạo link QR GCash công khai, mẫu chuyển khoản",
+   "vi_du": "`tao_link_qr_gcash_cong_khai.py`, `gcash_qr.png`",
+   "ghi_chu": "Kiểm tra số tiền và nội dung",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "75",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Kế toán và đối soát",
+   "viec": "Đối chiếu sổ sách, dashboard tài chính",
+   "vi_du": "`bao_cao_ke_toan_kiem_tra.py`, `tao_doi_soat_va_dashboard.py`",
+   "ghi_chu": "Gắn với báo cáo tuần",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "76",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Quản lý nhiều Gmail",
+   "viec": "Danh sách Gmail, quản lý dịch vụ theo từng Gmail",
+   "vi_du": "`google_accounts.py`, `quan_ly_render_nhieu_gmail.py`",
+   "ghi_chu": "Chia sẻ báo cáo cho tất cả Gmail",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "77",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Quản lý profile Chrome",
+   "viec": "Thống kê profile, mở profile không cần bấm tay",
+   "vi_du": "`thong_ke_profile_chrome.py`, `mo_chrome_profile_server.py`",
+   "ghi_chu": "Dùng cho Facebook, Lazada",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "78",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Quản lý tài khoản mạng xã hội",
+   "viec": "Danh sách tài khoản, trạng thái từng tài khoản",
+   "vi_du": "`tai_khoan_mang_xa_hoi.json`, `tai_khoan_mang_xa_hoi.py`",
+   "ghi_chu": "Không ghi mật khẩu trực tiếp",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "79",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Quản lý phiên Telegram",
+   "viec": "Danh sách session, kiểm tra session còn sống",
+   "vi_du": "`telegram_sessions.json`, `check_telegram_alive.py`",
+   "ghi_chu": "Session là dữ liệu riêng tư",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "80",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Quản lý quyền chia sẻ",
+   "viec": "Nâng quyền Writer, chia sẻ báo cáo cho service account",
+   "vi_du": "`share_reports_edit.py`, `_upgrade_writer.py`, `share_all_to_service_account.py`",
+   "ghi_chu": "Chạy khi thêm Gmail mới",
+   "tab": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "stt": "81",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Báo cáo nhân viên",
+   "viec": "Báo cáo hoạt động từng nhân viên theo mã",
+   "vi_du": "`bao_cao_nhan_vien_806.py`, `bao_cao_nhan_su_team_viet.py`",
+   "ghi_chu": "Mỗi nhân viên một mã",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "82",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Lên ca",
+   "viec": "Tổng hợp lịch lên ca, gửi kết quả về nhóm",
+   "vi_du": "`bao_cao_len_ca_nhan_vien.py`, `du_lieu_len_ca.py`",
+   "ghi_chu": "Có log gửi `bao_cao_len_ca_sent_log.json`",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "83",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Đi khách",
+   "viec": "Theo dõi tiến trình đi khách, báo cáo theo mã",
+   "vi_du": "`di_khach_sheet.py`, `bao_cao_di_khach.py`, `web_di_khach.py`",
+   "ghi_chu": "Có trang web riêng trên Render",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "84",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Kiểm tra form chưa điền",
+   "viec": "Nhắc nhân viên còn bỏ trống biểu mẫu",
+   "vi_du": "`kiem_tra_form_chua_dien.py`",
+   "ghi_chu": "Chạy trước giờ chốt ca",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "85",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Tra cứu nhân viên và KTV",
+   "viec": "Tìm hồ sơ nhân viên theo mã hoặc số điện thoại",
+   "vi_du": "`_tra_cuu_nhan_vien.py`, `tra_cuu_ktv_sdt_telegram.py`",
+   "ghi_chu": "Tra theo SĐT hay mã đều được",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "86",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Chấm điểm quy trình",
+   "viec": "Chấm điểm quy trình từng nhân viên, xuất bảng",
+   "vi_du": "`bao_cao_cham_diem_ayumi_291.py` và 8 tệp chấm điểm khác",
+   "ghi_chu": "Mỗi tệp gắn một mã nhân viên",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "87",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Nhắc việc định kỳ",
+   "viec": "Tạo việc ngày, tuần, tháng và tự làm mới kỳ sau",
+   "vi_du": "`checklist_manager.py recurring-*`",
+   "ghi_chu": "Có tab riêng cho ngày, tuần, tháng",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "88",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Khách mới và khách cũ",
+   "viec": "Phân biệt khách mới, khách cũ, cập nhật lại danh sách",
+   "vi_du": "`cap_nhat_khach_moi_cu.py`",
+   "ghi_chu": "Chạy định kỳ để làm sạch dữ liệu",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "89",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Tin nhắn CSKH",
+   "viec": "Tổng hợp tin nhắn khách, báo cáo chăm sóc khách hàng",
+   "vi_du": "`cap_nhat_bao_cao_cskh_telegram.py`, `trich_xuat_tin_nhan_telegram.py`",
+   "ghi_chu": "Đối chiếu với nhân viên phụ trách",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "90",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Tra cứu khách đặt đạo",
+   "viec": "Tìm thông tin khách đặt đạo nhanh",
+   "vi_du": "`tra_cuu_khach_dat_dao.py`",
+   "ghi_chu": "Chỉ dùng nội bộ",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "91",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Kiểm tra tiếng Việt có dấu",
+   "viec": "Chặn ghi lên Sheet nếu thiếu dấu, kiểm tra toàn bộ",
+   "vi_du": "`kiem_tra_tieng_viet.py`, `tieng_viet.py`",
+   "ghi_chu": "Quy tắc số 0 của dự án",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "92",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Kiểm tra SĐT báo cáo",
+   "viec": "Rà soát số điện thoại, mã nhân viên trước khi gửi",
+   "vi_du": "`kiem_tra_sdt_bao_cao.py`, `tra_cuu_ktv_sdt_telegram.py`",
+   "ghi_chu": "Tránh gửi nhầm người",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "93",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Quét token bị thu hồi",
+   "viec": "Tìm token Google, Drive đã mất quyền",
+   "vi_du": "`bao_cao_token_drive_bi_thu_hoi.py`",
+   "ghi_chu": "Chạy lại khi báo lỗi đăng nhập",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "94",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Chặn key bí mật lên GitHub",
+   "viec": "Danh sách tệp nhạy cảm không được đẩy lên",
+   "vi_du": "`.gitignore`, `SECRETS_INDEX.md`",
+   "ghi_chu": "Kiểm tra trước mỗi lần commit",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "95",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Phân quyền Writer và Viewer",
+   "viec": "Cấp quyền chỉnh sửa, chỉ xem cho từng Gmail",
+   "vi_du": "`share_reports_edit.py`, `_upgrade_writer.py`",
+   "ghi_chu": "Chia sẻ cho mọi Gmail trong danh sách",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "96",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Đối chiếu chéo chỉ mục và Sheet",
+   "viec": "So chỉ mục chức năng với checklist thực tế",
+   "vi_du": "`python chuc_nang_index.py --doi-chieu-sheet`",
+   "ghi_chu": "Chạy định kỳ mỗi tháng",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "97",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Kiểm tra tiến độ 100%",
+   "viec": "Xem nhiệm vụ nào còn bước chưa xong",
+   "vi_du": "`python checklist_manager.py list`",
+   "ghi_chu": "Dùng trước khi báo cáo hoàn thành",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "98",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Ghi nhật ký và lỗi",
+   "viec": "Lưu lỗi chạy bot, kết quả gửi để tra cứu",
+   "vi_du": "`logs/`, `bao_cao_len_ca_gui_results.json`, `migration_report.json`",
+   "ghi_chu": "Xóa log cũ khi quá lớn",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "99",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Nâng cấp checklist định kỳ",
+   "viec": "Tự bổ sung mục mới vào checklist theo kỳ",
+   "vi_du": "`nang_cap_checklist_dinh_ky.py`",
+   "ghi_chu": "Chạy cùng việc hằng tuần",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "stt": "100",
+   "muc_do": "🟢 Đã dùng",
+   "nhom": "Tổng hợp và gợi ý Kaizen",
+   "viec": "Tổng quan mọi báo cáo và 5 câu hỏi cải tiến tiếp",
+   "vi_du": "`overview_reports.py`, mục 5 câu hỏi gợi ý",
+   "ghi_chu": "Mỗi lần tốt hơn một chút",
+   "tab": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  }
+ ],
+ "tabs": [
+  {
+   "kieu": "khoa_gia_tri",
+   "tieu_de": "BÁO CÁO 100 NHÓM CÔNG CỤ VÀ VÍ DỤ THỰC TẾ",
+   "cap_nhat": "24/12/2026 05:16:12",
+   "thong_tin": [
+    [
+     "Mục đích",
+     "Danh mục 100 nhóm công cụ (tools) mà agent và dự án đang có, kèm ví dụ thật trong thư mục Quản lý github"
+    ],
+    [
+     "Số lượng",
+     "100 nhóm công cụ, chia 5 tab lớn, mỗi tab 20 nhóm"
+    ],
+    [
+     "Cách đọc",
+     "Mỗi dòng là 1 nhóm công cụ: mức độ, việc làm được, ví dụ tệp hoặc lệnh trong dự án, ghi chú sử dụng"
+    ],
+    [
+     "Thứ tự sắp xếp",
+     "Theo mạch công việc: tệp → chạy lệnh → mạng/API → nội dung → tự động hóa → agent → tài chính → nhân sự → bảo mật"
+    ],
+    [
+     "Màu mức độ",
+     "🟢 Đã dùng | 🟡 Cần kiểm tra | 🟣 Gợi ý | 🔴 Cảnh báo | 🟠 Cần làm | 🔵 Thông tin | 🟤 Dữ liệu"
+    ],
+    [
+     "Số nhóm đang dùng",
+     "🟢 90 nhóm"
+    ],
+    [
+     "Số nhóm cần kiểm tra",
+     "🟡 5 nhóm"
+    ],
+    [
+     "Số nhóm gợi ý",
+     "🟣 4 nhóm"
+    ],
+    [
+     "Số nhóm cảnh báo",
+     "🔴 1 nhóm"
+    ],
+    [
+     "Nguồn dữ liệu",
+     "Bộ dụng cụ agent trong Zed và các script thật trong thư mục dự án"
+    ],
+    [
+     "Nguyên tắc",
+     "Nhóm nào chưa có script thật thì ghi rõ là gợi ý hoặc cần kiểm tra, không bịa"
+    ],
+    [
+     "Checklist theo dõi",
+     "https://docs.google.com/spreadsheets/d/16f2YkMYdG-_fwVcGp9plTRPNlGRvDIp-oTAf_nuoao4/edit"
+    ],
+    [
+     "Ai xem được",
+     "Toàn bộ Gmail trong google_accounts.py (quyền Người chỉnh sửa)"
+    ]
+   ],
+   "ten": "Tong_Quan",
+   "gid": 0
+  },
+  {
+   "kieu": "nhom",
+   "tieu_de": "A. Tệp và chạy lệnh (nhóm 1–20)",
+   "cot": [
+    "STT",
+    "Mức độ",
+    "Nhóm công cụ",
+    "Việc làm được",
+    "Ví dụ thực tế trong dự án",
+    "Ghi chú"
+   ],
+   "dong": [
+    [
+     "1",
+     "🟢 Đã dùng",
+     "Đọc tệp",
+     "Đọc nội dung một tệp văn bản, đọc theo dòng nếu tệp dài",
+     "`read_file`; đọc `TU_KHOA_TRA_CUU.md` trước khi làm",
+     "Trả về cả nội dung và số dòng"
+    ],
+    [
+     "2",
+     "🟢 Đã dùng",
+     "Ghi tệp mới",
+     "Tạo tệp mới hoặc ghi đè toàn bộ nội dung",
+     "`write_file`; tạo `bao_cao_100_nhom_cong_cu.py`",
+     "Dùng khi tạo script mới"
+    ],
+    [
+     "3",
+     "🟢 Đã dùng",
+     "Sửa tệp theo đoạn",
+     "Thay đúng một đoạn nhỏ, giữ nguyên phần khác",
+     "`edit_file`; thêm màu trạng thái vào `sheet_reports.py`",
+     "Chính xác hơn ghi đè cả tệp"
+    ],
+    [
+     "4",
+     "🟢 Đã dùng",
+     "Tìm tệp theo tên",
+     "Tìm nhanh đường dẫn theo mẫu tên tệp",
+     "`find_path` với `**/*.py`; tìm `TU_KHOA_TRA_CUU.md`",
+     "Không quét nội dung bên trong"
+    ],
+    [
+     "5",
+     "🟢 Đã dùng",
+     "Tìm nội dung trong tệp",
+     "Tìm hàm, biến, chuỗi tiếng Việt trong mã nguồn",
+     "`grep` tìm `STATUS_COLORS` trong `sheet_reports.py`",
+     "Nhanh hơn đọc cả tệp lớn"
+    ],
+    [
+     "6",
+     "🟢 Đã dùng",
+     "Liệt kê thư mục",
+     "Xem các tệp và thư mục con của một thư mục",
+     "`list_directory`; `ls` ở thư mục gốc dự án",
+     "Dùng để khảo sát dự án"
+    ],
+    [
+     "7",
+     "🟡 Cần kiểm tra",
+     "Sao chép tệp và thư mục",
+     "Nhân bản tệp hoặc cả thư mục mà không sửa bản gốc",
+     "`copy_path`; sao lưu `checklist_backup.json` trước khi sửa",
+     "Có sẵn trong bộ dụng cụ"
+    ],
+    [
+     "8",
+     "🟡 Cần kiểm tra",
+     "Di chuyển và đổi tên",
+     "Đổi tên tệp hoặc chuyển sang thư mục khác",
+     "`move_path`; đổi tên báo cáo trước khi xuất bản",
+     "Không làm mất nội dung"
+    ],
+    [
+     "9",
+     "🔴 Cảnh báo",
+     "Xóa tệp và thư mục",
+     "Xóa tệp hoặc cả thư mục, không khôi phục được",
+     "`delete_path`; chỉ xóa tệp tạm `_probe_*.json`",
+     "Hỏi trước khi xóa dữ liệu thật"
+    ],
+    [
+     "10",
+     "🟢 Đã dùng",
+     "Tạo thư mục",
+     "Tạo thư mục mới kèm thư mục cha còn thiếu",
+     "`create_directory`; tạo `deploy_bao_cao_100_nhom_cong_cu`",
+     "Có sẵn khi cần triển khai web"
+    ],
+    [
+     "11",
+     "🟢 Đã dùng",
+     "Chạy lệnh terminal",
+     "Chạy lệnh shell, script Python, xem kết quả tức thì",
+     "`terminal`; `python checklist_manager.py list`",
+     "Đặt `timeout_ms` khi lệnh lâu"
+    ],
+    [
+     "12",
+     "🟢 Đã dùng",
+     "Chạy Python",
+     "Chạy script báo cáo, kiểm tra, di trú dữ liệu",
+     "`python bao_cao_100_google_api.py`; `python overview_reports.py`",
+     "Không ghi tệp `.xlsx` xuống máy"
+    ],
+    [
+     "13",
+     "🟢 Đã dùng",
+     "Git",
+     "Xem thay đổi, lịch sử, trạng thái tệp",
+     "`git --no-pager log`; `git status`",
+     "Không tự commit nếu chưa được yêu cầu"
+    ],
+    [
+     "14",
+     "🟢 Đã dùng",
+     "GitHub và đồng bộ mã nguồn",
+     "Đẩy mã nguồn, đồng bộ báo cáo lên GitHub",
+     "`auto_github.py`, `bao_cao_dong_bo_github.py`",
+     "Kiểm tra token trước khi đẩy"
+    ],
+    [
+     "15",
+     "🟡 Cần kiểm tra",
+     "Kiểm tra lỗi mã nguồn",
+     "Phát hiện lỗi cú pháp, cảnh báo ngay trong IDE",
+     "`diagnostics`; kiểm tra `bao_cao_100_nhom_cong_cu.py` sau khi viết",
+     "Cần bật máy chủ ngôn ngữ"
+    ],
+    [
+     "16",
+     "🟢 Đã dùng",
+     "Quản lý gói Python",
+     "Cài đặt và theo dõi thư viện cần dùng",
+     "`pip install -r requirements.txt`; `requirements-bot.txt`",
+     "Cập nhật khi thêm thư viện"
+    ],
+    [
+     "17",
+     "🟢 Đã dùng",
+     "Kiểm tra hợp lệ chỉ mục",
+     "Xác nhận cây chức năng thập phân đúng quy tắc",
+     "`python chuc_nang_index.py --kiem-tra`",
+     "Chạy sau khi thêm nhiệm vụ"
+    ],
+    [
+     "18",
+     "🟢 Đã dùng",
+     "Hẹn giờ trên Windows",
+     "Chạy báo cáo tự động theo lịch mỗi ngày, mỗi tuần",
+     "`setup_daily_task.ps1`, `setup_weekly_task.ps1`, `run_*.bat`",
+     "Tắt máy thì không chạy"
+    ],
+    [
+     "19",
+     "🟢 Đã dùng",
+     "Nén và giải nén ZIP",
+     "Đóng gói mã nguồn, sao lưu tệp bí mật",
+     "`backup_secrets.py`, `Backup_Secrets_20261211_1719.zip`",
+     "Có mã hóa cho tệp bí mật"
+    ],
+    [
+     "20",
+     "🟢 Đã dùng",
+     "Biến môi trường và tệp cấu hình",
+     "Giữ token, API key, đường dẫn khỏi mã nguồn",
+     "`telegram_bot.env`, `telegram_ca_bot.env`, `secrets_manager.py`",
+     "Không commit tệp `.env`"
+    ]
+   ],
+   "ghi_chu": "Tổng tab này: 20 nhóm công cụ",
+   "ten": "A_Tep_Va_Chay_Lenh",
+   "gid": 808670384
+  },
+  {
+   "kieu": "nhom",
+   "tieu_de": "B. Mạng, API Google và mạng xã hội (nhóm 21–40)",
+   "cot": [
+    "STT",
+    "Mức độ",
+    "Nhóm công cụ",
+    "Việc làm được",
+    "Ví dụ thực tế trong dự án",
+    "Ghi chú"
+   ],
+   "dong": [
+    [
+     "21",
+     "🟡 Cần kiểm tra",
+     "Đọc trang web bằng fetch",
+     "Lấy nội dung trang web, tài liệu dạng văn bản",
+     "`fetch` trang tài liệu Google API; tra cứu công thức",
+     "Cần được cấp quyền tên miền"
+    ],
+    [
+     "22",
+     "🟢 Đã dùng",
+     "Google Sheets API",
+     "Đọc, ghi, định dạng bảng tính, tab, màu",
+     "`sheet_reports.py`, `checklist_manager.py`, `sheet_tabs.py`",
+     "Nền tảng của mọi báo cáo"
+    ],
+    [
+     "23",
+     "🟢 Đã dùng",
+     "Google Drive API",
+     "Tạo thư mục báo cáo, chia sẻ quyền, tìm tệp",
+     "`drive_manager.py`, `drive_reports.py`, `google_drive_explorer.py`",
+     "Thư mục `Bao_Cao_Quan_Ly`"
+    ],
+    [
+     "24",
+     "🟢 Đã dùng",
+     "Gmail API",
+     "Thống kê mail, phân loại, kiểm tra tài khoản Gmail",
+     "`gmail_stats.py`, `gmail_classify_50.py`, `check_deepseek_gmail.py`",
+     "Cần token OAuth Gmail"
+    ],
+    [
+     "25",
+     "🟢 Đã dùng",
+     "YouTube API",
+     "Kiểm tra đăng nhập kênh YouTube, thống kê nội dung",
+     "`check_youtube_login.py`",
+     "Token trong `google_tokens_youtube`"
+    ],
+    [
+     "26",
+     "🟢 Đã dùng",
+     "Google Form",
+     "Kiểm tra biểu mẫu nào chưa được nhân viên điền",
+     "`kiem_tra_form_chua_dien.py`",
+     "Đối chiếu với báo cáo lên ca"
+    ],
+    [
+     "27",
+     "🟢 Đã dùng",
+     "Service Account Google",
+     "Chạy server bằng tài khoản dịch vụ, không phụ thuộc OAuth",
+     "`service_account.json`, `fb_sheet_sa.json`",
+     "Phải chia sẻ tệp cho email service account"
+    ],
+    [
+     "28",
+     "🟢 Đã dùng",
+     "Render API",
+     "Tạo, theo dõi, cảnh báo dịch vụ web trên Render",
+     "`render_monitor.py`, `create_render_service.py`, `canh_bao_service_render.py`",
+     "Key lưu trong `render_api_key.txt`"
+    ],
+    [
+     "29",
+     "🟢 Đã dùng",
+     "UptimeRobot API",
+     "Canh dịch vụ và giờ hoạt động, báo lỗi khi sập",
+     "`uptime_report.py`, `uptimerobot_monitor.py`",
+     "Đặt chu kỳ 5 phút"
+    ],
+    [
+     "30",
+     "🟢 Đã dùng",
+     "Website tra cứu",
+     "Mở trang tra cứu phân loại 24/24 trên điện thoại",
+     "`website_tra_cuu.json`, `trien_khai_website_tra_cuu.py`",
+     "https://tra-cuu-phan-loai.onrender.com"
+    ],
+    [
+     "31",
+     "🟢 Đã dùng",
+     "Telegram Bot API",
+     "Gửi báo cáo, cảnh báo vào nhóm, người nhận",
+     "`telegram_bot_send.py`, `telegram_ca_bot.py`",
+     "Token trong `telegram_bot.env`"
+    ],
+    [
+     "32",
+     "🟢 Đã dùng",
+     "Telegram session (Telethon)",
+     "Đọc tin nhắn, nhập tài khoản người dùng, tra lịch sử",
+     "`telegram_session.py`, `trich_xuat_tin_nhan_telegram.py`",
+     "Tệp `.session` không đưa lên GitHub"
+    ],
+    [
+     "33",
+     "🟢 Đã dùng",
+     "Bot ca làm việc 24/7",
+     "Trả lời nhân viên ca trực, cập nhật trạng thái",
+     "`telegram_ca_bot.py`, `run_bot_ca.bat`",
+     "Chạy nền cùng máy chủ"
+    ],
+    [
+     "34",
+     "🟢 Đã dùng",
+     "Telegram Cockpit",
+     "Xem tổng quan bot, tài khoản trên web",
+     "`telegram_cockpit.py`, `telegram_cockpit_web.py`",
+     "Có trang web riêng trên Render"
+    ],
+    [
+     "35",
+     "🟢 Đã dùng",
+     "Facebook Graph API",
+     "Kiểm tra tài khoản, kênh Facebook còn sống hay chết",
+     "`check_fb_alive.py`, `tai_khoan_mang_xa_hoi.py`",
+     "Nhiều tài khoản trong `tai_khoan_mang_xa_hoi.json`"
+    ],
+    [
+     "36",
+     "🟢 Đã dùng",
+     "Facebook Page và Reels",
+     "Tải video Reels, lấy bài viết và ảnh của Page",
+     "`download_fb_reels.py`, `tai_fb_page_media.py`",
+     "Dùng Chrome profile để đăng nhập"
+    ],
+    [
+     "37",
+     "🟢 Đã dùng",
+     "Meta Ads",
+     "Lấy quảng cáo, chỉ số chi phí quảng cáo",
+     "`bao_cao_quang_cao_meta_ads.py`, `bao_cao_quang_cao_feeding_hope.py`",
+     "Cần quyền Business Suite"
+    ],
+    [
+     "38",
+     "🟢 Đã dùng",
+     "Messenger",
+     "Tải ảnh, đọc tin nhắn khách trên Messenger",
+     "`tai_anh_messenger_console.js`, `QUY_TRINH_DOC_TIN_NHAN_KHACH_CSKH.md`",
+     "Đọc tin nhắn khách cần kiểm tra quyền"
+    ],
+    [
+     "39",
+     "🟢 Đã dùng",
+     "Trình duyệt tự động",
+     "Mở Chrome profile thật, Playwright thao tác web",
+     "`mo_chrome_profile_server.py`, `_probe_fb_*.py`",
+     "Chạy quá nhanh dễ bị Facebook chặn"
+    ],
+    [
+     "40",
+     "🟢 Đã dùng",
+     "Bot đa tài khoản",
+     "Chạy nhiều bot Telegram cùng lúc, gửi đúng nhóm",
+     "`telegram_multi_bot.py`, `run_multi_bot.bat`",
+     "Phân biệt theo tài khoản"
+    ]
+   ],
+   "ghi_chu": "Tổng tab này: 20 nhóm công cụ",
+   "ten": "B_Mang_API_Google",
+   "gid": 1368630061
+  },
+  {
+   "kieu": "nhom",
+   "tieu_de": "C. Nội dung, tự động hóa và hạ tầng (nhóm 41–60)",
+   "cot": [
+    "STT",
+    "Mức độ",
+    "Nhóm công cụ",
+    "Việc làm được",
+    "Ví dụ thực tế trong dự án",
+    "Ghi chú"
+   ],
+   "dong": [
+    [
+     "41",
+     "🟢 Đã dùng",
+     "Tạo ảnh và poster",
+     "Sinh ảnh chữ, poster, ảnh minh họa từ mẫu",
+     "`tao_poster_chu_to.py`, `tao_anh_theo_ma.py`, `tao_anh_kinh_thanh.py`",
+     "Có thư mục `fonts/` riêng"
+    ],
+    [
+     "42",
+     "🟢 Đã dùng",
+     "Tạo video và GIF",
+     "Ghép ảnh thành video Reels, video ngắn",
+     "`brand_video.py`, `tao_video_dao_pasay.py`, `reel_banh_troi_nuoc.mp4`",
+     "Kiểm tra dung lượng trước khi đăng"
+    ],
+    [
+     "43",
+     "🟢 Đã dùng",
+     "Viết chú thích Facebook",
+     "Sinh chữ, nội dung bài đăng nhiều mẫu",
+     "`tao_chu_fb.py`, `tao_chu_to_cau_4.py`",
+     "Lưu bản nháp trong `CHU_FACEBOOK_DEMO.txt`"
+    ],
+    [
+     "44",
+     "🟢 Đã dùng",
+     "Số hóa ảnh chuyển khoản",
+     "Đọc ảnh chuyển khoản thành dữ liệu có mẫu HTML",
+     "`so_hoa_anh_chuyen_khoan.py`, `mau_chuyen_khoan*`",
+     "Có 4 ngân hàng, màu thương hiệu"
+    ],
+    [
+     "45",
+     "🟡 Cần kiểm tra",
+     "OCR đọc chữ trong ảnh",
+     "Bóc chữ từ ảnh bill, ảnh chụp màn hình",
+     "Gợi ý Cloud Vision API; hiện có ảnh `_deepseek_*.png`",
+     "Cần bật API key Vision"
+    ],
+    [
+     "46",
+     "🟣 Gợi ý",
+     "Chuyển giọng nói thành văn bản",
+     "Bóc lời video, ghi chú cuộc họp thành chữ",
+     "Google Speech-to-Text API (chưa dùng)",
+     "Hữu ích cho video Reels"
+    ],
+    [
+     "47",
+     "🟣 Gợi ý",
+     "Đọc văn bản thành giọng nói",
+     "Đọc cảnh báo đỏ bằng giọng tiếng Việt",
+     "Google Text-to-Speech API (chưa dùng)",
+     "Có thể dùng cho loa cảnh báo"
+    ],
+    [
+     "48",
+     "🟢 Đã dùng",
+     "Dịch đa ngôn ngữ",
+     "Giữ bảng giá, truyện, tin nhắn ở 4 ngôn ngữ",
+     "`bang_gia_4_ngon_ngu.json`, `TRUYEN_TAGALOG_*.md`",
+     "Không dịch tên riêng, mã nhân viên"
+    ],
+    [
+     "49",
+     "🟢 Đã dùng",
+     "Xuất PDF",
+     "Xuất quy trình, sơ đồ cây thành tệp PDF gửi sếp",
+     "`xuat_sop_pdf.py`, `xuat_ban_do_cay_co_ghi_chu_pdf.py`",
+     "Có tệp `SOP_Quy_Trinh_Chuan.pdf`"
+    ],
+    [
+     "50",
+     "🟢 Đã dùng",
+     "Logo và nhận diện thương hiệu",
+     "Sinh biến thể logo, kiểm tra màu thương hiệu",
+     "`brand_variants.py`, `tao_logo_bowl4love.py`",
+     "Dùng `brand_preview.jpg` để duyệt"
+    ],
+    [
+     "51",
+     "🟢 Đã dùng",
+     "Task Scheduler trên Windows",
+     "Đặt lịch chạy báo cáo hằng ngày, hằng tuần",
+     "`setup_daily_task.ps1`, `setup_weekly_task.ps1`",
+     "Máy phải bật thì mới chạy"
+    ],
+    [
+     "52",
+     "🟣 Gợi ý",
+     "Cron và Cloud Scheduler",
+     "Chạy báo cáo cả khi laptop tắt máy",
+     "Google Cloud Scheduler (chưa dùng)",
+     "Kaizen cho việc chạy hằng ngày"
+    ],
+    [
+     "53",
+     "🟢 Đã dùng",
+     "Render service 24/7",
+     "Triển khai bot, web báo cáo chạy liên tục",
+     "`render.yaml`, `create_render_service.py`, `deploy_*`",
+     "Chú ý giờ miễn phí của gói"
+    ],
+    [
+     "54",
+     "🟢 Đã dùng",
+     "GitHub Pages",
+     "Đăng trang báo cáo tĩnh miễn phí",
+     "`website_reports.json` có site `github.io`; `bao-cao-chi-phi-deepseek`",
+     "Cập nhật sau mỗi lần báo cáo"
+    ],
+    [
+     "55",
+     "🟢 Đã dùng",
+     "Backup mã hóa",
+     "Nén và mã hóa tệp bí mật, sao lưu định kỳ",
+     "`backup_secrets.py`, `Backup_Secrets_20261211_1719.zip`",
+     "Không lưu mật khẩu chung một chỗ"
+    ],
+    [
+     "56",
+     "🟢 Đã dùng",
+     "Giám sát UptimeRobot",
+     "Theo dõi dịch vụ và thời gian hoạt động",
+     "`uptimerobot_monitor.py`, `setup_uptimerobot_monitor.py`",
+     "Báo khi dịch vụ ngừng hoạt động"
+    ],
+    [
+     "57",
+     "🟢 Đã dùng",
+     "Cảnh báo đỏ",
+     "Báo gấp khi dịch vụ Render gặp lỗi",
+     "`canh_bao_service_render.py`, `run_canh_bao_service_render.bat`",
+     "Gửi Telegram theo nhóm nhận"
+    ],
+    [
+     "58",
+     "🟢 Đã dùng",
+     "Bot chạy 24/7",
+     "Duy trì bot trả lời ca làm việc không nghỉ",
+     "`run_bot_ca.bat`, `telegram_ca_bot.py`",
+     "Cần máy hoặc Render chạy nền"
+    ],
+    [
+     "59",
+     "🟢 Đã dùng",
+     "Kiểm tra phiên đăng nhập",
+     "Xem session Google, YouTube, Facebook còn sống",
+     "`check_sessions_alive.py`, `check_youtube_login.py`, `check_telegram_alive.py`",
+     "Chạy trước khi dùng token"
+    ],
+    [
+     "60",
+     "🟢 Đã dùng",
+     "Quản lý API key",
+     "Cất, tìm, thu hồi key theo từng dịch vụ",
+     "`secrets_manager.py`, `SECRETS_INDEX.md`, `render_api_keys/`",
+     "Không để key trong mã nguồn"
+    ]
+   ],
+   "ghi_chu": "Tổng tab này: 20 nhóm công cụ",
+   "ten": "C_Noi_Dung_Tu_Dong_Hoa",
+   "gid": 693619507
+  },
+  {
+   "kieu": "nhom",
+   "tieu_de": "D. Agent, ghi nhớ và tài chính (nhóm 61–80)",
+   "cot": [
+    "STT",
+    "Mức độ",
+    "Nhóm công cụ",
+    "Việc làm được",
+    "Ví dụ thực tế trong dự án",
+    "Ghi chú"
+   ],
+   "dong": [
+    [
+     "61",
+     "🟢 Đã dùng",
+     "Agent chính trong Zed",
+     "Nhận yêu cầu, chọn dụng cụ, làm việc nhiều bước",
+     "Trò chuyện này; gọi `read_file`, `edit_file`, `terminal`",
+     "Có `AGENTS.md` để nhớ quy tắc"
+    ],
+    [
+     "62",
+     "🟣 Gợi ý",
+     "Agent phụ",
+     "Giao việc độc lập cho agent khác làm song song",
+     "`spawn_agent`; tách việc viết báo cáo và kiểm tra chéo",
+     "Hợp cho việc lớn, nhiều nhánh"
+    ],
+    [
+     "63",
+     "🟢 Đã dùng",
+     "Skill chuyên môn",
+     "Gói hướng dẫn làm báo cáo bảng đẹp trong 1 bước",
+     "`skill` `bao-cao-bang-dep`; tệp `SKILL.md`",
+     "Dùng lại được ở mọi dự án"
+    ],
+    [
+     "64",
+     "🟢 Đã dùng",
+     "Chỉ mục 10 từ khóa",
+     "Chọn đúng nhóm chức năng chỉ trong 1 lần đọc",
+     "`TU_KHOA_TRA_CUU.md`",
+     "Không đọc lại lịch sử chat"
+    ],
+    [
+     "65",
+     "🟢 Đã dùng",
+     "Chỉ mục chức năng thập phân",
+     "Tra mã nhiệm vụ theo cây 1–12, con 1.1, cháu 1.1.1",
+     "`CHUC_NANG_INDEX.md`, `chuc_nang.json`, `chuc_nang_index.py`",
+     "Thêm bằng `--them Rxxx` rồi `--kiem-tra`"
+    ],
+    [
+     "66",
+     "🟢 Đã dùng",
+     "Checklist Google Sheet",
+     "Lưu tiến độ, màu theo nhiệm vụ, chia sẻ nhiều Gmail",
+     "`checklist_manager.py`, `checklist_config.json`",
+     "Dùng chung cho mọi nhiệm vụ"
+    ],
+    [
+     "67",
+     "🟢 Đã dùng",
+     "Báo cáo Google Sheet dùng chung",
+     "Xuất nhiều tab, tự định dạng màu, chia sẻ quyền Writer",
+     "`sheet_reports.py`, `sheet_reports_registry.json`",
+     "Không ghi tệp `.xlsx` xuống máy"
+    ],
+    [
+     "68",
+     "🟢 Đã dùng",
+     "Website báo cáo",
+     "Mỗi Google Sheet có trang web xem nhanh",
+     "`website_reports.json`",
+     "Đặt nút mở Google Sheet"
+    ],
+    [
+     "69",
+     "🟢 Đã dùng",
+     "Tổng quan báo cáo",
+     "Gom mọi báo cáo về một trang tổng quan",
+     "`overview_reports.py`",
+     "Cập nhật sau khi xuất báo cáo"
+    ],
+    [
+     "70",
+     "🟢 Đã dùng",
+     "Bộ nhớ hội thoại",
+     "Lưu lại nội dung trao đổi dạng tệp gọn",
+     "`_chat_*.json`, `_chat_*.txt`",
+     "Tránh đọc lại để tiết kiệm token"
+    ],
+    [
+     "71",
+     "🟢 Đã dùng",
+     "Chi phí DeepSeek",
+     "Theo dõi tiền gọi API theo ngày, token, request",
+     "`bao_cao_chi_phi_deepseek.py`, `bao_cao_tien_deepseek_web.py`",
+     "Có trang web riêng"
+    ],
+    [
+     "72",
+     "🟢 Đã dùng",
+     "Hóa đơn và nạp tiền",
+     "Lưu ảnh hóa đơn, đối chiếu lần nạp tiền",
+     "`_deepseek_invoices.png`, `_deepseek_top_up.png`, `_deepseek_transactions.png`",
+     "Ảnh minh họa kiểm tra tay"
+    ],
+    [
+     "73",
+     "🟢 Đã dùng",
+     "Giao dịch USDT",
+     "Tổng hợp giao dịch và số dư USDT",
+     "`bao_cao_giao_dich_usdt.py`, `_tao_usdt_10.py`",
+     "Cần kiểm tra tỷ giá trước khi báo cáo"
+    ],
+    [
+     "74",
+     "🟢 Đã dùng",
+     "GCash và chuyển khoản",
+     "Tạo link QR GCash công khai, mẫu chuyển khoản",
+     "`tao_link_qr_gcash_cong_khai.py`, `gcash_qr.png`",
+     "Kiểm tra số tiền và nội dung"
+    ],
+    [
+     "75",
+     "🟢 Đã dùng",
+     "Kế toán và đối soát",
+     "Đối chiếu sổ sách, dashboard tài chính",
+     "`bao_cao_ke_toan_kiem_tra.py`, `tao_doi_soat_va_dashboard.py`",
+     "Gắn với báo cáo tuần"
+    ],
+    [
+     "76",
+     "🟢 Đã dùng",
+     "Quản lý nhiều Gmail",
+     "Danh sách Gmail, quản lý dịch vụ theo từng Gmail",
+     "`google_accounts.py`, `quan_ly_render_nhieu_gmail.py`",
+     "Chia sẻ báo cáo cho tất cả Gmail"
+    ],
+    [
+     "77",
+     "🟢 Đã dùng",
+     "Quản lý profile Chrome",
+     "Thống kê profile, mở profile không cần bấm tay",
+     "`thong_ke_profile_chrome.py`, `mo_chrome_profile_server.py`",
+     "Dùng cho Facebook, Lazada"
+    ],
+    [
+     "78",
+     "🟢 Đã dùng",
+     "Quản lý tài khoản mạng xã hội",
+     "Danh sách tài khoản, trạng thái từng tài khoản",
+     "`tai_khoan_mang_xa_hoi.json`, `tai_khoan_mang_xa_hoi.py`",
+     "Không ghi mật khẩu trực tiếp"
+    ],
+    [
+     "79",
+     "🟢 Đã dùng",
+     "Quản lý phiên Telegram",
+     "Danh sách session, kiểm tra session còn sống",
+     "`telegram_sessions.json`, `check_telegram_alive.py`",
+     "Session là dữ liệu riêng tư"
+    ],
+    [
+     "80",
+     "🟢 Đã dùng",
+     "Quản lý quyền chia sẻ",
+     "Nâng quyền Writer, chia sẻ báo cáo cho service account",
+     "`share_reports_edit.py`, `_upgrade_writer.py`, `share_all_to_service_account.py`",
+     "Chạy khi thêm Gmail mới"
+    ]
+   ],
+   "ghi_chu": "Tổng tab này: 20 nhóm công cụ",
+   "ten": "D_Agent_Ghi_Nho_Tai_Chinh",
+   "gid": 892197652
+  },
+  {
+   "kieu": "nhom",
+   "tieu_de": "E. Nhân sự, khách hàng, bảo mật và chất lượng (nhóm 81–100)",
+   "cot": [
+    "STT",
+    "Mức độ",
+    "Nhóm công cụ",
+    "Việc làm được",
+    "Ví dụ thực tế trong dự án",
+    "Ghi chú"
+   ],
+   "dong": [
+    [
+     "81",
+     "🟢 Đã dùng",
+     "Báo cáo nhân viên",
+     "Báo cáo hoạt động từng nhân viên theo mã",
+     "`bao_cao_nhan_vien_806.py`, `bao_cao_nhan_su_team_viet.py`",
+     "Mỗi nhân viên một mã"
+    ],
+    [
+     "82",
+     "🟢 Đã dùng",
+     "Lên ca",
+     "Tổng hợp lịch lên ca, gửi kết quả về nhóm",
+     "`bao_cao_len_ca_nhan_vien.py`, `du_lieu_len_ca.py`",
+     "Có log gửi `bao_cao_len_ca_sent_log.json`"
+    ],
+    [
+     "83",
+     "🟢 Đã dùng",
+     "Đi khách",
+     "Theo dõi tiến trình đi khách, báo cáo theo mã",
+     "`di_khach_sheet.py`, `bao_cao_di_khach.py`, `web_di_khach.py`",
+     "Có trang web riêng trên Render"
+    ],
+    [
+     "84",
+     "🟢 Đã dùng",
+     "Kiểm tra form chưa điền",
+     "Nhắc nhân viên còn bỏ trống biểu mẫu",
+     "`kiem_tra_form_chua_dien.py`",
+     "Chạy trước giờ chốt ca"
+    ],
+    [
+     "85",
+     "🟢 Đã dùng",
+     "Tra cứu nhân viên và KTV",
+     "Tìm hồ sơ nhân viên theo mã hoặc số điện thoại",
+     "`_tra_cuu_nhan_vien.py`, `tra_cuu_ktv_sdt_telegram.py`",
+     "Tra theo SĐT hay mã đều được"
+    ],
+    [
+     "86",
+     "🟢 Đã dùng",
+     "Chấm điểm quy trình",
+     "Chấm điểm quy trình từng nhân viên, xuất bảng",
+     "`bao_cao_cham_diem_ayumi_291.py` và 8 tệp chấm điểm khác",
+     "Mỗi tệp gắn một mã nhân viên"
+    ],
+    [
+     "87",
+     "🟢 Đã dùng",
+     "Nhắc việc định kỳ",
+     "Tạo việc ngày, tuần, tháng và tự làm mới kỳ sau",
+     "`checklist_manager.py recurring-*`",
+     "Có tab riêng cho ngày, tuần, tháng"
+    ],
+    [
+     "88",
+     "🟢 Đã dùng",
+     "Khách mới và khách cũ",
+     "Phân biệt khách mới, khách cũ, cập nhật lại danh sách",
+     "`cap_nhat_khach_moi_cu.py`",
+     "Chạy định kỳ để làm sạch dữ liệu"
+    ],
+    [
+     "89",
+     "🟢 Đã dùng",
+     "Tin nhắn CSKH",
+     "Tổng hợp tin nhắn khách, báo cáo chăm sóc khách hàng",
+     "`cap_nhat_bao_cao_cskh_telegram.py`, `trich_xuat_tin_nhan_telegram.py`",
+     "Đối chiếu với nhân viên phụ trách"
+    ],
+    [
+     "90",
+     "🟢 Đã dùng",
+     "Tra cứu khách đặt đạo",
+     "Tìm thông tin khách đặt đạo nhanh",
+     "`tra_cuu_khach_dat_dao.py`",
+     "Chỉ dùng nội bộ"
+    ],
+    [
+     "91",
+     "🟢 Đã dùng",
+     "Kiểm tra tiếng Việt có dấu",
+     "Chặn ghi lên Sheet nếu thiếu dấu, kiểm tra toàn bộ",
+     "`kiem_tra_tieng_viet.py`, `tieng_viet.py`",
+     "Quy tắc số 0 của dự án"
+    ],
+    [
+     "92",
+     "🟢 Đã dùng",
+     "Kiểm tra SĐT báo cáo",
+     "Rà soát số điện thoại, mã nhân viên trước khi gửi",
+     "`kiem_tra_sdt_bao_cao.py`, `tra_cuu_ktv_sdt_telegram.py`",
+     "Tránh gửi nhầm người"
+    ],
+    [
+     "93",
+     "🟢 Đã dùng",
+     "Quét token bị thu hồi",
+     "Tìm token Google, Drive đã mất quyền",
+     "`bao_cao_token_drive_bi_thu_hoi.py`",
+     "Chạy lại khi báo lỗi đăng nhập"
+    ],
+    [
+     "94",
+     "🟢 Đã dùng",
+     "Chặn key bí mật lên GitHub",
+     "Danh sách tệp nhạy cảm không được đẩy lên",
+     "`.gitignore`, `SECRETS_INDEX.md`",
+     "Kiểm tra trước mỗi lần commit"
+    ],
+    [
+     "95",
+     "🟢 Đã dùng",
+     "Phân quyền Writer và Viewer",
+     "Cấp quyền chỉnh sửa, chỉ xem cho từng Gmail",
+     "`share_reports_edit.py`, `_upgrade_writer.py`",
+     "Chia sẻ cho mọi Gmail trong danh sách"
+    ],
+    [
+     "96",
+     "🟢 Đã dùng",
+     "Đối chiếu chéo chỉ mục và Sheet",
+     "So chỉ mục chức năng với checklist thực tế",
+     "`python chuc_nang_index.py --doi-chieu-sheet`",
+     "Chạy định kỳ mỗi tháng"
+    ],
+    [
+     "97",
+     "🟢 Đã dùng",
+     "Kiểm tra tiến độ 100%",
+     "Xem nhiệm vụ nào còn bước chưa xong",
+     "`python checklist_manager.py list`",
+     "Dùng trước khi báo cáo hoàn thành"
+    ],
+    [
+     "98",
+     "🟢 Đã dùng",
+     "Ghi nhật ký và lỗi",
+     "Lưu lỗi chạy bot, kết quả gửi để tra cứu",
+     "`logs/`, `bao_cao_len_ca_gui_results.json`, `migration_report.json`",
+     "Xóa log cũ khi quá lớn"
+    ],
+    [
+     "99",
+     "🟢 Đã dùng",
+     "Nâng cấp checklist định kỳ",
+     "Tự bổ sung mục mới vào checklist theo kỳ",
+     "`nang_cap_checklist_dinh_ky.py`",
+     "Chạy cùng việc hằng tuần"
+    ],
+    [
+     "100",
+     "🟢 Đã dùng",
+     "Tổng hợp và gợi ý Kaizen",
+     "Tổng quan mọi báo cáo và 5 câu hỏi cải tiến tiếp",
+     "`overview_reports.py`, mục 5 câu hỏi gợi ý",
+     "Mỗi lần tốt hơn một chút"
+    ]
+   ],
+   "ghi_chu": "Tổng tab này: 20 nhóm công cụ",
+   "ten": "E_Nhan_Su_Bao_Mat",
+   "gid": 400689728
+  },
+  {
+   "kieu": "bang",
+   "tieu_de": "",
+   "cot": [
+    "STT",
+    "Màu",
+    "Ý nghĩa",
+    "Ví dụ trong báo cáo này",
+    "Số nhóm"
+   ],
+   "dong": [
+    [
+     "1",
+     "🟢 Xanh lá",
+     "Đã hoàn thành, ổn định, đang dùng",
+     "Nhóm đọc tệp, nhóm Google Sheets API",
+     "90"
+    ],
+    [
+     "2",
+     "🟡 Vàng",
+     "Lưu ý, cần kiểm tra, thiếu cấu hình",
+     "Nhóm đọc trang web bằng fetch cần cấp quyền tên miền",
+     "5"
+    ],
+    [
+     "3",
+     "🟣 Tím",
+     "Kế hoạch, gợi ý (Kaizen và Lean MVP)",
+     "Nhóm Cloud Scheduler chạy báo cáo cả khi tắt máy",
+     "4"
+    ],
+    [
+     "4",
+     "🔴 Đỏ",
+     "Cảnh báo, lỗi, việc gấp",
+     "Nhóm xóa tệp và thư mục, không khôi phục",
+     "1"
+    ],
+    [
+     "5",
+     "🟠 Cam",
+     "Hành động đang làm, bước tiếp theo",
+     "Chưa có nhóm nào trong lần xuất này",
+     "0"
+    ],
+    [
+     "6",
+     "🔵 Xanh dương",
+     "Thông tin, dữ liệu, tham số",
+     "Chưa có nhóm nào trong lần xuất này",
+     "0"
+    ],
+    [
+     "7",
+     "🟤 Nâu",
+     "Dữ liệu, tệp, đường dẫn",
+     "Chưa có nhóm nào trong lần xuất này",
+     "0"
+    ]
+   ],
+   "ten": "Bang_Mau_7_Mau",
+   "gid": 659114387
+  },
+  {
+   "kieu": "bang",
+   "tieu_de": "",
+   "cot": [
+    "Thứ tự",
+    "Dụng cụ nên dùng ngay",
+    "Việc làm trong 1 buổi",
+    "Kết quả thấy được"
+   ],
+   "dong": [
+    [
+     "1",
+     "Skill bao-cao-bang-dep",
+     "Gọi skill mỗi khi làm bảng báo cáo mới",
+     "Bảng 7 màu đúng chuẩn chỉ trong một bước"
+    ],
+    [
+     "2",
+     "Agent phụ (spawn_agent)",
+     "Giao một việc độc lập cho agent phụ làm song song",
+     "Việc lớn xong nhanh hơn, kiểm tra chéo được"
+    ],
+    [
+     "3",
+     "Đối chiếu chỉ mục và Sheet",
+     "Chạy `python chuc_nang_index.py --doi-chieu-sheet`",
+     "Không bỏ sót nhiệm vụ nào giữa chỉ mục và checklist"
+    ],
+    [
+     "4",
+     "Cloud Scheduler (gợi ý)",
+     "Tạo một lịch chạy báo cáo 7 giờ sáng",
+     "Báo cáo vẫn chạy dù laptop tắt máy"
+    ],
+    [
+     "5",
+     "Tổng quan báo cáo",
+     "Chạy `python overview_reports.py` sau khi xuất báo cáo",
+     "Mở một liên kết là thấy mọi báo cáo"
+    ]
+   ],
+   "ten": "MVP_5_Dung_Cu",
+   "gid": 937974380
+  },
+  {
+   "kieu": "bang",
+   "tieu_de": "",
+   "cot": [
+    "STT",
+    "Khái niệm",
+    "Ví dụ đời thường"
+   ],
+   "dong": [
+    [
+     "1",
+     "Công cụ (tool)",
+     "Đồ dùng trong cặp sách: kéo, keo, thước; mỗi món làm một việc"
+    ],
+    [
+     "2",
+     "Chọn đúng công cụ",
+     "Cắt giấy thì lấy kéo, không lấy búa đập con ốc"
+    ],
+    [
+     "3",
+     "Báo cáo 100 nhóm công cụ",
+     "Tấm bảng chỉ dẫn toàn bộ hộp đồ nghề dán lên tường"
+    ],
+    [
+     "4",
+     "Mức độ 7 màu",
+     "Đèn xanh đi tiếp, đèn vàng chú ý, đèn đỏ dừng lại"
+    ],
+    [
+     "5",
+     "Agent phụ",
+     "Nhờ bạn cùng bàn làm giúp một phần bài, xong kiểm tra lại"
+    ],
+    [
+     "6",
+     "Bảo mật key",
+     "Không dán mật khẩu tủ đồ lên cửa lớp"
+    ]
+   ],
+   "ten": "Vi_Du_Doi_Thuong",
+   "gid": 748771766
+  },
+  {
+   "kieu": "bang",
+   "tieu_de": "",
+   "cot": [
+    "STT",
+    "Câu hỏi / gợi ý tiếp theo",
+    "Mục tiêu"
+   ],
+   "dong": [
+    [
+     "1",
+     "Đưa báo cáo 100 nhóm công cụ lên website màu đỏ EQVN?",
+     "Mỗi Sheet một website, xem trên điện thoại"
+    ],
+    [
+     "2",
+     "Chọn 1 trong 4 nhóm gợi ý (OCR, đọc văn bản thành giọng nói, Cloud Scheduler, agent phụ) để làm thử?",
+     "Lean MVP: chọn mảnh nhỏ có giá trị ngay"
+    ],
+    [
+     "3",
+     "Thêm cột Có cần API key không vào báo cáo?",
+     "Biết ngay dụng cụ nào chạy miễn phí"
+    ],
+    [
+     "4",
+     "Đưa 100 nhóm này vào CHUC_NANG_INDEX.md hay giữ riêng?",
+     "Kaizen: tra cứu thống nhất một chỗ"
+    ],
+    [
+     "5",
+     "Chạy lại báo cáo mỗi tháng để cập nhật trạng thái mới?",
+     "Kaizen: danh mục luôn đúng thực tế"
+    ]
+   ],
+   "ten": "5_Cau_Hoi_Goi_Y",
+   "gid": 970372327
+  }
+ ]
+}
