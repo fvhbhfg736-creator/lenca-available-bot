@@ -860,7 +860,10 @@ class HealthHandler(BaseHTTPRequestHandler):
                              "/api/meta-quang-cao",
                              "/tin-nhan-telegram", "/tin-nhan",
                              "/tin-nhan-24h", "/tin-nhan-dien-thoai",
-                             "/api/tin-nhan-telegram")
+                             "/api/tin-nhan-telegram",
+                             "/100-nhom-cong-cu", "/nhom-cong-cu",
+                             "/cong-cu", "/100-cong-cu",
+                             "/api/100-nhom-cong-cu")
                 or path.startswith(("/bao-cao/", "/api/bao-cao/",
                                     "/anh/", "/anh-tg/", "/nhac/",
                                     "/cham-diem-quy-trinh/",
@@ -876,7 +879,9 @@ class HealthHandler(BaseHTTPRequestHandler):
                                     "/meta-quang-cao/",
                                     "/api/meta-quang-cao/",
                                     "/tin-nhan-telegram/",
-                                    "/api/tin-nhan-telegram/"))):
+                                    "/api/tin-nhan-telegram/",
+                                    "/100-nhom-cong-cu/",
+                                    "/api/100-nhom-cong-cu/"))):
             try:
                 from web_bao_cao import xu_ly
                 if xu_ly(self, parsed):
@@ -900,6 +905,7 @@ class HealthHandler(BaseHTTPRequestHandler):
             "meta_trang": "/meta-trang",
             "meta_quang_cao": "/meta-quang-cao",
             "tin_nhan_telegram": "/tin-nhan-telegram",
+            "nhom_cong_cu": "/100-nhom-cong-cu",
             "uptime_seconds": int(time.monotonic() - THOI_DIEM_BAT_DAU),
             "started_at": KHOI_TAO_LUC.isoformat(timespec="seconds"),
         }, ensure_ascii=False).encode("utf-8")
