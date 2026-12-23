@@ -1,0 +1,532 @@
+{
+  "nguon": {
+    "ten": "Meta Ad Center — Tất cả quảng cáo",
+    "trang": "Đào Clark - 修车 克拉克",
+    "id_trang": "61592601392427",
+    "so_quang_cao_hop_le": 22,
+    "so_quang_cao_tren_trang": 22,
+    "tep_nguon": "(4) Đào Clark - 修车 克拉克 _ Facebook.html",
+    "xuat_luc": "23/12/2026 21:37"
+  },
+  "tong_quan": {
+    "so_quang_cao": 22,
+    "tong_chi_tieu": 4553.56,
+    "tong_luot_xem": 25977,
+    "tong_nguoi_tiep_can": 16499,
+    "tong_tro_chuyen": 75,
+    "so_quang_cao_co_tro_chuyen": 14,
+    "chi_phi_moi_tro_chuyen": 60.71,
+    "cpm_tb": 175.29,
+    "chi_phi_moi_1000_tiep_can": 275.99,
+    "ty_le_tro_chuyen_tren_xem": 0.29,
+    "ngan_sach_ngay": [
+      62.03,
+      65.0
+    ],
+    "tb_chi_tieu_moi_quang_cao": 206.98
+  },
+  "theo_trang_thai": [
+    {
+      "trang_thai": "Đang hoạt động",
+      "so_quang_cao": 8,
+      "chi_tieu": 2433.77,
+      "ty_le_chi_tieu": 53.4,
+      "luot_xem": 13293,
+      "nguoi_tiep_can": 7779,
+      "tro_chuyen": 34
+    },
+    {
+      "trang_thai": "Đã tạm dừng",
+      "so_quang_cao": 8,
+      "chi_tieu": 620.8,
+      "ty_le_chi_tieu": 13.6,
+      "luot_xem": 4535,
+      "nguoi_tiep_can": 3134,
+      "tro_chuyen": 12
+    },
+    {
+      "trang_thai": "Bị từ chối",
+      "so_quang_cao": 6,
+      "chi_tieu": 1498.99,
+      "ty_le_chi_tieu": 32.9,
+      "luot_xem": 8149,
+      "nguoi_tiep_can": 5586,
+      "tro_chuyen": 29
+    }
+  ],
+  "theo_ngay": [
+    {
+      "ngay": "29/07/2026",
+      "so_quang_cao": 5,
+      "chi_tieu": 353.84,
+      "luot_xem": 2654,
+      "nguoi_tiep_can": 1751,
+      "tro_chuyen": 1
+    },
+    {
+      "ngay": "01/08/2026",
+      "so_quang_cao": 2,
+      "chi_tieu": 181.87,
+      "luot_xem": 1487,
+      "nguoi_tiep_can": 1046,
+      "tro_chuyen": 3
+    },
+    {
+      "ngay": "10/12/2026",
+      "so_quang_cao": 1,
+      "chi_tieu": 228.68,
+      "luot_xem": 1536,
+      "nguoi_tiep_can": 895,
+      "tro_chuyen": 2
+    },
+    {
+      "ngay": "12/12/2026",
+      "so_quang_cao": 4,
+      "chi_tieu": 1615.43,
+      "luot_xem": 9381,
+      "nguoi_tiep_can": 5614,
+      "tro_chuyen": 23
+    },
+    {
+      "ngay": "13/12/2026",
+      "so_quang_cao": 5,
+      "chi_tieu": 1891.82,
+      "luot_xem": 10305,
+      "nguoi_tiep_can": 6797,
+      "tro_chuyen": 37
+    },
+    {
+      "ngay": "17/12/2026",
+      "so_quang_cao": 5,
+      "chi_tieu": 281.92,
+      "luot_xem": 614,
+      "nguoi_tiep_can": 396,
+      "tro_chuyen": 9
+    }
+  ],
+  "theo_noi_dung": [
+    {
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "so_quang_cao": 13,
+      "chi_tieu": 3519.43,
+      "luot_xem": 19022,
+      "nguoi_tiep_can": 11832,
+      "tro_chuyen": 67
+    },
+    {
+      "noi_dung": "(không có nội dung)",
+      "so_quang_cao": 7,
+      "chi_tieu": 535.71,
+      "luot_xem": 4141,
+      "nguoi_tiep_can": 2797,
+      "tro_chuyen": 4
+    },
+    {
+      "noi_dung": "🇨🇳🇻🇳Tele 小飞机 : https://t.me/xiuche_gaigoi2025",
+      "so_quang_cao": 2,
+      "chi_tieu": 498.42,
+      "luot_xem": 2814,
+      "nguoi_tiep_can": 1870,
+      "tro_chuyen": 4
+    }
+  ],
+  "top_chi": [
+    {
+      "trang_thai": "Đang hoạt động",
+      "ngay": "12/12/2026",
+      "ngay_goc": "Dec 12",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 3397,
+      "nguoi_tiep_can": 2111,
+      "tro_chuyen": 5,
+      "chi_tieu": 580.65,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đang hoạt động",
+      "ngay": "12/12/2026",
+      "ngay_goc": "Dec 12",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 3683,
+      "nguoi_tiep_can": 1775,
+      "tro_chuyen": 7,
+      "chi_tieu": 574.23,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đang hoạt động",
+      "ngay": "13/12/2026",
+      "ngay_goc": "Dec 13",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 3253,
+      "nguoi_tiep_can": 2130,
+      "tro_chuyen": 12,
+      "chi_tieu": 555.78,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đang hoạt động",
+      "ngay": "13/12/2026",
+      "ngay_goc": "Dec 13",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 2740,
+      "nguoi_tiep_can": 1704,
+      "tro_chuyen": 9,
+      "chi_tieu": 526.28,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Bị từ chối",
+      "ngay": "13/12/2026",
+      "ngay_goc": "Dec 13",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 2454,
+      "nguoi_tiep_can": 1646,
+      "tro_chuyen": 10,
+      "chi_tieu": 457.36,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Bị từ chối",
+      "ngay": "13/12/2026",
+      "ngay_goc": "Dec 13",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 1641,
+      "nguoi_tiep_can": 1126,
+      "tro_chuyen": 4,
+      "chi_tieu": 318.6,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Bị từ chối",
+      "ngay": "12/12/2026",
+      "ngay_goc": "Dec 12",
+      "noi_dung": "🇨🇳🇻🇳Tele 小飞机 : https://t.me/xiuche_gaigoi2025",
+      "kenh_telegram": "xiuche_gaigoi2025",
+      "luot_xem": 1278,
+      "nguoi_tiep_can": 975,
+      "tro_chuyen": 2,
+      "chi_tieu": 269.74,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Bị từ chối",
+      "ngay": "10/12/2026",
+      "ngay_goc": "Dec 10",
+      "noi_dung": "🇨🇳🇻🇳Tele 小飞机 : https://t.me/xiuche_gaigoi2025",
+      "kenh_telegram": "xiuche_gaigoi2025",
+      "luot_xem": 1536,
+      "nguoi_tiep_can": 895,
+      "tro_chuyen": 2,
+      "chi_tieu": 228.68,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Bị từ chối",
+      "ngay": "12/12/2026",
+      "ngay_goc": "Dec 12",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 1023,
+      "nguoi_tiep_can": 753,
+      "tro_chuyen": 9,
+      "chi_tieu": 190.81,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đã tạm dừng",
+      "ngay": "29/07/2026",
+      "ngay_goc": "Jul 29",
+      "noi_dung": "",
+      "kenh_telegram": "",
+      "luot_xem": 1125,
+      "nguoi_tiep_can": 791,
+      "tro_chuyen": 1,
+      "chi_tieu": 158.23,
+      "ngan_sach_ngay": 62.03
+    }
+  ],
+  "nhan_xet": [
+    "Có 22 quảng cáo mục tiêu Tin nhắn, tổng chi tiêu 4.553,56 PHP, tổng 25.977 lượt xem và 16.499 người tiếp cận.",
+    "Có 75 lượt bắt đầu cuộc trò chuyện qua tin nhắn (tỷ lệ 0.29% trên lượt xem); chi phí trung bình 60,71 PHP mỗi cuộc trò chuyện.",
+    "CPM trung bình 175,29 PHP / 1.000 lượt xem; chi phí mỗi 1.000 người tiếp cận 275,99 PHP.",
+    "Ngân sách mỗi ngày đã đặt: 62,03 PHP, 65,00 PHP — nhiều quảng cáo cùng chạy nên chi tiêu cộng dồn.",
+    "🟡 8 quảng cáo đã tạm dừng, tổng chi 620,80 PHP; trong đó có 7 quảng cáo không có nội dung hiển thị (từ tháng 7–8).",
+    "🔴 Có 6 quảng cáo bị từ chối, đã chi 1.498,99 PHP — cần xem lý do trong Trình quản lý quảng cáo và sửa nội dung trước khi chạy lại.",
+    "Ngày chi nhiều nhất: 13/12/2026 — 1.891,82 PHP cho 5 quảng cáo.",
+    "Nội dung chi nhiều nhất: ✅Telegram : https://t.me/manila_xiuche2026 — 3.519,43 PHP, 67 cuộc trò chuyện.",
+    "Lưu ý: trang chỉ hiển thị mục tiêu Tin nhắn; chưa có dữ liệu ngân sách tổng hay thời gian chạy chính xác của từng quảng cáo."
+  ],
+  "quang_cao": [
+    {
+      "trang_thai": "Đã tạm dừng",
+      "ngay": "17/12/2026",
+      "ngay_goc": "Dec 17",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 394,
+      "nguoi_tiep_can": 337,
+      "tro_chuyen": 8,
+      "chi_tieu": 85.09,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đang hoạt động",
+      "ngay": "17/12/2026",
+      "ngay_goc": "Dec 17",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 73,
+      "nguoi_tiep_can": 16,
+      "tro_chuyen": 0,
+      "chi_tieu": 63.37,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đang hoạt động",
+      "ngay": "17/12/2026",
+      "ngay_goc": "Dec 17",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 47,
+      "nguoi_tiep_can": 11,
+      "tro_chuyen": 0,
+      "chi_tieu": 33.43,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đang hoạt động",
+      "ngay": "17/12/2026",
+      "ngay_goc": "Dec 17",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 69,
+      "nguoi_tiep_can": 19,
+      "tro_chuyen": 1,
+      "chi_tieu": 54.85,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đang hoạt động",
+      "ngay": "17/12/2026",
+      "ngay_goc": "Dec 17",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 31,
+      "nguoi_tiep_can": 13,
+      "tro_chuyen": 0,
+      "chi_tieu": 45.18,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Bị từ chối",
+      "ngay": "13/12/2026",
+      "ngay_goc": "Dec 13",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 1641,
+      "nguoi_tiep_can": 1126,
+      "tro_chuyen": 4,
+      "chi_tieu": 318.6,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đang hoạt động",
+      "ngay": "13/12/2026",
+      "ngay_goc": "Dec 13",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 2740,
+      "nguoi_tiep_can": 1704,
+      "tro_chuyen": 9,
+      "chi_tieu": 526.28,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đang hoạt động",
+      "ngay": "13/12/2026",
+      "ngay_goc": "Dec 13",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 3253,
+      "nguoi_tiep_can": 2130,
+      "tro_chuyen": 12,
+      "chi_tieu": 555.78,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Bị từ chối",
+      "ngay": "13/12/2026",
+      "ngay_goc": "Dec 13",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 2454,
+      "nguoi_tiep_can": 1646,
+      "tro_chuyen": 10,
+      "chi_tieu": 457.36,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Bị từ chối",
+      "ngay": "13/12/2026",
+      "ngay_goc": "Dec 13",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 217,
+      "nguoi_tiep_can": 191,
+      "tro_chuyen": 2,
+      "chi_tieu": 33.8,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Bị từ chối",
+      "ngay": "12/12/2026",
+      "ngay_goc": "Dec 12",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 1023,
+      "nguoi_tiep_can": 753,
+      "tro_chuyen": 9,
+      "chi_tieu": 190.81,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đang hoạt động",
+      "ngay": "12/12/2026",
+      "ngay_goc": "Dec 12",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 3683,
+      "nguoi_tiep_can": 1775,
+      "tro_chuyen": 7,
+      "chi_tieu": 574.23,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đang hoạt động",
+      "ngay": "12/12/2026",
+      "ngay_goc": "Dec 12",
+      "noi_dung": "✅Telegram : https://t.me/manila_xiuche2026",
+      "kenh_telegram": "manila_xiuche2026",
+      "luot_xem": 3397,
+      "nguoi_tiep_can": 2111,
+      "tro_chuyen": 5,
+      "chi_tieu": 580.65,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Bị từ chối",
+      "ngay": "12/12/2026",
+      "ngay_goc": "Dec 12",
+      "noi_dung": "🇨🇳🇻🇳Tele 小飞机 : https://t.me/xiuche_gaigoi2025",
+      "kenh_telegram": "xiuche_gaigoi2025",
+      "luot_xem": 1278,
+      "nguoi_tiep_can": 975,
+      "tro_chuyen": 2,
+      "chi_tieu": 269.74,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Bị từ chối",
+      "ngay": "10/12/2026",
+      "ngay_goc": "Dec 10",
+      "noi_dung": "🇨🇳🇻🇳Tele 小飞机 : https://t.me/xiuche_gaigoi2025",
+      "kenh_telegram": "xiuche_gaigoi2025",
+      "luot_xem": 1536,
+      "nguoi_tiep_can": 895,
+      "tro_chuyen": 2,
+      "chi_tieu": 228.68,
+      "ngan_sach_ngay": 65.0
+    },
+    {
+      "trang_thai": "Đã tạm dừng",
+      "ngay": "01/08/2026",
+      "ngay_goc": "Aug 1",
+      "noi_dung": "",
+      "kenh_telegram": "",
+      "luot_xem": 767,
+      "nguoi_tiep_can": 556,
+      "tro_chuyen": 0,
+      "chi_tieu": 87.68,
+      "ngan_sach_ngay": 62.03
+    },
+    {
+      "trang_thai": "Đã tạm dừng",
+      "ngay": "01/08/2026",
+      "ngay_goc": "Aug 1",
+      "noi_dung": "",
+      "kenh_telegram": "",
+      "luot_xem": 720,
+      "nguoi_tiep_can": 490,
+      "tro_chuyen": 3,
+      "chi_tieu": 94.19,
+      "ngan_sach_ngay": 62.03
+    },
+    {
+      "trang_thai": "Đã tạm dừng",
+      "ngay": "29/07/2026",
+      "ngay_goc": "Jul 29",
+      "noi_dung": "",
+      "kenh_telegram": "",
+      "luot_xem": 1125,
+      "nguoi_tiep_can": 791,
+      "tro_chuyen": 1,
+      "chi_tieu": 158.23,
+      "ngan_sach_ngay": 62.03
+    },
+    {
+      "trang_thai": "Đã tạm dừng",
+      "ngay": "29/07/2026",
+      "ngay_goc": "Jul 29",
+      "noi_dung": "",
+      "kenh_telegram": "",
+      "luot_xem": 1327,
+      "nguoi_tiep_can": 811,
+      "tro_chuyen": 0,
+      "chi_tieu": 155.04,
+      "ngan_sach_ngay": 62.03
+    },
+    {
+      "trang_thai": "Đã tạm dừng",
+      "ngay": "29/07/2026",
+      "ngay_goc": "Jul 29",
+      "noi_dung": "",
+      "kenh_telegram": "",
+      "luot_xem": 58,
+      "nguoi_tiep_can": 40,
+      "tro_chuyen": 0,
+      "chi_tieu": 11.12,
+      "ngan_sach_ngay": 62.03
+    },
+    {
+      "trang_thai": "Đã tạm dừng",
+      "ngay": "29/07/2026",
+      "ngay_goc": "Jul 29",
+      "noi_dung": "",
+      "kenh_telegram": "",
+      "luot_xem": 79,
+      "nguoi_tiep_can": 61,
+      "tro_chuyen": 0,
+      "chi_tieu": 13.5,
+      "ngan_sach_ngay": 62.03
+    },
+    {
+      "trang_thai": "Đã tạm dừng",
+      "ngay": "29/07/2026",
+      "ngay_goc": "Jul 29",
+      "noi_dung": "",
+      "kenh_telegram": "",
+      "luot_xem": 65,
+      "nguoi_tiep_can": 48,
+      "tro_chuyen": 0,
+      "chi_tieu": 15.95,
+      "ngan_sach_ngay": 62.03
+    }
+  ]
+}
