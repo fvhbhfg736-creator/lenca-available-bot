@@ -68,6 +68,7 @@ WEB_T = {
         "nav_photos": "📸 Có ảnh", "nav_search": "🔎 Tra cứu mã",
         "nav_cham_diem": "📊 Chấm điểm quy trình",
         "nav_kenh": "📡 Phân tích kênh Telegram",
+        "nav_meta": "💳 Thanh toán Meta",
         "refresh": "↻ Làm mới",
         "foot": "🔒 Liên kết riêng tư — vui lòng không chia sẻ công khai.",
         "cskh": "💬 Liên hệ CSKH",
@@ -185,6 +186,7 @@ WEB_T = {
         "nav_photos": "📸 Photos", "nav_search": "🔎 Search code",
         "nav_cham_diem": "📊 Process scoring",
         "nav_kenh": "📡 Telegram channel analysis",
+        "nav_meta": "💳 Meta payments",
         "refresh": "↻ Refresh",
         "foot": "🔒 Private link — please do not share publicly.",
         "cskh": "💬 Contact support",
@@ -302,6 +304,7 @@ WEB_T = {
         "nav_photos": "📸 有照片", "nav_search": "🔎 查询编号",
         "nav_cham_diem": "📊 流程评分",
         "nav_kenh": "📡 Telegram 频道分析",
+        "nav_meta": "💳 Meta 支付",
         "refresh": "↻ 刷新",
         "foot": "🔒 私人链接 — 请勿公开分享。",
         "cskh": "💬 联系客服",
@@ -419,6 +422,7 @@ WEB_T = {
         "nav_photos": "📸 사진", "nav_search": "🔎 번호 조회",
         "nav_cham_diem": "📊 과정 점수",
         "nav_kenh": "📡 Telegram 채널 분석",
+        "nav_meta": "💳 Meta 결제",
         "refresh": "↻ 새로고침",
         "foot": "🔒 비공개 링크 — 공개적으로 공유하지 마세요.",
         "cskh": "💬 고객센터",
@@ -565,6 +569,7 @@ def _thanh_tren(active: str, lang: str, url_fn, refresh_url: str) -> str:
         ("search", "/bao-cao", "nav_search"),
         ("cham_diem", "/cham-diem-quy-trinh", "nav_cham_diem"),
         ("kenh", "/phan-tich-kenh", "nav_kenh"),
+        ("meta", "/meta-thanh-toan", "nav_meta"),
         ("saved", "/bao-cao/da-luu", "nav_saved"),
     ]
     links = []
@@ -2998,6 +3003,13 @@ def xu_ly(handler, parsed) -> bool:
     try:
         import web_phan_tich_kenh
         if web_phan_tich_kenh.xu_ly(handler, parsed):
+            return True
+    except Exception:  # noqa: BLE001
+        traceback.print_exc()
+
+    try:
+        import web_meta_thanh_toan
+        if web_meta_thanh_toan.xu_ly(handler, parsed):
             return True
     except Exception:  # noqa: BLE001
         traceback.print_exc()
