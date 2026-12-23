@@ -1,0 +1,1077 @@
+{
+  "nguon": {
+    "ten": "Meta Business Suite — Hoạt động thanh toán",
+    "tai_khoan": "Johnson Isabella",
+    "id_tai_khoan": "876654801816624",
+    "so_du_tra_truoc": 0.01,
+    "tien_te": "PHP",
+    "tu_ngay": "28/01/2026",
+    "den_ngay": "23/12/2026",
+    "so_giao_dich": 76,
+    "tep_nguon": "Meta Business Suite.html",
+    "xuat_luc": "23/12/2026 14:37"
+  },
+  "tong_quan": {
+    "chi_quang_cao": 8230.29,
+    "so_lan_chi": 54,
+    "trung_binh_moi_lan_chi": 152.41,
+    "nap_thanh_cong": 8239.38,
+    "so_lan_nap": 17,
+    "that_bai": 9156.01,
+    "so_lan_that_bai": 5,
+    "tong_giao_dich": 76,
+    "chenh_lech_nap_chi": 9.09,
+    "ty_le_nap_tren_chi": 100.1,
+    "so_du_hien_tai": 0.01,
+    "so_ngay_co_chi": 54,
+    "tb_chi_moi_ngay_co_chi": 152.41
+  },
+  "theo_thang": [
+    {
+      "thang": "2026-01",
+      "chi_quang_cao": 0.0,
+      "nap_thanh_cong": 270.0,
+      "that_bai": 0.0,
+      "so_giao_dich": 1,
+      "so_ngay_co_chi": 0,
+      "tong_phat_sinh": 270.0
+    },
+    {
+      "thang": "2026-05",
+      "chi_quang_cao": 339.37,
+      "nap_thanh_cong": 69.38,
+      "that_bai": 519.38,
+      "so_giao_dich": 9,
+      "so_ngay_co_chi": 6,
+      "tong_phat_sinh": 928.13
+    },
+    {
+      "thang": "2026-06",
+      "chi_quang_cao": 1399.35,
+      "nap_thanh_cong": 1600.0,
+      "that_bai": 0.0,
+      "so_giao_dich": 17,
+      "so_ngay_co_chi": 14,
+      "tong_phat_sinh": 2999.35
+    },
+    {
+      "thang": "2026-07",
+      "chi_quang_cao": 1539.19,
+      "nap_thanh_cong": 1800.0,
+      "that_bai": 0.0,
+      "so_giao_dich": 20,
+      "so_ngay_co_chi": 17,
+      "tong_phat_sinh": 3339.19
+    },
+    {
+      "thang": "2026-08",
+      "chi_quang_cao": 461.44,
+      "nap_thanh_cong": 0.0,
+      "that_bai": 0.0,
+      "so_giao_dich": 5,
+      "so_ngay_co_chi": 5,
+      "tong_phat_sinh": 461.44
+    },
+    {
+      "thang": "2026-12",
+      "chi_quang_cao": 4490.94,
+      "nap_thanh_cong": 4500.0,
+      "that_bai": 8636.63,
+      "so_giao_dich": 24,
+      "so_ngay_co_chi": 12,
+      "tong_phat_sinh": 17627.57
+    }
+  ],
+  "theo_phuong_thuc": [
+    {
+      "phuong_thuc": "Số dư trả trước",
+      "so_giao_dich": 54,
+      "chi_quang_cao": 8230.29,
+      "nap_thanh_cong": 0.0,
+      "that_bai": 0.0,
+      "tong": 8230.29,
+      "ty_trong": 32.1
+    },
+    {
+      "phuong_thuc": "GCash",
+      "so_giao_dich": 12,
+      "chi_quang_cao": 0.0,
+      "nap_thanh_cong": 6400.0,
+      "that_bai": 0.0,
+      "tong": 6400.0,
+      "ty_trong": 25.0
+    },
+    {
+      "phuong_thuc": "QRPh",
+      "so_giao_dich": 7,
+      "chi_quang_cao": 0.0,
+      "nap_thanh_cong": 1569.38,
+      "that_bai": 8156.01,
+      "tong": 9725.39,
+      "ty_trong": 38.0
+    },
+    {
+      "phuong_thuc": "PayMaya Wallet",
+      "so_giao_dich": 2,
+      "chi_quang_cao": 0.0,
+      "nap_thanh_cong": 270.0,
+      "that_bai": 500.0,
+      "tong": 770.0,
+      "ty_trong": 3.0
+    },
+    {
+      "phuong_thuc": "BPI",
+      "so_giao_dich": 1,
+      "chi_quang_cao": 0.0,
+      "nap_thanh_cong": 0.0,
+      "that_bai": 500.0,
+      "tong": 500.0,
+      "ty_trong": 2.0
+    }
+  ],
+  "theo_trang_thai": [
+    {
+      "trang_thai": "Đã thanh toán",
+      "so_giao_dich": 54,
+      "tong_tien": 8230.29,
+      "ty_le_so_luong": 71.1
+    },
+    {
+      "trang_thai": "Đã nạp tiền",
+      "so_giao_dich": 17,
+      "tong_tien": 8239.38,
+      "ty_le_so_luong": 22.4
+    },
+    {
+      "trang_thai": "Không thành công",
+      "so_giao_dich": 5,
+      "tong_tien": 9156.01,
+      "ty_le_so_luong": 6.6
+    }
+  ],
+  "lon_nhat": [
+    {
+      "ma": "30381577028198482-30363206103368903",
+      "ngay": "19/12/2026",
+      "thang": "2026-12",
+      "so_tien": 7636.63,
+      "loai": "Thất bại",
+      "phuong_thuc": "QRPh",
+      "trang_thai": "Không thành công",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30245826145106902-30189746360714878",
+      "ngay": "16/12/2026",
+      "thang": "2026-12",
+      "so_tien": 687.51,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107114366"
+    },
+    {
+      "ma": "30170907432598771-30058400647182782",
+      "ngay": "15/12/2026",
+      "thang": "2026-12",
+      "so_tien": 603.43,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107108179"
+    },
+    {
+      "ma": "28092744890415049-27927175696971964",
+      "ngay": "29/07/2026",
+      "thang": "2026-07",
+      "so_tien": 600.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27969780242711513-27894963210193218",
+      "ngay": "14/07/2026",
+      "thang": "2026-07",
+      "so_tien": 600.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27939697242386485-27826611373695072",
+      "ngay": "09/07/2026",
+      "thang": "2026-07",
+      "so_tien": 600.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27607071415649065-27733643369658536",
+      "ngay": "24/06/2026",
+      "thang": "2026-06",
+      "so_tien": 600.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30148185524870960-30285379707818213",
+      "ngay": "20/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.9,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107138979"
+    },
+    {
+      "ma": "30344966118526233-30344966705192841",
+      "ngay": "22/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "QRPh",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30321092564246922-30294814106874773",
+      "ngay": "20/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    }
+  ],
+  "that_bai": [
+    {
+      "ma": "30381577028198482-30363206103368903",
+      "ngay": "19/12/2026",
+      "thang": "2026-12",
+      "so_tien": 7636.63,
+      "loai": "Thất bại",
+      "phuong_thuc": "QRPh",
+      "trang_thai": "Không thành công",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30381583938197791-30137740775915434",
+      "ngay": "19/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Thất bại",
+      "phuong_thuc": "BPI",
+      "trang_thai": "Không thành công",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30114212418268271-30114212831601563",
+      "ngay": "18/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Thất bại",
+      "phuong_thuc": "PayMaya Wallet",
+      "trang_thai": "Không thành công",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27217145504641662-27164982626524615",
+      "ngay": "22/05/2026",
+      "thang": "2026-05",
+      "so_tien": 450.0,
+      "loai": "Thất bại",
+      "phuong_thuc": "QRPh",
+      "trang_thai": "Không thành công",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27217132837976262-27066070539749155",
+      "ngay": "22/05/2026",
+      "thang": "2026-05",
+      "so_tien": 69.38,
+      "loai": "Thất bại",
+      "phuong_thuc": "QRPh",
+      "trang_thai": "Không thành công",
+      "hoa_don": ""
+    }
+  ],
+  "nhan_xet": [
+    "Chi quảng cáo: 8.230,29 ₱ qua 54 lần trừ Số dư trả trước, trung bình 152,41 ₱/lần.",
+    "Nạp tiền thành công: 8.239,38 ₱ qua 17 lần; tỷ lệ nạp/chi đạt 100.1%.",
+    "Có 5 giao dịch KHÔNG thành công, tổng 9.156,01 ₱ — tiền chưa bị trừ. Lớn nhất là 7.636,63 ₱ ngày 19/12/2026 (QRPh).",
+    "Tháng chi nhiều nhất: 2026-12 với 4.490,94 ₱.",
+    "Không có giao dịch nào trong các tháng: 02/2026, 03/2026, 04/2026, 09/2026, 10/2026, 11/2026 — nên kiểm tra lại bộ lọc ngày khi xuất file.",
+    "Phương thức nạp tiền chính: GCash (6.400,00 ₱).",
+    "Số dư trả trước hiển thị: 0,01 ₱; chênh lệch nạp - chi = 9,09 ₱ → cần đối chiếu thêm giao dịch ngoài khoảng ngày đã lọc."
+  ],
+  "giao_dich": [
+    {
+      "ma": "30370334865989362-30365124816510363",
+      "ngay": "23/12/2026",
+      "thang": "2026-12",
+      "so_tien": 490.94,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107156831"
+    },
+    {
+      "ma": "30436827589340092-30418132154542964",
+      "ngay": "22/12/2026",
+      "thang": "2026-12",
+      "so_tien": 496.05,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107151018"
+    },
+    {
+      "ma": "30344966118526233-30344966705192841",
+      "ngay": "22/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "QRPh",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30335485082807674-30302232652799585",
+      "ngay": "21/12/2026",
+      "thang": "2026-12",
+      "so_tien": 3.95,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107145146"
+    },
+    {
+      "ma": "30321092564246922-30294814106874773",
+      "ngay": "20/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30148185524870960-30285379707818213",
+      "ngay": "20/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.9,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107138979"
+    },
+    {
+      "ma": "30300662249623291-30268173116205539",
+      "ngay": "19/12/2026",
+      "thang": "2026-12",
+      "so_tien": 499.09,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107132548"
+    },
+    {
+      "ma": "30291543307201848-30381603888195796",
+      "ngay": "19/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "QRPh",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30381583938197791-30137740775915434",
+      "ngay": "19/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Thất bại",
+      "phuong_thuc": "BPI",
+      "trang_thai": "Không thành công",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30381577028198482-30363206103368903",
+      "ngay": "19/12/2026",
+      "thang": "2026-12",
+      "so_tien": 7636.63,
+      "loai": "Thất bại",
+      "phuong_thuc": "QRPh",
+      "trang_thai": "Không thành công",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30283769777979205-30348426524846861",
+      "ngay": "18/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "QRPh",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30114212418268271-30114212831601563",
+      "ngay": "18/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Thất bại",
+      "phuong_thuc": "PayMaya Wallet",
+      "trang_thai": "Không thành công",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30250087798014071-30282203454802504",
+      "ngay": "18/12/2026",
+      "thang": "2026-12",
+      "so_tien": 314.6,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107126486"
+    },
+    {
+      "ma": "30344966775192841-30256684944021024",
+      "ngay": "17/12/2026",
+      "thang": "2026-12",
+      "so_tien": 304.83,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107120327"
+    },
+    {
+      "ma": "30316279278061586-30316279898061524",
+      "ngay": "16/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30245826145106902-30189746360714878",
+      "ngay": "16/12/2026",
+      "thang": "2026-12",
+      "so_tien": 687.51,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107114366"
+    },
+    {
+      "ma": "30225912403764945-30297819236574257",
+      "ngay": "15/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30170907432598771-30058400647182782",
+      "ngay": "15/12/2026",
+      "thang": "2026-12",
+      "so_tien": 603.43,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107108179"
+    },
+    {
+      "ma": "30210280501994802-30057399213949591",
+      "ngay": "14/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30292131480476371-30049974421358737",
+      "ngay": "14/12/2026",
+      "thang": "2026-12",
+      "so_tien": 447.98,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107103267"
+    },
+    {
+      "ma": "30036083009414546-30268792506143597",
+      "ngay": "13/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "30034067689616077-30034067746282738",
+      "ngay": "13/12/2026",
+      "thang": "2026-12",
+      "so_tien": 53.63,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107097087"
+    },
+    {
+      "ma": "30122035697485945-30161125490243634",
+      "ngay": "12/12/2026",
+      "thang": "2026-12",
+      "so_tien": 88.03,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-107090989"
+    },
+    {
+      "ma": "30139691429053707-30237517695937750",
+      "ngay": "11/12/2026",
+      "thang": "2026-12",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "28141034362252769-28266363299719876",
+      "ngay": "05/08/2026",
+      "thang": "2026-08",
+      "so_tien": 0.01,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106362869"
+    },
+    {
+      "ma": "28014191871603680-28127349503621255",
+      "ngay": "04/08/2026",
+      "thang": "2026-08",
+      "so_tien": 43.94,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106358074"
+    },
+    {
+      "ma": "27993720696984130-28159490143740523",
+      "ngay": "03/08/2026",
+      "thang": "2026-08",
+      "so_tien": 180.04,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106353452"
+    },
+    {
+      "ma": "28131271026562434-28131271123229091",
+      "ngay": "02/08/2026",
+      "thang": "2026-08",
+      "so_tien": 102.93,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106348971"
+    },
+    {
+      "ma": "27969686759387524-28216781231344750",
+      "ngay": "01/08/2026",
+      "thang": "2026-08",
+      "so_tien": 134.52,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106344327"
+    },
+    {
+      "ma": "28052428167780052-28121316724224532",
+      "ngay": "31/07/2026",
+      "thang": "2026-07",
+      "so_tien": 138.56,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106337420"
+    },
+    {
+      "ma": "28092744890415049-27927175696971964",
+      "ngay": "29/07/2026",
+      "thang": "2026-07",
+      "so_tien": 600.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27806089119080623-27940845965604945",
+      "ngay": "19/07/2026",
+      "thang": "2026-07",
+      "so_tien": 0.03,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106279100"
+    },
+    {
+      "ma": "28042076572148551-28042076598815215",
+      "ngay": "18/07/2026",
+      "thang": "2026-07",
+      "so_tien": 42.04,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106273995"
+    },
+    {
+      "ma": "27939411635748372-27916581094698099",
+      "ngay": "17/07/2026",
+      "thang": "2026-07",
+      "so_tien": 162.29,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106268661"
+    },
+    {
+      "ma": "27891562243866650-27904279032594972",
+      "ngay": "16/07/2026",
+      "thang": "2026-07",
+      "so_tien": 186.72,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106263564"
+    },
+    {
+      "ma": "27879603408395867-27981640968192107",
+      "ngay": "15/07/2026",
+      "thang": "2026-07",
+      "so_tien": 208.92,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106258351"
+    },
+    {
+      "ma": "27842941238728747-27970253262664211",
+      "ngay": "14/07/2026",
+      "thang": "2026-07",
+      "so_tien": 0.02,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106253070"
+    },
+    {
+      "ma": "27969780242711513-27894963210193218",
+      "ngay": "14/07/2026",
+      "thang": "2026-07",
+      "so_tien": 600.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27869530759403133-27892252527130950",
+      "ngay": "13/07/2026",
+      "thang": "2026-07",
+      "so_tien": 132.08,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106247667"
+    },
+    {
+      "ma": "27733665979656272-27858649497157926",
+      "ngay": "12/07/2026",
+      "thang": "2026-07",
+      "so_tien": 239.66,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106243110"
+    },
+    {
+      "ma": "27834844519538423-27809405012082370",
+      "ngay": "11/07/2026",
+      "thang": "2026-07",
+      "so_tien": 120.15,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106238402"
+    },
+    {
+      "ma": "27859231417099728-27859231437099726",
+      "ngay": "10/07/2026",
+      "thang": "2026-07",
+      "so_tien": 108.09,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106233285"
+    },
+    {
+      "ma": "27939697242386485-27826611373695072",
+      "ngay": "09/07/2026",
+      "thang": "2026-07",
+      "so_tien": 600.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27847792984910238-27847793094910227",
+      "ngay": "09/07/2026",
+      "thang": "2026-07",
+      "so_tien": 0.01,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106228163"
+    },
+    {
+      "ma": "27642293735460163-27778489151840628",
+      "ngay": "05/07/2026",
+      "thang": "2026-07",
+      "so_tien": 1.31,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106209092"
+    },
+    {
+      "ma": "27727551926934346-27766758479680362",
+      "ngay": "04/07/2026",
+      "thang": "2026-07",
+      "so_tien": 21.32,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106204203"
+    },
+    {
+      "ma": "27867753022914241-27618334914522712",
+      "ngay": "03/07/2026",
+      "thang": "2026-07",
+      "so_tien": 63.35,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106198696"
+    },
+    {
+      "ma": "27742490358773841-27774023875620487",
+      "ngay": "02/07/2026",
+      "thang": "2026-07",
+      "so_tien": 48.16,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106193634"
+    },
+    {
+      "ma": "27593211297035074-27593211350368402",
+      "ngay": "01/07/2026",
+      "thang": "2026-07",
+      "so_tien": 66.48,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106188719"
+    },
+    {
+      "ma": "27580178591671678-27591953233827548",
+      "ngay": "30/06/2026",
+      "thang": "2026-06",
+      "so_tien": 80.1,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106183398"
+    },
+    {
+      "ma": "27704299412592936-27704299429259601",
+      "ngay": "29/06/2026",
+      "thang": "2026-06",
+      "so_tien": 75.0,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106178917"
+    },
+    {
+      "ma": "27723937050629170-27723937077295834",
+      "ngay": "28/06/2026",
+      "thang": "2026-06",
+      "so_tien": 33.58,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106174558"
+    },
+    {
+      "ma": "27693188670370674-27702362606119944",
+      "ngay": "27/06/2026",
+      "thang": "2026-06",
+      "so_tien": 80.51,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106169800"
+    },
+    {
+      "ma": "27680688714954003-27628027153553491",
+      "ngay": "26/06/2026",
+      "thang": "2026-06",
+      "so_tien": 75.15,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106165102"
+    },
+    {
+      "ma": "27530397446649794-27518053731217498",
+      "ngay": "25/06/2026",
+      "thang": "2026-06",
+      "so_tien": 59.15,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106160468"
+    },
+    {
+      "ma": "27607071415649065-27733643369658536",
+      "ngay": "24/06/2026",
+      "thang": "2026-06",
+      "so_tien": 600.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27756469444042600-27730460243310182",
+      "ngay": "24/06/2026",
+      "thang": "2026-06",
+      "so_tien": 63.97,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106156027"
+    },
+    {
+      "ma": "27506472149042324-27717943311228542",
+      "ngay": "23/06/2026",
+      "thang": "2026-06",
+      "so_tien": 73.49,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106151532"
+    },
+    {
+      "ma": "27618981187791426-27481333474889524",
+      "ngay": "22/06/2026",
+      "thang": "2026-06",
+      "so_tien": 79.83,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106146833"
+    },
+    {
+      "ma": "27628281183528087-27481334744889398",
+      "ngay": "21/06/2026",
+      "thang": "2026-06",
+      "so_tien": 63.28,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106142213"
+    },
+    {
+      "ma": "27605940335762175-27468640479492158",
+      "ngay": "20/06/2026",
+      "thang": "2026-06",
+      "so_tien": 62.62,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106137343"
+    },
+    {
+      "ma": "27693258573697021-27612135558475987",
+      "ngay": "19/06/2026",
+      "thang": "2026-06",
+      "so_tien": 64.68,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106132284"
+    },
+    {
+      "ma": "27578897948466414-27526352510387623",
+      "ngay": "18/06/2026",
+      "thang": "2026-06",
+      "so_tien": 87.99,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106127363"
+    },
+    {
+      "ma": "27533792656310279-27423323720690501",
+      "ngay": "16/06/2026",
+      "thang": "2026-06",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27414911874865019-27561772286845644",
+      "ngay": "16/06/2026",
+      "thang": "2026-06",
+      "so_tien": 500.0,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-106117395"
+    },
+    {
+      "ma": "27634533132902899-27522212010801678",
+      "ngay": "14/06/2026",
+      "thang": "2026-06",
+      "so_tien": 500.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "GCash",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27198211439868404-27198211483201733",
+      "ngay": "23/05/2026",
+      "thang": "2026-05",
+      "so_tien": 125.93,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-105996527"
+    },
+    {
+      "ma": "27082363398119870-27238599722496241",
+      "ngay": "22/05/2026",
+      "thang": "2026-05",
+      "so_tien": 69.38,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "QRPh",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27217145504641662-27164982626524615",
+      "ngay": "22/05/2026",
+      "thang": "2026-05",
+      "so_tien": 450.0,
+      "loai": "Thất bại",
+      "phuong_thuc": "QRPh",
+      "trang_thai": "Không thành công",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27217132837976262-27066070539749155",
+      "ngay": "22/05/2026",
+      "thang": "2026-05",
+      "so_tien": 69.38,
+      "loai": "Thất bại",
+      "phuong_thuc": "QRPh",
+      "trang_thai": "Không thành công",
+      "hoa_don": ""
+    },
+    {
+      "ma": "27071477105875171-27060840030272208",
+      "ngay": "10/05/2026",
+      "thang": "2026-05",
+      "so_tien": 21.83,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-105928444"
+    },
+    {
+      "ma": "27138591469163737-26902563052766573",
+      "ngay": "09/05/2026",
+      "thang": "2026-05",
+      "so_tien": 47.41,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-105923229"
+    },
+    {
+      "ma": "26871212782568266-27124970507192500",
+      "ngay": "08/05/2026",
+      "thang": "2026-05",
+      "so_tien": 96.0,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-105917774"
+    },
+    {
+      "ma": "26999569163065968-27081967898159423",
+      "ngay": "07/05/2026",
+      "thang": "2026-05",
+      "so_tien": 44.21,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-105912232"
+    },
+    {
+      "ma": "26844691208553757-27019182581104624",
+      "ngay": "06/05/2026",
+      "thang": "2026-05",
+      "so_tien": 3.99,
+      "loai": "Chi quảng cáo",
+      "phuong_thuc": "Số dư trả trước",
+      "trang_thai": "Đã thanh toán",
+      "hoa_don": "FBADS-625-105907186"
+    },
+    {
+      "ma": "25813484125007810-25935388372817391",
+      "ngay": "29/01/2026",
+      "thang": "2026-01",
+      "so_tien": 270.0,
+      "loai": "Nạp tiền",
+      "phuong_thuc": "PayMaya Wallet",
+      "trang_thai": "Đã nạp tiền",
+      "hoa_don": ""
+    }
+  ]
+}
