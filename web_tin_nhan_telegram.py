@@ -17,7 +17,9 @@ import json
 import os
 import time
 import traceback
+from datetime import datetime, timedelta, timezone
 
+ICT = timezone(timedelta(hours=7))
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 JSON_FILE = os.path.join(BASE_DIR, "du_lieu_tin_nhan_telegram.json")
 
@@ -70,6 +72,8 @@ a:hover{color:var(--primary);text-decoration:underline}
 .muted{color:var(--muted);font-size:13px}
 .note{background:var(--mid);border:1px solid #f0e2a8;border-left:5px solid #c79a00;
   border-radius:12px;padding:10px 14px;margin:10px 0;font-size:13px;color:var(--midtext)}
+.warn{background:var(--bad);border:1px solid #f5c7c7;border-left:5px solid var(--primary2);
+  border-radius:12px;padding:10px 14px;margin:10px 0;font-size:13px;color:var(--badtext);font-weight:600}
 .cd-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
 .cd-table{width:100%;border-collapse:collapse;font-size:13px}
 .cd-table th{background:#faf2f2;color:#7a060c;text-align:left;padding:8px 10px;
@@ -185,6 +189,16 @@ def _nav() -> str:
       <a href="/tin-nhan-telegram">↻ Làm mới</a>
     </div>
   </div>'''
+
+
+def _tuoi_gio(data: dict) -> float:
+    try:
+        moc = datetime.strptime(
+            str(data.get("tao_luc") or ""),
+            "%d/%m/%Y %H:%M:%S").replace(tzinfo=ICT)
+        return (datetime.now(ICT) - moc).total_seconds() / 3600.0
+    except Exception:
+        return 0.0
 
 
 def _link(url: str, nhan: str = "Mở") -> str:
@@ -357,6 +371,12 @@ def _trang(data: dict) -> str:
   </div>'''
 
     sheet_url = nguon.get("sheet_url", "")
+    tuoi = _tuoi_gio(data)
+    canh_bao = ""
+    if tuoi > 36:
+        canh_bao = (
+            f'<div class="warn">🔴 Dữ liệu đã quá {int(tuoi)} giờ chưa cập nhật - '
+            'kiểm tra lại lịch chạy tự động trên máy tính.</div>')
     return f'''<!doctype html>
 <html lang="vi">
 <head>
@@ -375,6 +395,7 @@ def _trang(data: dict) -> str:
   </header>
 
   {stats}
+  {canh_bao}
 
   <div class="note">
     🟡 Chỉ tính <b>tin nhắn riêng nhận vào</b>; tin nhóm và bài kênh được đếm riêng.
