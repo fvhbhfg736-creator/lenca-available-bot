@@ -849,7 +849,12 @@ class HealthHandler(BaseHTTPRequestHandler):
                              "/api/phan-tich-kenh",
                              "/meta-thanh-toan", "/meta",
                              "/thanh-toan-meta", "/hoa-don-meta",
-                             "/api/meta-thanh-toan")
+                             "/api/meta-thanh-toan",
+                             "/meta-video", "/meta-noi-dung",
+                             "/meta-bai-viet", "/meta-bai-dang",
+                             "/meta-trang", "/meta-page",
+                             "/api/meta-video", "/api/meta-bai-viet",
+                             "/api/meta-trang")
                 or path.startswith(("/bao-cao/", "/api/bao-cao/",
                                     "/anh/", "/anh-tg/", "/nhac/",
                                     "/cham-diem-quy-trinh/",
@@ -857,7 +862,11 @@ class HealthHandler(BaseHTTPRequestHandler):
                                     "/phan-tich-kenh/",
                                     "/api/phan-tich-kenh/",
                                     "/meta-thanh-toan/",
-                                    "/api/meta-thanh-toan/"))):
+                                    "/api/meta-thanh-toan/",
+                                    "/meta-video/", "/meta-bai-viet/",
+                                    "/meta-trang/", "/api/meta-video/",
+                                    "/api/meta-bai-viet/",
+                                    "/api/meta-trang/"))):
             try:
                 from web_bao_cao import xu_ly
                 if xu_ly(self, parsed):
@@ -876,6 +885,9 @@ class HealthHandler(BaseHTTPRequestHandler):
             "cham_diem": "/cham-diem-quy-trinh",
             "phan_tich_kenh": "/phan-tich-kenh",
             "meta_thanh_toan": "/meta-thanh-toan",
+            "meta_video": "/meta-video",
+            "meta_bai_viet": "/meta-bai-viet",
+            "meta_trang": "/meta-trang",
             "uptime_seconds": int(time.monotonic() - THOI_DIEM_BAT_DAU),
             "started_at": KHOI_TAO_LUC.isoformat(timespec="seconds"),
         }, ensure_ascii=False).encode("utf-8")
