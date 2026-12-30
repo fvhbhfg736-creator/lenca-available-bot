@@ -841,7 +841,10 @@ class HealthHandler(BaseHTTPRequestHandler):
         if (path in ("/", "/trang-chu", "/home", "/trang-chu-anh",
                     "/album", "/co-anh", "/available",
                     "/len-ca-available", "/available.csv",
-                    "/xuat-available.csv")
+                    "/xuat-available.csv",
+                    "/len-ca-khong-con", "/khong-con",
+                    "/available-khong-con", "/len-ca-khong-con.csv",
+                    "/api/len-ca-khong-con")
                 or path in ("/bao-cao", "/cham-diem-quy-trinh",
                              "/api/cham-diem-quy-trinh",
                              "/phan-tich-kenh", "/kenh-telegram",
@@ -897,6 +900,7 @@ class HealthHandler(BaseHTTPRequestHandler):
             "status": "ok",
             "bot": BOT_USERNAME,
             "report": "/bao-cao",
+            "khong_con": "/len-ca-khong-con",
             "cham_diem": "/cham-diem-quy-trinh",
             "phan_tich_kenh": "/phan-tich-kenh",
             "meta_thanh_toan": "/meta-thanh-toan",
