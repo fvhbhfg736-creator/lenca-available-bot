@@ -1,8 +1,8 @@
 {
- "tao_luc": "30/12/2026 06:00:23",
+ "tao_luc": "31/12/2026 06:00:40",
  "so_gio": 24,
- "tu_luc": "29/12/2026 06:00",
- "den_luc": "30/12/2026 06:00",
+ "tu_luc": "30/12/2026 06:00",
+ "den_luc": "31/12/2026 06:00",
  "nguon": {
   "json": "tmp_tin_nhan_24h_full.json",
   "sheet_url": "https://docs.google.com/spreadsheets/d/1TOpYPI9bUYPpNJbmY_KVXhE4D1Ci4Di_uOv_uw9B_h4/edit?usp=drivesdk",
@@ -10,35 +10,35 @@
  },
  "tong_quan": {
   "so_tai_khoan": 1,
-  "so_tin_rieng": 33,
-  "so_tin_nhom": 1061,
-  "so_bai_kenh": 637,
-  "so_nguoi_nhan": 9,
+  "so_tin_rieng": 72,
+  "so_tin_nhom": 1004,
+  "so_bai_kenh": 670,
+  "so_nguoi_nhan": 13,
   "theo_tai_khoan": [
    {
     "username": "xiuche_gaigoi2025",
-    "tin_rieng": 33,
-    "tin_nhom": 1061,
-    "bai_kenh": 637,
-    "so_nguoi_nhan": 9,
+    "tin_rieng": 72,
+    "tin_nhom": 1004,
+    "bai_kenh": 670,
+    "so_nguoi_nhan": 13,
     "loi": 0
    }
   ]
  },
  "nguoi_gui": [
   {
-   "khoa": "dnd_88888",
+   "khoa": "mayyyyyyex",
    "muc_do": "🟠",
    "nhom_muc_do": "Điều phối",
-   "mo_ta": "Nhân viên điều phối",
-   "nguoi_gui": "196-rosie",
-   "username": "dnd_88888",
+   "mo_ta": "Nhân viên gửi media",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
    "tai_khoan": "@xiuche_gaigoi2025",
-   "so_tin": 3,
-   "tu": "29/12/2026 07:55:55",
-   "den": "29/12/2026 07:57:19",
-   "noi_dung_chinh": "Báo thức dậy, available, di chuyển, hoàn thành, hỏi thanh toán và phản ánh khách.",
-   "link": "https://t.me/dnd_88888/487145"
+   "so_tin": 21,
+   "tu": "30/12/2026 13:47:37",
+   "den": "31/12/2026 02:51:54",
+   "noi_dung_chinh": "Gửi 2 video + 1 ảnh cập nhật.",
+   "link": "https://t.me/mayyyyyyex/487215"
   },
   {
    "khoa": "Gmail_cuatoi_telegram_bot",
@@ -48,11 +48,11 @@
    "nguoi_gui": "☯️Gmail của tôi☯️",
    "username": "Gmail_cuatoi_telegram_bot",
    "tai_khoan": "@xiuche_gaigoi2025",
-   "so_tin": 3,
-   "tu": "29/12/2026 13:24:16",
-   "den": "29/12/2026 23:25:16",
+   "so_tin": 10,
+   "tu": "30/12/2026 09:04:15",
+   "den": "30/12/2026 23:24:15",
    "noi_dung_chinh": "Email mới từ Facebook, TikTok, HeyGen.",
-   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487186"
+   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487202"
   },
   {
    "khoa": "Autopostingbot",
@@ -63,66 +63,38 @@
    "username": "Autopostingbot",
    "tai_khoan": "@xiuche_gaigoi2025",
    "so_tin": 1,
-   "tu": "30/12/2026 00:00:36",
-   "den": "30/12/2026 00:00:36",
+   "tu": "31/12/2026 00:02:47",
+   "den": "31/12/2026 00:02:47",
    "noi_dung_chinh": "Gửi link YouTube.",
-   "link": "https://t.me/Autopostingbot/487195"
+   "link": "https://t.me/Autopostingbot/487360"
   },
   {
-   "khoa": "tro_ly_mcp_abc_bot",
-   "muc_do": "🔵",
-   "nhom_muc_do": "Thông tin",
-   "mo_ta": "Chưa phân loại",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "so_tin": 15,
-   "tu": "29/12/2026 10:23:40",
-   "den": "29/12/2026 11:25:16",
-   "noi_dung_chinh": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487165"
-  },
-  {
-   "khoa": "Samaaawww",
-   "muc_do": "🔵",
-   "nhom_muc_do": "Thông tin",
-   "mo_ta": "Chưa phân loại",
-   "nguoi_gui": "290-Sam-read no reply",
-   "username": "Samaaawww",
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "so_tin": 5,
-   "tu": "29/12/2026 09:31:48",
-   "den": "29/12/2026 09:33:20",
-   "noi_dung_chinh": "",
-   "link": "https://t.me/Samaaawww/487151"
-  },
-  {
-   "khoa": "jeanvvvv",
-   "muc_do": "🔵",
-   "nhom_muc_do": "Thông tin",
-   "mo_ta": "Chưa phân loại",
-   "nguoi_gui": "322-shore pasay",
-   "username": "jeanvvvv",
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "so_tin": 3,
-   "tu": "30/12/2026 05:59:06",
-   "den": "30/12/2026 06:00:02",
-   "noi_dung_chinh": "",
-   "link": "https://t.me/jeanvvvv/487197"
-  },
-  {
-   "khoa": "itsmeliyu",
-   "muc_do": "🔵",
-   "nhom_muc_do": "Thông tin",
-   "mo_ta": "Chưa phân loại",
-   "nguoi_gui": "008-pasay",
-   "username": "itsmeliyu",
+   "khoa": "YTBMusBot",
+   "muc_do": "🟡",
+   "nhom_muc_do": "Lưu ý",
+   "mo_ta": "Bot quảng cáo",
+   "nguoi_gui": "YouTube Music Downloader",
+   "username": "YTBMusBot",
    "tai_khoan": "@xiuche_gaigoi2025",
    "so_tin": 1,
-   "tu": "29/12/2026 21:37:04",
-   "den": "29/12/2026 21:37:04",
+   "tu": "30/12/2026 19:46:00",
+   "den": "30/12/2026 19:46:00",
+   "noi_dung_chinh": "Tin quảng cáo của bot.",
+   "link": "https://t.me/YTBMusBot/487343"
+  },
+  {
+   "khoa": "PhilipOut",
+   "muc_do": "🔵",
+   "nhom_muc_do": "Thông tin",
+   "mo_ta": "Chưa phân loại",
+   "nguoi_gui": "Over Light",
+   "username": "PhilipOut",
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "so_tin": 9,
+   "tu": "30/12/2026 15:12:25",
+   "den": "30/12/2026 15:17:41",
    "noi_dung_chinh": "",
-   "link": "https://t.me/itsmeliyu/487192"
+   "link": "https://t.me/PhilipOut/487254"
   },
   {
    "khoa": "maecruz321",
@@ -132,25 +104,109 @@
    "nguoi_gui": "039",
    "username": "maecruz321",
    "tai_khoan": "@xiuche_gaigoi2025",
-   "so_tin": 1,
-   "tu": "29/12/2026 22:19:13",
-   "den": "29/12/2026 22:19:13",
+   "so_tin": 7,
+   "tu": "30/12/2026 13:55:26",
+   "den": "30/12/2026 14:29:26",
    "noi_dung_chinh": "",
-   "link": "https://t.me/maecruz321/487193"
+   "link": "https://t.me/maecruz321/487234"
   },
   {
-   "khoa": "jsb0615",
+   "khoa": "jjdaly",
    "muc_do": "🔵",
    "nhom_muc_do": "Thông tin",
    "mo_ta": "Chưa phân loại",
-   "nguoi_gui": "323",
-   "username": "jsb0615",
+   "nguoi_gui": "JJ Daly-要按摩",
+   "username": "jjdaly",
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "so_tin": 6,
+   "tu": "30/12/2026 17:19:38",
+   "den": "30/12/2026 17:33:03",
+   "noi_dung_chinh": "",
+   "link": "https://t.me/jjdaly/487299"
+  },
+  {
+   "khoa": "migu996",
+   "muc_do": "🔵",
+   "nhom_muc_do": "Thông tin",
+   "mo_ta": "Chưa phân loại",
+   "nguoi_gui": "咪咕",
+   "username": "migu996",
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "so_tin": 6,
+   "tu": "30/12/2026 17:57:54",
+   "den": "30/12/2026 18:00:06",
+   "noi_dung_chinh": "",
+   "link": "https://t.me/migu996/487321"
+  },
+  {
+   "khoa": "LenCa_TraCuu_bot",
+   "muc_do": "🔵",
+   "nhom_muc_do": "Thông tin",
+   "mo_ta": "Chưa phân loại",
+   "nguoi_gui": "LenCa 03 · Tra Cứu Mã编号查询Code Lookup번호 조회",
+   "username": "LenCa_TraCuu_bot",
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "so_tin": 3,
+   "tu": "30/12/2026 15:28:28",
+   "den": "30/12/2026 15:28:36",
+   "noi_dung_chinh": "",
+   "link": "https://t.me/LenCa_TraCuu_bot/487290"
+  },
+  {
+   "khoa": "gsmithbaby",
+   "muc_do": "🔵",
+   "nhom_muc_do": "Thông tin",
+   "mo_ta": "Chưa phân loại",
+   "nguoi_gui": "啊进-说废话-不接客户",
+   "username": "gsmithbaby",
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "so_tin": 3,
+   "tu": "30/12/2026 15:23:05",
+   "den": "30/12/2026 15:23:05",
+   "noi_dung_chinh": "",
+   "link": "https://t.me/gsmithbaby/487286"
+  },
+  {
+   "khoa": "usawshi",
+   "muc_do": "🔵",
+   "nhom_muc_do": "Thông tin",
+   "mo_ta": "Chưa phân loại",
+   "nguoi_gui": "444-quezon- recommend 034",
+   "username": "usawshi",
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "so_tin": 2,
+   "tu": "30/12/2026 19:55:01",
+   "den": "31/12/2026 01:31:19",
+   "noi_dung_chinh": "",
+   "link": "https://t.me/usawshi/487346"
+  },
+  {
+   "khoa": "scarlet_mistx",
+   "muc_do": "🔵",
+   "nhom_muc_do": "Thông tin",
+   "mo_ta": "Chưa phân loại",
+   "nguoi_gui": "640-010-Scarlet Mist",
+   "username": "scarlet_mistx",
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "so_tin": 2,
+   "tu": "30/12/2026 11:12:09",
+   "den": "30/12/2026 13:55:36",
+   "noi_dung_chinh": "",
+   "link": "https://t.me/scarlet_mistx/487211"
+  },
+  {
+   "khoa": "211",
+   "muc_do": "🔵",
+   "nhom_muc_do": "Thông tin",
+   "mo_ta": "Chưa phân loại",
+   "nguoi_gui": "211",
+   "username": "",
    "tai_khoan": "@xiuche_gaigoi2025",
    "so_tin": 1,
-   "tu": "29/12/2026 09:46:36",
-   "den": "29/12/2026 09:46:36",
+   "tu": "30/12/2026 06:22:46",
+   "den": "30/12/2026 06:22:46",
    "noi_dung_chinh": "",
-   "link": "https://t.me/jsb0615/487162"
+   "link": ""
   }
  ],
  "tin_dang_chu_y": [
@@ -238,488 +294,917 @@
  "theo_gio": [
   {
    "gio": "06:00",
-   "nhan": "29/12 06:00",
-   "so_tin": 0
+   "nhan": "30/12 06:00",
+   "so_tin": 1
   },
   {
    "gio": "07:00",
-   "nhan": "29/12 07:00",
-   "so_tin": 3
+   "nhan": "30/12 07:00",
+   "so_tin": 0
   },
   {
    "gio": "08:00",
-   "nhan": "29/12 08:00",
+   "nhan": "30/12 08:00",
    "so_tin": 0
   },
   {
    "gio": "09:00",
-   "nhan": "29/12 09:00",
-   "so_tin": 6
+   "nhan": "30/12 09:00",
+   "so_tin": 2
   },
   {
    "gio": "10:00",
-   "nhan": "29/12 10:00",
-   "so_tin": 10
+   "nhan": "30/12 10:00",
+   "so_tin": 1
   },
   {
    "gio": "11:00",
-   "nhan": "29/12 11:00",
-   "so_tin": 5
+   "nhan": "30/12 11:00",
+   "so_tin": 1
   },
   {
    "gio": "12:00",
-   "nhan": "29/12 12:00",
+   "nhan": "30/12 12:00",
    "so_tin": 0
   },
   {
    "gio": "13:00",
-   "nhan": "29/12 13:00",
-   "so_tin": 1
+   "nhan": "30/12 13:00",
+   "so_tin": 7
   },
   {
    "gio": "14:00",
-   "nhan": "29/12 14:00",
-   "so_tin": 0
+   "nhan": "30/12 14:00",
+   "so_tin": 9
   },
   {
    "gio": "15:00",
-   "nhan": "29/12 15:00",
-   "so_tin": 0
+   "nhan": "30/12 15:00",
+   "so_tin": 15
   },
   {
    "gio": "16:00",
-   "nhan": "29/12 16:00",
-   "so_tin": 0
+   "nhan": "30/12 16:00",
+   "so_tin": 4
   },
   {
    "gio": "17:00",
-   "nhan": "29/12 17:00",
-   "so_tin": 0
+   "nhan": "30/12 17:00",
+   "so_tin": 12
   },
   {
    "gio": "18:00",
-   "nhan": "29/12 18:00",
+   "nhan": "30/12 18:00",
    "so_tin": 0
   },
   {
    "gio": "19:00",
-   "nhan": "29/12 19:00",
-   "so_tin": 1
+   "nhan": "30/12 19:00",
+   "so_tin": 10
   },
   {
    "gio": "20:00",
-   "nhan": "29/12 20:00",
+   "nhan": "30/12 20:00",
    "so_tin": 0
   },
   {
    "gio": "21:00",
-   "nhan": "29/12 21:00",
-   "so_tin": 1
+   "nhan": "30/12 21:00",
+   "so_tin": 5
   },
   {
    "gio": "22:00",
-   "nhan": "29/12 22:00",
+   "nhan": "30/12 22:00",
    "so_tin": 1
   },
   {
    "gio": "23:00",
-   "nhan": "29/12 23:00",
+   "nhan": "30/12 23:00",
    "so_tin": 1
   },
   {
    "gio": "00:00",
-   "nhan": "30/12 00:00",
+   "nhan": "31/12 00:00",
    "so_tin": 1
   },
   {
    "gio": "01:00",
-   "nhan": "30/12 01:00",
-   "so_tin": 0
+   "nhan": "31/12 01:00",
+   "so_tin": 1
   },
   {
    "gio": "02:00",
-   "nhan": "30/12 02:00",
-   "so_tin": 0
+   "nhan": "31/12 02:00",
+   "so_tin": 1
   },
   {
    "gio": "03:00",
-   "nhan": "30/12 03:00",
+   "nhan": "31/12 03:00",
    "so_tin": 0
   },
   {
    "gio": "04:00",
-   "nhan": "30/12 04:00",
+   "nhan": "31/12 04:00",
    "so_tin": 0
   },
   {
    "gio": "05:00",
-   "nhan": "30/12 05:00",
-   "so_tin": 3
+   "nhan": "31/12 05:00",
+   "so_tin": 0
   }
  ],
  "tin_nhan": [
   {
    "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 07:55:55",
-   "nguoi_gui": "196-rosie",
-   "username": "dnd_88888",
-   "noi_dung": "my friend",
+   "thoi_gian": "30/12/2026 06:22:46",
+   "nguoi_gui": "211",
+   "username": "",
+   "noi_dung": "",
    "media": "",
-   "link": "https://t.me/dnd_88888/487145",
+   "link": "",
    "bot": false,
-   "_khoa": "dnd_88888"
+   "_khoa": "211"
   },
   {
    "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 07:56:22",
-   "nguoi_gui": "196-rosie",
-   "username": "dnd_88888",
-   "noi_dung": "sleeeping pa boss",
-   "media": "",
-   "link": "https://t.me/dnd_88888/487148",
-   "bot": false,
-   "_khoa": "dnd_88888"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 07:57:19",
-   "nguoi_gui": "196-rosie",
-   "username": "dnd_88888",
-   "noi_dung": "wait i will message her later",
-   "media": "",
-   "link": "https://t.me/dnd_88888/487150",
-   "bot": false,
-   "_khoa": "dnd_88888"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 09:31:48",
-   "nguoi_gui": "290-Sam-read no reply",
-   "username": "Samaaawww",
-   "noi_dung": "Why me",
-   "media": "",
-   "link": "https://t.me/Samaaawww/487151",
-   "bot": false,
-   "_khoa": "Samaaawww"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 09:32:02",
-   "nguoi_gui": "290-Sam-read no reply",
-   "username": "Samaaawww",
-   "noi_dung": "No girl?",
-   "media": "",
-   "link": "https://t.me/Samaaawww/487153",
-   "bot": false,
-   "_khoa": "Samaaawww"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 09:32:58",
-   "nguoi_gui": "290-Sam-read no reply",
-   "username": "Samaaawww",
-   "noi_dung": "Okey",
-   "media": "",
-   "link": "https://t.me/Samaaawww/487157",
-   "bot": false,
-   "_khoa": "Samaaawww"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 09:33:13",
-   "nguoi_gui": "290-Sam-read no reply",
-   "username": "Samaaawww",
-   "noi_dung": "Hehehe",
-   "media": "",
-   "link": "https://t.me/Samaaawww/487160",
-   "bot": false,
-   "_khoa": "Samaaawww"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 09:33:20",
-   "nguoi_gui": "290-Sam-read no reply",
-   "username": "Samaaawww",
-   "noi_dung": "Ihave money na e",
-   "media": "",
-   "link": "https://t.me/Samaaawww/487161",
-   "bot": false,
-   "_khoa": "Samaaawww"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 09:46:36",
-   "nguoi_gui": "323",
-   "username": "jsb0615",
-   "noi_dung": "Merry Christmas and Happy newa year boss🥳",
-   "media": "",
-   "link": "https://t.me/jsb0615/487162",
-   "bot": false,
-   "_khoa": "jsb0615"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 10:23:40",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🤖 Agent đang xử lý lệnh…",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487165",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 10:23:51",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🔵 Chào bạn! Tôi là agent điều hành dự án **Quản lý github**, đang trực và sẵn sàng nhận lệnh. ⏎  ⏎ 🟢 Tôi có thể làm ngay: ⏎ - 📋 Tạo / cập nhật checklist công việc (đồng bộ Google Sheet) ⏎ - 📊 Đọc báo cáo, xuất báo cáo lên Google Sheet + dashboard web ⏎ - 🔍 Tra cứu chỉ mục chức năng, tìm file, đọc/sửa file trong dự án ⏎ - 🖥️ Giao việc cho 3 máy con (acer, desktop-1-left, desktop-2-right) ⏎ - 🩺 Kiểm tra health Render, quyền MCP ⏎  ⏎ 🟡 Lưu ý: tôi chưa nhận được nội dung công việc cụ thể trong tin \"",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487166",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 10:24:28",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🤖 Agent đang xử lý lệnh…",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487168",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 10:34:20",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🔵 Chào bạn! Tôi là agent điều hành dự án **Quản lý github**, đang trực và sẵn sàng nhận lệnh. ⏎  ⏎ 🟢 Tôi có thể làm ngay: ⏎ - 📋 Tạo / cập nhật checklist công việc (đồng bộ Google Sheet) ⏎ - 📊 Đọc báo cáo, xuất báo cáo lên Google Sheet + dashboard web ⏎ - 🔍 Tra cứu chỉ mục chức năng, tìm file, đọc/sửa file trong dự án ⏎ - 🖥️ Giao việc cho 3 máy con (acer, desktop-1-left, desktop-2-right) ⏎ - 🩺 Kiểm tra health Render, quyền MCP ⏎  ⏎ 🟡 Lưu ý: tôi chưa nhận được nội dung công việc cụ thể trong tin \"",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487169",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 10:37:23",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🤖 Agent đang xử lý lệnh…",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487171",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 10:37:33",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🔴 Tôi chưa làm được việc này — và cần nói rõ lý do thay vì bịa. ⏎  ⏎ 🟡 **Vấn đề:** Yêu cầu \"mở YouTube và phát nhạc Nguyễn Văn Chung trên desktop-1-left\" là **điều khiển trình duyệt + phát âm thanh trên máy con**. Công cụ tôi có chỉ cho phép giao việc cho máy con qua `giao_viec_an_toan.py --viec <tên việc>` với **danh sách việc đã định nghĩa sẵn** — không gửi được lệnh shell tuỳ ý kiểu \"mở Chrome, vào YouTube, bấm play\". ⏎  ⏎ 🟠 **Bước tiếp theo tôi đề xuất (chọn 1):** ⏎ 1. 🔵 Tôi kiểm tra xem tro",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487172",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 10:54:35",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🤖 Agent đang xử lý lệnh…",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487174",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 10:55:00",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🟢 **Đã mở nhạc trên desktop-1-left xong!** ⏎  ⏎ 🔵 Video đang phát: *2 Tiếng Nghe Nhạc 8x9x | Tuyển Tập Những Ca Khúc Bất Hủ Hay Nhất Của Nhạc Sĩ Nguyễn Văn Chung* ⏎ 🟤 Link: https://www.youtube.com/watch?v=YVPMM_TVW0Y&autoplay=1 ⏎ 🟠 Chế độ: tự phát video đầu tiên (autoplay) ⏎ 🔔 Đã bấm chuông báo hoàn thành 4 giây. ⏎  ⏎ 🟡 Ví dụ cho dễ hiểu: giống như bác bảo em bật đài, em vặn đúng kênh \"Nguyễn Văn Chung\" rồi bấm nút phát — bác chỉ việc ngồi nghe. ⏎  ⏎ --- ⏎  ⏎ **40 câu hỏi gợi ý tiếp theo theo 40",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487175",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 10:57:25",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🤖 Agent đang xử lý lệnh…",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487177",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 10:59:32",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🤖 Agent đang xử lý lệnh…",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487178",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 11:03:24",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🟡 Agent đã chạy hết 40 bước mà chưa xong việc. Hãy nhắn tiếp để làm nốt hoặc nói rõ hơn.",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487179",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 11:11:30",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🤖 Agent đang xử lý lệnh…",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487181",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 11:14:19",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🟢 **Đã kiểm tra và bật tiếng xong** (checklist R048 — 4/4 bước ✅) ⏎  ⏎ 🔵 **Kết quả kiểm tra:** ⏎ - 🟤 Thiết bị âm thanh: có 3 thiết bị, tất cả trạng thái **OK** — Intel Display Audio, NVIDIA High Definition Audio, Realtek High Definition Audio → không phải do thiếu driver. ⏎ - 🟠 Chạy thử `bao_dong_hoan_thanh.py --giay 4` → báo *\"đã phát tiếng báo động 4.0 giây\"* (không lỗi). ⏎ - 🟡 Nghi ngờ âm lượng hệ thống đang thấp/tắt → đã gửi phím **tăng âm lượng 3 nấc**, rồi phát lại `--giay 5` → *\"đã phát t",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487182",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 11:22:23",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🤖 Agent đang xử lý lệnh…",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487184",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 11:25:16",
-   "nguoi_gui": "Trợ lý MCP của tôi",
-   "username": "tro_ly_mcp_abc_bot",
-   "noi_dung": "🟢 **Đã kiểm tra và bật tiếng xong** (checklist R048 — 4/4 bước ✅) ⏎  ⏎ 🔵 **Kết quả kiểm tra:** ⏎ - 🟤 Thiết bị âm thanh: có 3 thiết bị, tất cả trạng thái **OK** — Intel Display Audio, NVIDIA High Definition Audio, Realtek High Definition Audio → không phải do thiếu driver. ⏎ - 🟠 Chạy thử `bao_dong_hoan_thanh.py --giay 4` → báo *\"đã phát tiếng báo động 4.0 giây\"* (không lỗi). ⏎ - 🟡 Nghi ngờ âm lượng hệ thống đang thấp/tắt → đã gửi phím **tăng âm lượng 3 nấc**, rồi phát lại `--giay 5` → *\"đã phát t",
-   "media": "",
-   "link": "https://t.me/tro_ly_mcp_abc_bot/487185",
-   "bot": true,
-   "_khoa": "tro_ly_mcp_abc_bot"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 13:24:16",
+   "thoi_gian": "30/12/2026 09:04:15",
    "nguoi_gui": "☯️Gmail của tôi☯️",
    "username": "Gmail_cuatoi_telegram_bot",
-   "noi_dung": "**Email mới** ⏎ **Người gửi:** TikTok For Business <no-reply@notifications.tiktok.com> ⏎ **Tiêu đề:** Your holiday gift is here: $200 in ad credits ⏎ **Nội dung:** Your holiday gift is here: $200 in ad credits ⏎ Spend $200, get $200 in ad credits and reconnect with holiday shoppers on  ⏎ TikTok. ⏎ image: TikTok for Business ⏎ image: Christmas gifts with gold ribbons, pine branches and warm lights ⏎  ⏎ HOLIDAY EXCLUSIVE ⏎  ⏎ Spend $200, Get $200 ⏎  ⏎ in ad credits ⏎  ⏎ Unwrap your offer by Dec 31",
+   "noi_dung": "**Email mới** ⏎ **Người gửi:** LinkedIn Job Alerts <jobalerts-noreply@linkedin.com> ⏎ **Tiêu đề:** ConnectOS Part-Time Account Executive - B2B Sales (US Managed IT Services, WFH) ⏎ **Nội dung:** Hi Blue, ⏎ ConnectOS is hiring for a Part-Time Account Executive - B2B Sales (US Managed IT Services, WFH) role. This is based on your alert for “Freelance”.             ⏎ Part-Time Account Executive - B2B Sales (US Managed IT Services, WFH) ⏎ ConnectOS ⏎ Metro Manila ⏎ View job: https://www.linkedin.com",
    "media": "media khác",
-   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487186",
+   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487202",
    "bot": true,
    "_khoa": "Gmail_cuatoi_telegram_bot"
   },
   {
    "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 19:04:16",
+   "thoi_gian": "30/12/2026 09:05:15",
    "nguoi_gui": "☯️Gmail của tôi☯️",
    "username": "Gmail_cuatoi_telegram_bot",
-   "noi_dung": "**Email mới** ⏎ **Người gửi:** \"Muhammad Azeem محمد عظیم on LinkedIn\" <messages-noreply@linkedin.com> ⏎ **Tiêu đề:** 👤 Someone at No Job you may know ⏎ **Nội dung:** Do you know Muhammad Azeem محمد عظیم? ⏎  ⏎ Yes, connect: https://www.linkedin.com/comm/mynetwork/send-invite/muhammad-azeem-%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D8%B8%DB%8C%D9%85-333917254/?lipi=urn%3Ali%3Apage%3Aemail__email__pymk__02%3B%2FmAALcTJTvKGM0kpLezuQg%3D%3D&midSig=1Vr4bTR-fkpcA1&midToken=AQHRAOR5FP7PrA&trkEmail=eml-email__pymk",
-   "media": "ảnh",
-   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487191",
+   "noi_dung": "**Email mới** ⏎ **Người gửi:** Thanh on Facebook <close__friend__updates@facebookmail.com> ⏎ **Tiêu đề:** 💬 Tiểu Thanh commented on a reel ⏎ **Nội dung:** Hi Hung, ⏎  ⏎ 💬 Tiểu Thanh commented on a reel. ⏎  ⏎ Thanks, ⏎ The Facebook team ⏎  ⏎  ⏎  ⏎ ======================================== ⏎ This message was sent to blueqing2023@gmail.com. If you don't want to receive these emails from Meta in the future, please follow the link below to unsubscribe. ⏎ https://www.facebook.com/o.php?k=AfHm4Mffz6F-p2",
+   "media": "media khác",
+   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487203",
    "bot": true,
    "_khoa": "Gmail_cuatoi_telegram_bot"
   },
   {
    "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 21:37:04",
-   "nguoi_gui": "008-pasay",
-   "username": "itsmeliyu",
-   "noi_dung": "sorry boss im in laguna. Thanks for understanding happy holidays♥️",
-   "media": "",
-   "link": "https://t.me/itsmeliyu/487192",
-   "bot": false,
-   "_khoa": "itsmeliyu"
+   "thoi_gian": "30/12/2026 10:31:15",
+   "nguoi_gui": "☯️Gmail của tôi☯️",
+   "username": "Gmail_cuatoi_telegram_bot",
+   "noi_dung": "**Email mới** ⏎ **Người gửi:** deepseek@tc.mail.deepseek.com ⏎ **Tiêu đề:** Your verification code for DeepSeek ⏎ **Nội dung:**  Deepseek Verification Code  ⏎  ⏎ Hello, blueqing2023@gmail.com  ⏎ To continue setting up your DeepSeek account, please verify your account  ⏎ with the code below:  ⏎ 624345  ⏎ This code will expire in 60 minutes. Please do not disclose this code to  ⏎ others. ⏎ If you did not make this request, please disregard this email.  ⏎  ⏎ © 2026 DeepSeek. All Rights Reserved.  ⏎",
+   "media": "media khác",
+   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487210",
+   "bot": true,
+   "_khoa": "Gmail_cuatoi_telegram_bot"
   },
   {
    "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 22:19:13",
+   "thoi_gian": "30/12/2026 11:12:09",
+   "nguoi_gui": "640-010-Scarlet Mist",
+   "username": "scarlet_mistx",
+   "noi_dung": "Off duty po boss, i was going back in the quezon city for a preparation for this new year eve.  ⏎  ⏎ Advance Happy New Year Boss 🫶🏻",
+   "media": "",
+   "link": "https://t.me/scarlet_mistx/487211",
+   "bot": false,
+   "_khoa": "scarlet_mistx"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 13:47:37",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "Parañaque",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487215",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 13:47:47",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "where boss",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487217",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 13:49:06",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "ok",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487225",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 13:50:00",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "28",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487228",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 13:52:37",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "ok",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487233",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 13:55:26",
    "nguoi_gui": "039",
    "username": "maecruz321",
-   "noi_dung": "Boss, aren’t we having a Christmas party?",
+   "noi_dung": "Boss how about the bonus for tomorrow?😁",
    "media": "",
-   "link": "https://t.me/maecruz321/487193",
+   "link": "https://t.me/maecruz321/487234",
    "bot": false,
    "_khoa": "maecruz321"
   },
   {
    "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "29/12/2026 23:25:16",
+   "thoi_gian": "30/12/2026 13:55:36",
+   "nguoi_gui": "640-010-Scarlet Mist",
+   "username": "scarlet_mistx",
+   "noi_dung": "Yes boss, she is ok po. Also 031 going home po for preparation in the Newyear eve po.",
+   "media": "",
+   "link": "https://t.me/scarlet_mistx/487236",
+   "bot": false,
+   "_khoa": "scarlet_mistx"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 14:03:52",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "waiting to the rider",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487240",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 14:03:54",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "3mins",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487241",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 14:10:35",
+   "nguoi_gui": "039",
+   "username": "maecruz321",
+   "noi_dung": "this is my attendance boss?",
+   "media": "",
+   "link": "https://t.me/maecruz321/487243",
+   "bot": false,
+   "_khoa": "maecruz321"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 14:10:55",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "Track my current Move It ride in 323XLA! See my route, expected time of arrival, and more at https://s.moveit.com.ph/ride/AizKBuO8ifmU7gLj7epB",
+   "media": "media khác",
+   "link": "https://t.me/mayyyyyyex/487244",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 14:12:38",
+   "nguoi_gui": "039",
+   "username": "maecruz321",
+   "noi_dung": "Do I qualify for the bonus, boss?",
+   "media": "",
+   "link": "https://t.me/maecruz321/487246",
+   "bot": false,
+   "_khoa": "maecruz321"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 14:27:11",
+   "nguoi_gui": "039",
+   "username": "maecruz321",
+   "noi_dung": "What do you mean boss?",
+   "media": "",
+   "link": "https://t.me/maecruz321/487248",
+   "bot": false,
+   "_khoa": "maecruz321"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 14:27:28",
+   "nguoi_gui": "039",
+   "username": "maecruz321",
+   "noi_dung": "that I won’t be receiving a bonus tomorrow?",
+   "media": "",
+   "link": "https://t.me/maecruz321/487249",
+   "bot": false,
+   "_khoa": "maecruz321"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 14:29:10",
+   "nguoi_gui": "039",
+   "username": "maecruz321",
+   "noi_dung": "I actually had expectations, boss.",
+   "media": "",
+   "link": "https://t.me/maecruz321/487251",
+   "bot": false,
+   "_khoa": "maecruz321"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 14:29:26",
+   "nguoi_gui": "039",
+   "username": "maecruz321",
+   "noi_dung": "that I will receive a bonus tomorrow",
+   "media": "",
+   "link": "https://t.me/maecruz321/487252",
+   "bot": false,
+   "_khoa": "maecruz321"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:12:25",
+   "nguoi_gui": "Over Light",
+   "username": "PhilipOut",
+   "noi_dung": "",
+   "media": "sticker",
+   "link": "https://t.me/PhilipOut/487254",
+   "bot": false,
+   "_khoa": "PhilipOut"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:13:30",
+   "nguoi_gui": "Over Light",
+   "username": "PhilipOut",
+   "noi_dung": "Có chạy Pasay ko nhỉ",
+   "media": "",
+   "link": "https://t.me/PhilipOut/487257",
+   "bot": false,
+   "_khoa": "PhilipOut"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:13:46",
+   "nguoi_gui": "Over Light",
+   "username": "PhilipOut",
+   "noi_dung": "Tối nha",
+   "media": "",
+   "link": "https://t.me/PhilipOut/487259",
+   "bot": false,
+   "_khoa": "PhilipOut"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:14:10",
+   "nguoi_gui": "Over Light",
+   "username": "PhilipOut",
+   "noi_dung": "Hàng dạo này Ok ko Shop",
+   "media": "",
+   "link": "https://t.me/PhilipOut/487262",
+   "bot": false,
+   "_khoa": "PhilipOut"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:14:42",
+   "nguoi_gui": "Over Light",
+   "username": "PhilipOut",
+   "noi_dung": "Cuối năm Khan Hàng nhỉ",
+   "media": "",
+   "link": "https://t.me/PhilipOut/487267",
+   "bot": false,
+   "_khoa": "PhilipOut"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:15:02",
+   "nguoi_gui": "Over Light",
+   "username": "PhilipOut",
+   "noi_dung": "Có bạn nào hot tý ko Shop",
+   "media": "",
+   "link": "https://t.me/PhilipOut/487271",
+   "bot": false,
+   "_khoa": "PhilipOut"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:15:52",
+   "nguoi_gui": "Over Light",
+   "username": "PhilipOut",
+   "noi_dung": "Gửi Ảnh mình chọn book",
+   "media": "",
+   "link": "https://t.me/PhilipOut/487273",
+   "bot": false,
+   "_khoa": "PhilipOut"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:17:24",
+   "nguoi_gui": "Over Light",
+   "username": "PhilipOut",
+   "noi_dung": "039 còn hàng ko Shop",
+   "media": "",
+   "link": "https://t.me/PhilipOut/487278",
+   "bot": false,
+   "_khoa": "PhilipOut"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:17:41",
+   "nguoi_gui": "Over Light",
+   "username": "PhilipOut",
+   "noi_dung": "Xa thế",
+   "media": "",
+   "link": "https://t.me/PhilipOut/487280",
+   "bot": false,
+   "_khoa": "PhilipOut"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:23:05",
+   "nguoi_gui": "啊进-说废话-不接客户",
+   "username": "gsmithbaby",
+   "noi_dung": "这个是几号，还有在吗",
+   "media": "",
+   "link": "https://t.me/gsmithbaby/487286",
+   "bot": false,
+   "_khoa": "gsmithbaby"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:23:05",
+   "nguoi_gui": "啊进-说废话-不接客户",
+   "username": "gsmithbaby",
+   "noi_dung": "",
+   "media": "ảnh",
+   "link": "https://t.me/gsmithbaby/487285",
+   "bot": false,
+   "_khoa": "gsmithbaby"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:23:05",
+   "nguoi_gui": "啊进-说废话-不接客户",
+   "username": "gsmithbaby",
+   "noi_dung": "",
+   "media": "",
+   "link": "https://t.me/gsmithbaby/487284",
+   "bot": false,
+   "_khoa": "gsmithbaby"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:28:28",
+   "nguoi_gui": "LenCa 03 · Tra Cứu Mã编号查询Code Lookup번호 조회",
+   "username": "LenCa_TraCuu_bot",
+   "noi_dung": "🟢 Xin chào! Bot @LenCa_TraCuu_bot là một agent của dự án Quản lý github. ⏎ Bạn nhắn câu lệnh bằng chữ hoặc tin thoại. Ví dụ: “kiểm tra R348 còn mấy việc”, “đọc 30 dòng đầu file render_monitor.py”. ⏎ Gõ /reset để xóa trí nhớ hội thoại, /mcp <câu> để dùng router nhanh.",
+   "media": "",
+   "link": "https://t.me/LenCa_TraCuu_bot/487290",
+   "bot": true,
+   "_khoa": "LenCa_TraCuu_bot"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:28:30",
+   "nguoi_gui": "LenCa 03 · Tra Cứu Mã编号查询Code Lookup번호 조회",
+   "username": "LenCa_TraCuu_bot",
+   "noi_dung": "🤖 Agent đang xử lý lệnh…",
+   "media": "",
+   "link": "https://t.me/LenCa_TraCuu_bot/487291",
+   "bot": true,
+   "_khoa": "LenCa_TraCuu_bot"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 15:28:36",
+   "nguoi_gui": "LenCa 03 · Tra Cứu Mã编号查询Code Lookup번호 조회",
+   "username": "LenCa_TraCuu_bot",
+   "noi_dung": "Bạn gửi tin nhắn \"1\" — mình chưa rõ ý bạn muốn gì. 🤔 ⏎  ⏎ 🔵 Mình đang thấy việc gần nhất đã xong: **R534 — Hướng dẫn thêm 3 bot Telegram mới (ChotDon, DonHang, ThuTien)** — 7/7 bước ✅ ⏎  ⏎ 🟡 Bạn cho mình biết 1 câu ngắn nhé, ví dụ: ⏎ - \"1\" là chọn **phương án 1** trong câu hỏi trước? (nếu vậy bạn nhắc lại phương án 1 là gì) ⏎ - Hay bạn muốn **làm tiếp việc số 1** trong danh sách nào đó? ⏎ - Hay bạn muốn mình **kiểm tra lại R534**? ⏎  ⏎ Mình chờ bạn nói rõ để làm đúng việc, không đoán bừa. 🟠",
+   "media": "",
+   "link": "https://t.me/LenCa_TraCuu_bot/487292",
+   "bot": true,
+   "_khoa": "LenCa_TraCuu_bot"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 16:16:18",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "already done boss",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487293",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 16:16:48",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "we already papapa 2",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487295",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 16:16:51",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "hahaha",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487296",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 16:16:58",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "he said i can go home",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487297",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 17:19:38",
+   "nguoi_gui": "JJ Daly-要按摩",
+   "username": "jjdaly",
+   "noi_dung": "**🟢 Available | Sẵn sàng | 有空 | 가능 🟢** ⏎ 👤 Code | 码 | 코드: `385` ⏎ 📍 Loc | 地点 | 위치: Makati ⏎ [https://t.me/xiuche_gaigoi_manila_06/1401](https://t.me/xiuche_gaigoi_manila_06/1401)",
+   "media": "ảnh",
+   "link": "https://t.me/jjdaly/487299",
+   "bot": false,
+   "_khoa": "jjdaly"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 17:20:16",
+   "nguoi_gui": "JJ Daly-要按摩",
+   "username": "jjdaly",
+   "noi_dung": "385妹子资讯",
+   "media": "",
+   "link": "https://t.me/jjdaly/487302",
+   "bot": false,
+   "_khoa": "jjdaly"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 17:24:03",
+   "nguoi_gui": "JJ Daly-要按摩",
+   "username": "jjdaly",
+   "noi_dung": "有小孩，跳过",
+   "media": "",
+   "link": "https://t.me/jjdaly/487306",
+   "bot": false,
+   "_khoa": "jjdaly"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 17:24:51",
+   "nguoi_gui": "JJ Daly-要按摩",
+   "username": "jjdaly",
+   "noi_dung": "322妹子在哪？",
+   "media": "",
+   "link": "https://t.me/jjdaly/487307",
+   "bot": false,
+   "_khoa": "jjdaly"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 17:27:54",
+   "nguoi_gui": "JJ Daly-要按摩",
+   "username": "jjdaly",
+   "noi_dung": "802 及 268妹子资讯",
+   "media": "",
+   "link": "https://t.me/jjdaly/487310",
+   "bot": false,
+   "_khoa": "jjdaly"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 17:33:03",
+   "nguoi_gui": "JJ Daly-要按摩",
+   "username": "jjdaly",
+   "noi_dung": "还是你提供无小孩，在的妹子编号",
+   "media": "",
+   "link": "https://t.me/jjdaly/487315",
+   "bot": false,
+   "_khoa": "jjdaly"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 17:57:54",
+   "nguoi_gui": "咪咕",
+   "username": "migu996",
+   "noi_dung": "",
+   "media": "ảnh",
+   "link": "https://t.me/migu996/487321",
+   "bot": false,
+   "_khoa": "migu996"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 17:58:24",
+   "nguoi_gui": "咪咕",
+   "username": "migu996",
+   "noi_dung": "后面会来上班吗",
+   "media": "",
+   "link": "https://t.me/migu996/487324",
+   "bot": false,
+   "_khoa": "migu996"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 17:58:28",
+   "nguoi_gui": "咪咕",
+   "username": "migu996",
+   "noi_dung": "暂时休息？",
+   "media": "",
+   "link": "https://t.me/migu996/487325",
+   "bot": false,
+   "_khoa": "migu996"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 17:59:19",
+   "nguoi_gui": "咪咕",
+   "username": "migu996",
+   "noi_dung": "啊？",
+   "media": "",
+   "link": "https://t.me/migu996/487329",
+   "bot": false,
+   "_khoa": "migu996"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 17:59:26",
+   "nguoi_gui": "咪咕",
+   "username": "migu996",
+   "noi_dung": "他要去新加坡工作 这个？",
+   "media": "",
+   "link": "https://t.me/migu996/487330",
+   "bot": false,
+   "_khoa": "migu996"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 18:00:06",
+   "nguoi_gui": "咪咕",
+   "username": "migu996",
+   "noi_dung": "你们新加坡也有点？",
+   "media": "",
+   "link": "https://t.me/migu996/487332",
+   "bot": false,
+   "_khoa": "migu996"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 19:24:52",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "yes",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487336",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 19:24:57",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "now?",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487337",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 19:25:12",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "wait",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487339",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 19:35:15",
    "nguoi_gui": "☯️Gmail của tôi☯️",
    "username": "Gmail_cuatoi_telegram_bot",
-   "noi_dung": "**Email mới** ⏎ **Người gửi:** Lizzie from Khan Academy <LizzieR@e.khanacademy.org> ⏎ **Tiêu đề:** Nhat, this is a future worth investing in ⏎ **Nội dung:**  ⏎   ⏎  ⏎  ⏎  ⏎   ⏎    ⏎   ⏎ https://click.e.khanacademy.org/?qs=ABp7ImQiOjUxMDUsInQiOjE1MTksInMiOjEyfQAMAAAAAAUFK4hWUia3h7G3QTl9__xlePoL77El3Lc3k6KUOmBpKdB3Oe5Iy9LaZw9vyHLUblrW9BUIMRQMS073XdyhCUmBgGEn7gtfjpdI5ipodAd4____ ⏎   ⏎ Opportunity for Everyone ⏎   ⏎ Donate now ⏎ ____https://click.e.khanacademy.org/?qs=ABp7ImQiOjUxMDUsInQiOjE1MTksInM",
+   "noi_dung": "**Email mới** ⏎ **Người gửi:** Google <no-reply@accounts.google.com> ⏎ **Tiêu đề:** Alerto sa seguridad para sa xxinh3041@gmail.com ⏎ **Nội dung:** Isa itong kopya ng alerto sa seguridad na ipinadala sa xxinh3041@gmail.com. ⏎ blueqing2023@gmail.com ang email sa pag-recover para sa account na ito. Kung ⏎ hindi mo nakikilala ang account na ito, alisin ⏎ <https://accounts.google.com/AccountDisavow?adt=AOX8kirv8__21P4dY7yz4vPdZKjTxaQ9__pyXOhiYfrBuYSQ6cOTKcvdIfwGQGBWCfAxBt&rfn=325> ⏎ ito. ⏎ image: Go",
    "media": "media khác",
-   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487194",
+   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487340",
    "bot": true,
    "_khoa": "Gmail_cuatoi_telegram_bot"
   },
   {
    "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "30/12/2026 00:00:36",
+   "thoi_gian": "30/12/2026 19:38:15",
+   "nguoi_gui": "☯️Gmail của tôi☯️",
+   "username": "Gmail_cuatoi_telegram_bot",
+   "noi_dung": "**Email mới** ⏎ **Người gửi:** Google <no-reply@accounts.google.com> ⏎ **Tiêu đề:** Security alert for yejerevivazo80@gmail.com ⏎ **Nội dung:** This is a copy of a security alert sent to yejerevivazo80@gmail.com. ⏎ blueqing2023@gmail.com is the recovery email for this account. If you don't ⏎ recognize this account, remove ⏎ <https://accounts.google.com/AccountDisavow?adt=AOX8kipTOTpgcl9fX1Ab358Mk0V4PG6alCvzZM2JFtycnlSAVb96fp0Lxtcu9TCYijBM&rfn=325> ⏎ it. ⏎ image: Google ⏎ A new sign-in on Windows",
+   "media": "media khác",
+   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487341",
+   "bot": true,
+   "_khoa": "Gmail_cuatoi_telegram_bot"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 19:45:15",
+   "nguoi_gui": "☯️Gmail của tôi☯️",
+   "username": "Gmail_cuatoi_telegram_bot",
+   "noi_dung": "**Email mới** ⏎ **Người gửi:** Google <no-reply@accounts.google.com> ⏎ **Tiêu đề:** Cảnh báo bảo mật cho ady992540@gmail.com ⏎ **Nội dung:** Đây là bản sao cảnh báo bảo mật được gửi tới ady992540@gmail.com. ⏎ blueqing2023@gmail.com là email khôi phục cho tài khoản này. Nếu bạn không ⏎ nhận ra tài khoản này, hãy xoá ⏎ <https://accounts.google.com/AccountDisavow?adt=AOX8kip7x31vigYkUblSrqOfOa9B5gBnm1vwYx1VtMOFMVoC1YoK6A-ZKbPWcDgIXsa0&rfn=325> ⏎ địa chỉ email đó. ⏎ image: Google ⏎ Mới đăng nhập trê",
+   "media": "media khác",
+   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487342",
+   "bot": true,
+   "_khoa": "Gmail_cuatoi_telegram_bot"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 19:46:00",
+   "nguoi_gui": "YouTube Music Downloader",
+   "username": "YTBMusBot",
+   "noi_dung": "**🚨 Устал от глушилок и вечных поисков VPN?** ⏎  ⏎ **Есть решение — **[VPN DENDI 😎](https://telegram.me/VPNDendibot?start=utm_wonka7) ⏎ ** ** ⏎ **✅ Обходит глушилки у любого оператора** ⏎ **🌍 18+ стран на выбор** ⏎ **📶 Безлимитный трафик — даже на белые списки** ⏎ **🇷🇺 Работает во всех регионах РФ** ⏎ ** ** ⏎ **🎁 Первые 3 дня — бесплатно** ⏎ **💰 Дальше всего 200 ₽/мес** ⏎   ⏎ [👉ПЕРЕЙТИ - VPN DENDI](https://telegram.me/VPNDendibot?start=utm_wonka7)",
+   "media": "video",
+   "link": "https://t.me/YTBMusBot/487343",
+   "bot": true,
+   "_khoa": "YTBMusBot"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 19:47:15",
+   "nguoi_gui": "☯️Gmail của tôi☯️",
+   "username": "Gmail_cuatoi_telegram_bot",
+   "noi_dung": "**Email mới** ⏎ **Người gửi:** Google <no-reply@accounts.google.com> ⏎ **Tiêu đề:** Security alert for yejerevivazo80@gmail.com ⏎ **Nội dung:** This is a copy of a security alert sent to yejerevivazo80@gmail.com. ⏎ blueqing2023@gmail.com is the recovery email for this account. If you don't ⏎ recognize this account, remove ⏎ <https://accounts.google.com/AccountDisavow?adt=AOX8kioD0Jy9VfpxlUskpYLkQNCpqUhDkLNNahPjxBbJNDzL2KFhZFQ3aKHcq-Mm0oLK&rfn=325> ⏎ it. ⏎ image: Google ⏎ A new sign-in on Windows",
+   "media": "media khác",
+   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487344",
+   "bot": true,
+   "_khoa": "Gmail_cuatoi_telegram_bot"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 19:53:15",
+   "nguoi_gui": "☯️Gmail của tôi☯️",
+   "username": "Gmail_cuatoi_telegram_bot",
+   "noi_dung": "**Email mới** ⏎ **Người gửi:** Google <no-reply@accounts.google.com> ⏎ **Tiêu đề:** Alerto sa seguridad para sa xxinh3041@gmail.com ⏎ **Nội dung:** Isa itong kopya ng alerto sa seguridad na ipinadala sa xxinh3041@gmail.com. ⏎ blueqing2023@gmail.com ang email sa pag-recover para sa account na ito. Kung ⏎ hindi mo nakikilala ang account na ito, alisin ⏎ <https://accounts.google.com/AccountDisavow?adt=AOX8kipnMHYov1Muplqhpuu__QNMQjnRwFNvJVVOpe2xpvSmYq-Gll7Tnmj8089__epN7x&rfn=325> ⏎ ito. ⏎ image: Go",
+   "media": "media khác",
+   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487345",
+   "bot": true,
+   "_khoa": "Gmail_cuatoi_telegram_bot"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 19:55:01",
+   "nguoi_gui": "444-quezon- recommend 034",
+   "username": "usawshi",
+   "noi_dung": "444 + available + bulacan",
+   "media": "",
+   "link": "https://t.me/usawshi/487346",
+   "bot": false,
+   "_khoa": "usawshi"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 21:11:55",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "the machine is down can’t cash in boss",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487351",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 21:11:59",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "i try again later",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487353",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 21:12:43",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "i get na",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487354",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 21:12:45",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "where?",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487355",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 21:13:33",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "😞😞",
+   "media": "",
+   "link": "https://t.me/mayyyyyyex/487357",
+   "bot": false,
+   "_khoa": "mayyyyyyex"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 22:44:15",
+   "nguoi_gui": "☯️Gmail của tôi☯️",
+   "username": "Gmail_cuatoi_telegram_bot",
+   "noi_dung": "**Email mới** ⏎ **Người gửi:** Neil Patel <np@neilpatel.com> ⏎ **Tiêu đề:** Thank you for a great year. ⏎ **Nội dung:** ( https://e22d5796.click.convertkit-mail4.com/wvued3r9v0bgh4450doh7hnnrze60h8hw6pn/9qhzhnhzk5296lc9h3/bmVpbHBhdGVsLmNvbQ== ) ⏎  ⏎ ( https://e22d5796.click.convertkit-mail4.com/wvued3r9v0bgh4450doh7hnnrze60h8hw6pn/3ohphkh46pdz2dfrhn/aHR0cHM6Ly9uZWlscGF0ZWwuY29tLz91dG1fbWVkaXVtPWVtYWlsJnV0bV9zb3VyY2U9Y29udmVydGtpdC1saXN0JnV0bV9jYW1wYWlnbj11cy1ta3QtY2FtcGFpZ25zLW1xbC1uZXdzbGV0dGVy",
+   "media": "media khác",
+   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487358",
+   "bot": true,
+   "_khoa": "Gmail_cuatoi_telegram_bot"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "30/12/2026 23:24:15",
+   "nguoi_gui": "☯️Gmail của tôi☯️",
+   "username": "Gmail_cuatoi_telegram_bot",
+   "noi_dung": "**Email mới** ⏎ **Người gửi:** Lizzie from Khan Academy <LizzieR@e.khanacademy.org> ⏎ **Tiêu đề:** Nhat, how far can one lesson travel? ⏎ **Nội dung:**  ⏎   ⏎  ⏎  ⏎  ⏎   ⏎    ⏎   ⏎ https://click.e.khanacademy.org/?qs=ABp7ImQiOjUxMDYsInQiOjE1MTksInMiOjEyfQAMAAAAAAUJ4elptXm2Vrg1jGnMHyMP9Eq6HQ8AYdpmcZAy2pqDsPrEzpt5L5-NBOnp3wv1NXApv__2BRJwHZLuqIwe31R0dU4itmAWLh3pkHapbpw____ ⏎   ⏎ Help Us Reach More Learners ⏎   ⏎ Donate now ⏎ ____https://click.e.khanacademy.org/?qs=ABp7ImQiOjUxMDYsInQiOjE1MTksInMiOj",
+   "media": "media khác",
+   "link": "https://t.me/Gmail_cuatoi_telegram_bot/487359",
+   "bot": true,
+   "_khoa": "Gmail_cuatoi_telegram_bot"
+  },
+  {
+   "tai_khoan": "@xiuche_gaigoi2025",
+   "thoi_gian": "31/12/2026 00:02:47",
    "nguoi_gui": "Autoposting service",
    "username": "Autopostingbot",
-   "noi_dung": "https://www.youtube.com/shorts/abSccEQ25PQ",
+   "noi_dung": "https://www.youtube.com/shorts/dqvcbriWfW0",
    "media": "ảnh",
-   "link": "https://t.me/Autopostingbot/487195",
+   "link": "https://t.me/Autopostingbot/487360",
    "bot": true,
    "_khoa": "Autopostingbot"
   },
   {
    "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "30/12/2026 05:59:06",
-   "nguoi_gui": "322-shore pasay",
-   "username": "jeanvvvv",
-   "noi_dung": "boss, i have period today",
+   "thoi_gian": "31/12/2026 01:31:19",
+   "nguoi_gui": "444-quezon- recommend 034",
+   "username": "usawshi",
+   "noi_dung": "am i still counted on receiving bonus sir?",
    "media": "",
-   "link": "https://t.me/jeanvvvv/487197",
+   "link": "https://t.me/usawshi/487361",
    "bot": false,
-   "_khoa": "jeanvvvv"
+   "_khoa": "usawshi"
   },
   {
    "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "30/12/2026 05:59:41",
-   "nguoi_gui": "322-shore pasay",
-   "username": "jeanvvvv",
-   "noi_dung": "I’ll work for you again this saturday",
+   "thoi_gian": "31/12/2026 02:51:54",
+   "nguoi_gui": "375-không đưa remit-mập đổi - đổi 2 nhát - tatuig",
+   "username": "mayyyyyyex",
+   "noi_dung": "have bonus boss 😁",
    "media": "",
-   "link": "https://t.me/jeanvvvv/487199",
+   "link": "https://t.me/mayyyyyyex/487362",
    "bot": false,
-   "_khoa": "jeanvvvv"
-  },
-  {
-   "tai_khoan": "@xiuche_gaigoi2025",
-   "thoi_gian": "30/12/2026 06:00:02",
-   "nguoi_gui": "322-shore pasay",
-   "username": "jeanvvvv",
-   "noi_dung": "I always keep the bot updated",
-   "media": "",
-   "link": "https://t.me/jeanvvvv/487200",
-   "bot": false,
-   "_khoa": "jeanvvvv"
+   "_khoa": "mayyyyyyex"
   }
  ]
 }
